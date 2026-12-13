@@ -1,0 +1,128 @@
+[
+  {
+    "kind": "recovered",
+    "query_id": 146,
+    "question": "Was there no change in the portrayal of Google's impact on the industry between the TechCrunch article on Google's Gemini and its performance claims, and the TechCrunch report on the class action antitrust suit against Google?",
+    "before_kept": [
+      true,
+      false,
+      true
+    ],
+    "after_kept": [
+      true,
+      true,
+      true
+    ],
+    "before_sentences": 111,
+    "after_sentences": 110,
+    "before_tokens": 5739,
+    "after_tokens": 5714,
+    "removed": [
+      {
+        "sid": 1438,
+        "chunk_id": 129,
+        "doc_id": 15,
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "text": "This isn’t Google’s only antitrust case in trial right now.",
+        "start": 52,
+        "end": 112,
+        "text_id": 1353
+      },
+      {
+        "sid": 26028,
+        "chunk_id": 2816,
+        "doc_id": 237,
+        "title": "5 things we learned so far about the Google antitrust case",
+        "text": "The Google outcome could also have a ripple effect on other Big Tech cases.",
+        "start": 1205,
+        "end": 1281,
+        "text_id": 1349
+      }
+    ],
+    "added": [
+      {
+        "sid": 32381,
+        "chunk_id": 3438,
+        "doc_id": 299,
+        "title": "The Epic v. Google trial may come down to simple v. complicated",
+        "text": "But while this will probably come up later in the trial, Epic chose to focus more on simply painting Google as the bad guy on day one.",
+        "start": 77,
+        "end": 213,
+        "text_id": 29772
+      }
+    ]
+  },
+  {
+    "kind": "no_gain_despite_replacements",
+    "query_id": 0,
+    "question": "Who is the individual associated with the cryptocurrency industry facing a criminal trial on fraud and conspiracy charges, as reported by both The Verge and TechCrunch, and is accused by prosecutors of committing fraud for personal gain?",
+    "before_kept": [
+      true,
+      true,
+      false
+    ],
+    "after_kept": [
+      true,
+      true,
+      false
+    ],
+    "before_sentences": 98,
+    "after_sentences": 99,
+    "before_tokens": 5710,
+    "after_tokens": 5744,
+    "removed": [
+      {
+        "sid": 25009,
+        "chunk_id": 2687,
+        "doc_id": 226,
+        "title": "Sex, Signal messages, and sabotaging FTX's code: SBF execs and Bahamas roommates tell all in court",
+        "text": "\"Mr. Wang, do you see any of the people you committed those crimes with in the courtroom today?\"",
+        "start": 19,
+        "end": 116,
+        "text_id": 23065
+      },
+      {
+        "sid": 2877,
+        "chunk_id": 277,
+        "doc_id": 31,
+        "title": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+        "text": "And who was this defendant?",
+        "start": 1118,
+        "end": 1146,
+        "text_id": 2696
+      }
+    ],
+    "added": [
+      {
+        "sid": 38734,
+        "chunk_id": 4136,
+        "doc_id": 374,
+        "title": "Binance to pay $4.3B in fines and CEO ‘CZ’ to step down, plead guilty to anti-money laundering charges",
+        "text": "In August, Checkout.com cut ties with Binance over concerns about the crypto firm’s alleged issues with anti-money laundering, sanctions and compliance controls.",
+        "start": 907,
+        "end": 1069,
+        "text_id": 35623
+      },
+      {
+        "sid": 20012,
+        "chunk_id": 2092,
+        "doc_id": 175,
+        "title": "The FTX trial is bigger than Sam Bankman-Fried",
+        "text": "“What was he saying to his parents and his other advisors about this?”",
+        "start": 978,
+        "end": 1049,
+        "text_id": 18458
+      },
+      {
+        "sid": 38756,
+        "chunk_id": 4139,
+        "doc_id": 375,
+        "title": "Coinbase rallies more than 60% in same month that FTX and Binance founders brace for prison",
+        "text": "Zhao's sentencing is set for February.",
+        "start": 889,
+        "end": 928,
+        "text_id": 35643
+      }
+    ]
+  }
+]

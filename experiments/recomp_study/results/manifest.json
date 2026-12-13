@@ -1,0 +1,16 @@
+{
+  "n": 2189,
+  "baseline_parity_rows": 13134,
+  "fixed_sentence_controls": [
+    53,
+    108
+  ],
+  "seconds": 87.389720459003,
+  "source_sha256": {
+    "recomp_study/protocol.json": "78220a423145ca5db6f51bde54f4f3cb1d8ea574b8a583d10c82c05e508522f1",
+    "recomp_study/variant.py": "3633804d2f443529f68d2a9562def3c07cde3a374ab414395208a932d774e474",
+    "recomp/results/rankings.jsonl": "109b803831fdf086232e282a677798a0b623028cbabf4260cbf2ac2276199d20",
+    "recomp/results/per_query.csv": "2339ea4325a5ffdc6d19ab10e24aae7c533a5f991c16a3e262b7d7826a0df79a",
+    "recomp/cache/sentences.jsonl": "2bf4991f6727dad6e0946229f9b3076c6b13025b5cf684b40151f67f535463bb"
+  }
+}
