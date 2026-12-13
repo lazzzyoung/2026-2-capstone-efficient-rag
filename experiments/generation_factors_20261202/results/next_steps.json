@@ -1,0 +1,74 @@
+{
+  "updated_at": "2026-12-02T23:16:24.223319+09:00",
+  "priority": [
+    {
+      "step": 1,
+      "task": "조건 확인 지시와 근거 출력 효과 분리 및 기존 두 설정 결합",
+      "status": "running",
+      "development_questions": 30,
+      "development_new_calls": 150,
+      "development_reused_calls": 60,
+      "fresh_evaluation_questions": 100,
+      "evaluation_calls": 1500,
+      "evaluation_methods": [
+        "top5",
+        "top10",
+        "top11",
+        "top12",
+        "top13",
+        "top14",
+        "top20",
+        "top40",
+        "f00",
+        "f10",
+        "f01",
+        "f11",
+        "task_json10",
+        "citation10",
+        "combined10"
+      ]
+    },
+    {
+      "step": 2,
+      "task": "완료된 200질문 토큰 구성과 질문별 변화 분석",
+      "status": "token_and_transition_analysis_complete_semantic_review_pending",
+      "artifacts": [
+        "historical_audit.json",
+        "token_components.json",
+        "citation_review_queue.json"
+      ],
+      "limitations": "26건 근거 검토 목록은 아직 미검토이며, 목적 표집한 3개 사례로 전체 근거 정확도를 추정하지 않음."
+    },
+    {
+      "step": 3,
+      "task": "RECOMP와 LongLLMLingua 입력을 고정한 공통 답변 방식 비교",
+      "status": "planned_not_running",
+      "dependencies": [
+        "근거 번호를 실제 전달 텍스트에 부여하는 어댑터 검증",
+        "공통 질문과 모델 고정",
+        "기존 선택 및 압축 설정 보존",
+        "입력량을 감안한 고정 Top-k 비교 및 전처리 비용 포함"
+      ],
+      "generation_modes": [
+        "기존 짧은 답변",
+        "질문 조건 확인과 짧은 JSON",
+        "답변과 근거 번호"
+      ],
+      "fairness": "알고리즘 선택 효과와 생성 지시 효과를 분리. 동일 질문 내 전후 비교 및 실제 토큰 기준선 비교."
+    },
+    {
+      "step": 4,
+      "task": "최종 발표와 보고서 정리",
+      "status": "after_results",
+      "required": [
+        "질문과 입력 구성 범위",
+        "기존 대비 수정 알고리즘",
+        "정량 결과 및 불확실성",
+        "실제 성공과 실패 사례",
+        "전처리와 생성 비용",
+        "제한점 및 일반화 범위"
+      ]
+    }
+  ],
+  "timing_note": "순차 실행으로 시간 측정 간섭 방지. 개발 30질문은 이미 검토한 탐색 자료이고 새 100질문은 과거 764개와 질문 ID가 다름. 개발 정답률에 따른 설정 변경 없이 진행."
+}

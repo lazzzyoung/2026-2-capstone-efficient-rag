@@ -1,0 +1,22 @@
+{
+  "methods": [
+    "top5",
+    "top10",
+    "top11",
+    "top12",
+    "top13",
+    "top14",
+    "top20",
+    "top40",
+    "f00",
+    "f10",
+    "f01",
+    "f11",
+    "task_json10",
+    "citation10",
+    "combined10"
+  ],
+  "total_questions": 100,
+  "total_calls": 1500,
+  "fixed_before_calls": "2026-12-02T23:14:27.125656+09:00"
+}

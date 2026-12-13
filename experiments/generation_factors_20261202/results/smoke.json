@@ -1,0 +1,60 @@
+[
+  {
+    "method": "f10",
+    "prediction": "Cedar",
+    "server": {
+      "model": "llama3.2:latest",
+      "created_at": "2026-12-02T14:14:31.49978Z",
+      "response": "{\"answer\": \"Cedar\"}",
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 4362334791,
+      "load_duration": 3700978291,
+      "prompt_eval_count": 160,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 430513000,
+      "eval_count": 8,
+      "eval_duration": 222637000
+    },
+    "client_seconds": 4.384294042130932,
+    "epoch_elapsed_seconds": 4.384257078170776,
+    "started_at": "2026-12-02T23:14:27.126449+09:00",
+    "request_started_at": "2026-12-02T23:14:27.137076+09:00",
+    "finished_at": "2026-12-02T23:14:31.521450+09:00",
+    "whole_epoch_seconds": 4.401041030883789,
+    "whole_active_seconds": 4.401103791082278,
+    "sleep_suspected": false,
+    "cache_reset_seconds": 0.010516458190977573,
+    "request_sha256": "a74c0389d783e58030ad6cbc81bdf75a0053a677af09a4e0fb316b115856dbca",
+    "prompt_sha256": "574693483320a0077c629271f08cb3e90a3f9a21787dbd6ab415cae73bd3fecc"
+  },
+  {
+    "method": "f11",
+    "prediction": "Cedar",
+    "server": {
+      "model": "llama3.2:latest",
+      "created_at": "2026-12-02T14:14:36.905347Z",
+      "response": "{\n  \"answer\": \"Cedar\",\n  \"evidence\": [\n    {\n      \"condition\": \"Cedar launched before Maple\",\n      \"sentence_ids\": [ \"D1S1\" ]\n    },\n    {\n      \"condition\": \"Cedar launched in April\",\n      \"sentence_ids\": [ \"D1S1\" ]\n    },\n    {\n      \"condition\": \"Maple launched in February\",\n      \"sentence_ids\": [ \"D1S2\" ]\n    }\n  ],\n  \"missing\": []\n}",
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 5360927875,
+      "load_duration": 1667833500,
+      "prompt_eval_count": 226,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 614295000,
+      "eval_count": 108,
+      "eval_duration": 3077159000
+    },
+    "client_seconds": 5.361874209018424,
+    "epoch_elapsed_seconds": 5.36180305480957,
+    "started_at": "2026-12-02T23:14:31.536756+09:00",
+    "request_started_at": "2026-12-02T23:14:31.544218+09:00",
+    "finished_at": "2026-12-02T23:14:36.906047+09:00",
+    "whole_epoch_seconds": 5.369827747344971,
+    "whole_active_seconds": 5.369903458049521,
+    "sleep_suspected": false,
+    "cache_reset_seconds": 0.0073058330453932285,
+    "request_sha256": "99bc18655e5a2f81841c8a62b21f3a7ae567a732e5123e61825a0ca6d59e0af6",
+    "prompt_sha256": "380b232bb9d2c2346e54c77b10354591b19f4109ecdf61cbcf4234d86a2c505b"
+  }
+]

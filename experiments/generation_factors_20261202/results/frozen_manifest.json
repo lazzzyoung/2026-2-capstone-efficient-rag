@@ -1,0 +1,23 @@
+{
+  "created_at": "2026-12-02T23:14:22.050451+09:00",
+  "files": {
+    "experiments/generation_factors_20261202/audit.py": "6bdf8a77b6370c45826f947f475963c809d0494d13a640b4e0735f5c514d22a3",
+    "experiments/generation_factors_20261202/test_study.py": "619a3d675bd173e50e4bd7fe3c14673b0362954f444e4e41f3341e99d116ba8c",
+    "experiments/generation_factors_20261202/launch.py": "b9e8a24c170d02d5a544653612d0df61885e8c800b832ea7413703675ae2f1fe",
+    "experiments/generation_factors_20261202/study.py": "8155e09bb78b7763e819e77118c33e8601e87ed3b63b15bee21f9dc88ae15abc",
+    "experiments/generation_factors_20261202/protocol.json": "42c1fb111a1c892d01a176f63573406dd727bdfbd6813a5b6fc74f1eba56d75d",
+    "experiments/citation_ablation_20261128/core.py": "ccdd99cd9b699fa3b1d9620bc01cafdd4e774005b1340fcbba306388c533b1a5",
+    "experiments/citation_ablation_20261128/protocol.json": "a13439c0402fc0f32bc730a9354deb19a7a23f0d304a08d56420f5ff931b76ed",
+    "experiments/answer_first_20261125/common.py": "364efacc207692bd1b67935ffed7ccfd6cc1f41297310d0b51aadb342b06b738",
+    "experiments/answer_first_20261125/study.py": "31c02707f7f56a5e3c0d925d96cb65cb117efe1a265cbca0351aca76e1a8ac0b",
+    "experiments/answer_first_20261125/protocol.json": "f5f3ffc802659ce8ea42c17877d2eb21f888dfa8c0ae4ed3122b9e4d7b2711f4",
+    "experiments/car/run.py": "13f52d625a8a0915b2986e0fccd52467755d9dbe659daf59d3e9b047439bf0d1",
+    "experiments/car/generate.py": "4494543f8acb8815a2721382b5000405d34d07ba87cd5cf7e1f412ec815cdfae",
+    "experiments/answer_pilot_20261029/tokenizer_local.py": "04d47833083ff657a9788a0b00b14b9574e9ef9680333c40a0261c40540f9464",
+    "experiments/car/results/multihop_top40/retrievals.jsonl": "95f350d1c8615215d19d4dc124ac2245d15c7074f9b98d961cd6ef019cf1bc6c",
+    "experiments/car/multihop_data/cache/chunks.jsonl": "bd2f6df30a48156ab35b0466fb64d85583c5705b0b9a5be355da97155fc57f82",
+    "experiments/car/multihop_data/corpus.json": "20b61b5ab84de84a927420c5d265b7ec8d859ae49980699958a787ade9e4d28f",
+    "experiments/recomp/cache/chunks.json": "495c4276ec8b50a55365b2dbb6f6ae26d12c2f8ca654ec02a9f4bf9ba016dbdb",
+    "experiments/recomp/cache/sentences.jsonl": "2bf4991f6727dad6e0946229f9b3076c6b13025b5cf684b40151f67f535463bb"
+  }
+}

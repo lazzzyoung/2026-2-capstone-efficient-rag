@@ -1,0 +1,7 @@
+{"split": "evaluation", "key": "547:top14", "attempt": 1, "error": "HTTP Error 500: Internal Server Error", "wall_seconds": 2.04137183399871, "at": "2026-12-03T01:25:45.739485+09:00"}
+{"split": "evaluation", "key": "1346:top40", "attempt": 1, "error": "HTTP Error 500: Internal Server Error", "wall_seconds": 0.9388066658284515, "at": "2026-12-03T05:55:54.863329+09:00"}
+{"split": "evaluation", "key": "1351:f11", "attempt": 1, "error": "HTTP Error 500: Internal Server Error", "wall_seconds": 0.6565794579219073, "at": "2026-12-03T07:30:28.523347+09:00"}
+{"split": "evaluation", "key": "1351:task_json10", "attempt": 1, "error": "HTTP Error 500: Internal Server Error", "wall_seconds": 2.359003792051226, "at": "2026-12-03T08:14:08.128922+09:00"}
+{"split": "evaluation", "key": "1351:f10", "attempt": 1, "error": "HTTP Error 500: Internal Server Error", "wall_seconds": 1.6369225829839706, "at": "2026-12-03T12:25:27.833726+09:00"}
+{"split": "evaluation", "key": "1378:top14", "attempt": 1, "error": "HTTP Error 500: Internal Server Error", "wall_seconds": 1.5274547091685236, "at": "2026-12-03T15:29:27.161347+09:00"}
+{"split": "evaluation", "key": "1459:top10", "attempt": 1, "error": "HTTP Error 500: Internal Server Error", "wall_seconds": 1.3739444999955595, "at": "2026-12-03T21:55:35.441604+09:00"}

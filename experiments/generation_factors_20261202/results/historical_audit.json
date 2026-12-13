@@ -1,0 +1,965 @@
+{
+  "source": "/Users/kangtaeyeong/Desktop/grade-project/experiments/citation_ablation_20261128/results",
+  "n": 200,
+  "created_at": "2026-12-02T23:14:42.200955+09:00",
+  "token_components_mean": {
+    "top10": {
+      "wrapper_and_bos": 10.0,
+      "question_and_separator": 60.8,
+      "document_labels_and_titles": 210.075,
+      "body": 2614.67,
+      "sentence_number_delta": 0.0,
+      "metadata_delta": 0.0,
+      "instruction_and_answer_cue_delta": 36.035
+    },
+    "task_json10": {
+      "wrapper_and_bos": 10.0,
+      "question_and_separator": 60.8,
+      "document_labels_and_titles": 210.075,
+      "body": 2614.67,
+      "sentence_number_delta": 0.0,
+      "metadata_delta": 0.0,
+      "instruction_and_answer_cue_delta": 103.0
+    },
+    "citation10": {
+      "wrapper_and_bos": 10.0,
+      "question_and_separator": 60.8,
+      "document_labels_and_titles": 210.075,
+      "body": 2614.67,
+      "sentence_number_delta": 580.025,
+      "metadata_delta": 0.0,
+      "instruction_and_answer_cue_delta": 292.0
+    },
+    "citation_meta10": {
+      "wrapper_and_bos": 10.0,
+      "question_and_separator": 60.8,
+      "document_labels_and_titles": 210.075,
+      "body": 2614.67,
+      "sentence_number_delta": 580.025,
+      "metadata_delta": 280.18,
+      "instruction_and_answer_cue_delta": 313.0
+    }
+  },
+  "token_attribution": "Exact telescoping token differences in fixed order: wrapper, question, labels/titles, body, numbering, metadata, instructions. Order-dependent BPE boundary allocation, not unique intrinsic per-part counts. API format schema is not included in reported prompt_eval_count.",
+  "outputs": {
+    "top10": {
+      "mean": 3.31,
+      "p95": 6.0,
+      "limit": 64
+    },
+    "task_json10": {
+      "mean": 6.91,
+      "p95": 10.0,
+      "limit": 64
+    },
+    "citation10": {
+      "mean": 136.23,
+      "p95": 241.09999999999997,
+      "limit": 640
+    },
+    "citation_meta10": {
+      "mean": 138.205,
+      "p95": 226.2999999999999,
+      "limit": 640
+    }
+  },
+  "changes": {
+    "task_json10": {
+      "wins": [
+        61,
+        724,
+        739,
+        754,
+        786,
+        1160,
+        1182,
+        1224,
+        1320,
+        1353,
+        1365,
+        1555,
+        1673,
+        1847,
+        1864,
+        1871,
+        2004,
+        2076,
+        2113,
+        2155,
+        2170,
+        2338,
+        2426,
+        2491,
+        29,
+        81,
+        131,
+        290,
+        359,
+        372,
+        393,
+        602,
+        634,
+        932,
+        997,
+        1051,
+        1209,
+        1251,
+        1310,
+        1318,
+        1339,
+        1509,
+        1596,
+        1664,
+        1721,
+        1739,
+        1748,
+        1800,
+        1906,
+        1942,
+        2100,
+        2301,
+        2392,
+        2405,
+        2425,
+        2487,
+        2535
+      ],
+      "losses": [
+        85,
+        775,
+        1183,
+        874,
+        954,
+        1030,
+        1835
+      ],
+      "wins_from_unknown": [
+        724,
+        739,
+        754,
+        786,
+        1160,
+        1182,
+        1224,
+        1320,
+        1365,
+        1555,
+        1673,
+        1847,
+        1864,
+        2004,
+        2076,
+        2113,
+        2155,
+        2170,
+        2338,
+        2491,
+        29,
+        81,
+        131,
+        359,
+        372,
+        602,
+        634,
+        932,
+        997,
+        1051,
+        1209,
+        1251,
+        1310,
+        1318,
+        1339,
+        1509,
+        1596,
+        1664,
+        1721,
+        1739,
+        1748,
+        1800,
+        1906,
+        1942,
+        2100,
+        2301,
+        2392,
+        2425,
+        2487
+      ],
+      "wins_from_nonunknown": [
+        61,
+        1353,
+        1871,
+        2426,
+        290,
+        393,
+        2405,
+        2535
+      ],
+      "by_gold_answer_class": {
+        "yes_no": {
+          "n": 120,
+          "old_correct": 24.0,
+          "new_correct": 70.0
+        },
+        "other": {
+          "n": 80,
+          "old_correct": 51.0,
+          "new_correct": 55.0
+        }
+      },
+      "output_distribution": {
+        "other": 75,
+        "no": 68,
+        "yes": 52,
+        "unknown": 5
+      },
+      "by_question_type": {
+        "comparison_query": {
+          "wins": [
+            724,
+            754,
+            1224,
+            1353,
+            1365,
+            1847,
+            1871,
+            2004,
+            2076,
+            2113,
+            2170,
+            2338,
+            2426,
+            602,
+            932,
+            997,
+            1051,
+            1310,
+            1509,
+            1596,
+            1942,
+            2100,
+            2425,
+            2487
+          ],
+          "losses": [
+            85,
+            1835
+          ]
+        },
+        "inference_query": {
+          "wins": [
+            61,
+            739,
+            1555,
+            131,
+            290,
+            393,
+            2405,
+            2535
+          ],
+          "losses": [
+            1183,
+            874,
+            954,
+            1030
+          ]
+        },
+        "temporal_query": {
+          "wins": [
+            786,
+            1160,
+            1182,
+            1320,
+            1673,
+            1864,
+            2155,
+            2491,
+            29,
+            81,
+            359,
+            372,
+            634,
+            1209,
+            1251,
+            1318,
+            1339,
+            1664,
+            1721,
+            1739,
+            1748,
+            1800,
+            1906,
+            2301,
+            2392
+          ],
+          "losses": [
+            775
+          ]
+        }
+      }
+    },
+    "citation10": {
+      "wins": [
+        61,
+        724,
+        730,
+        739,
+        754,
+        786,
+        839,
+        960,
+        1060,
+        1160,
+        1182,
+        1217,
+        1224,
+        1306,
+        1320,
+        1324,
+        1365,
+        1402,
+        1435,
+        1504,
+        1555,
+        1582,
+        1673,
+        1847,
+        1871,
+        2004,
+        2069,
+        2113,
+        2155,
+        2170,
+        2294,
+        2338,
+        2426,
+        2477,
+        2534,
+        29,
+        81,
+        131,
+        290,
+        359,
+        360,
+        372,
+        393,
+        416,
+        422,
+        443,
+        602,
+        634,
+        932,
+        1051,
+        1089,
+        1153,
+        1209,
+        1310,
+        1339,
+        1596,
+        1664,
+        1748,
+        1765,
+        1800,
+        1826,
+        1836,
+        1906,
+        1942,
+        2100,
+        2405,
+        2415,
+        2425,
+        2487,
+        2554
+      ],
+      "losses": [
+        1894,
+        2481
+      ],
+      "wins_from_unknown": [
+        724,
+        730,
+        739,
+        754,
+        786,
+        839,
+        960,
+        1160,
+        1182,
+        1224,
+        1306,
+        1320,
+        1324,
+        1365,
+        1402,
+        1555,
+        1582,
+        1673,
+        1847,
+        2004,
+        2113,
+        2155,
+        2170,
+        2338,
+        2477,
+        2534,
+        29,
+        81,
+        131,
+        359,
+        360,
+        372,
+        416,
+        422,
+        443,
+        602,
+        634,
+        932,
+        1051,
+        1089,
+        1153,
+        1209,
+        1310,
+        1339,
+        1596,
+        1664,
+        1748,
+        1765,
+        1800,
+        1826,
+        1836,
+        1906,
+        1942,
+        2100,
+        2425,
+        2487,
+        2554
+      ],
+      "wins_from_nonunknown": [
+        61,
+        1060,
+        1217,
+        1435,
+        1504,
+        1871,
+        2069,
+        2294,
+        2426,
+        290,
+        393,
+        2405,
+        2415
+      ],
+      "by_gold_answer_class": {
+        "yes_no": {
+          "n": 120,
+          "old_correct": 24.0,
+          "new_correct": 80.0
+        },
+        "other": {
+          "n": 80,
+          "old_correct": 51.0,
+          "new_correct": 63.0
+        }
+      },
+      "output_distribution": {
+        "other": 74,
+        "yes": 74,
+        "no": 52
+      },
+      "by_question_type": {
+        "comparison_query": {
+          "wins": [
+            724,
+            754,
+            960,
+            1224,
+            1365,
+            1402,
+            1582,
+            1847,
+            1871,
+            2004,
+            2069,
+            2113,
+            2170,
+            2338,
+            2426,
+            416,
+            422,
+            443,
+            602,
+            932,
+            1051,
+            1310,
+            1596,
+            1765,
+            1942,
+            2100,
+            2425,
+            2487,
+            2554
+          ],
+          "losses": [
+            1894,
+            2481
+          ]
+        },
+        "inference_query": {
+          "wins": [
+            61,
+            739,
+            1060,
+            1555,
+            131,
+            290,
+            393,
+            1153,
+            2405
+          ],
+          "losses": []
+        },
+        "temporal_query": {
+          "wins": [
+            730,
+            786,
+            839,
+            1160,
+            1182,
+            1217,
+            1306,
+            1320,
+            1324,
+            1435,
+            1504,
+            1673,
+            2155,
+            2294,
+            2477,
+            2534,
+            29,
+            81,
+            359,
+            360,
+            372,
+            634,
+            1089,
+            1209,
+            1339,
+            1664,
+            1748,
+            1800,
+            1826,
+            1836,
+            1906,
+            2415
+          ],
+          "losses": []
+        }
+      }
+    },
+    "citation_meta10": {
+      "wins": [
+        61,
+        272,
+        724,
+        730,
+        739,
+        754,
+        786,
+        960,
+        1060,
+        1160,
+        1182,
+        1224,
+        1296,
+        1324,
+        1353,
+        1504,
+        1555,
+        1568,
+        1673,
+        1847,
+        1871,
+        1925,
+        2069,
+        2113,
+        2155,
+        2338,
+        2477,
+        2534,
+        7,
+        29,
+        81,
+        131,
+        242,
+        290,
+        360,
+        372,
+        393,
+        416,
+        422,
+        443,
+        602,
+        634,
+        932,
+        1051,
+        1089,
+        1153,
+        1159,
+        1209,
+        1310,
+        1339,
+        1369,
+        1509,
+        1596,
+        1739,
+        1748,
+        1765,
+        1800,
+        1836,
+        1906,
+        1942,
+        2114,
+        2405,
+        2415,
+        2425,
+        2487,
+        2554
+      ],
+      "losses": [
+        1894,
+        2481,
+        1835
+      ],
+      "wins_from_unknown": [
+        272,
+        724,
+        730,
+        739,
+        754,
+        786,
+        960,
+        1160,
+        1182,
+        1224,
+        1296,
+        1324,
+        1555,
+        1568,
+        1673,
+        1847,
+        1925,
+        2113,
+        2155,
+        2338,
+        2477,
+        2534,
+        7,
+        29,
+        81,
+        131,
+        242,
+        360,
+        372,
+        416,
+        422,
+        443,
+        602,
+        634,
+        932,
+        1051,
+        1089,
+        1153,
+        1209,
+        1310,
+        1339,
+        1369,
+        1509,
+        1596,
+        1739,
+        1748,
+        1765,
+        1800,
+        1836,
+        1906,
+        1942,
+        2114,
+        2425,
+        2487,
+        2554
+      ],
+      "wins_from_nonunknown": [
+        61,
+        1060,
+        1353,
+        1504,
+        1871,
+        2069,
+        290,
+        393,
+        1159,
+        2405,
+        2415
+      ],
+      "by_gold_answer_class": {
+        "yes_no": {
+          "n": 120,
+          "old_correct": 24.0,
+          "new_correct": 76.0
+        },
+        "other": {
+          "n": 80,
+          "old_correct": 51.0,
+          "new_correct": 62.0
+        }
+      },
+      "output_distribution": {
+        "other": 75,
+        "yes": 81,
+        "no": 43,
+        "unknown": 1
+      },
+      "by_question_type": {
+        "comparison_query": {
+          "wins": [
+            724,
+            754,
+            960,
+            1224,
+            1353,
+            1568,
+            1847,
+            1871,
+            1925,
+            2069,
+            2113,
+            2338,
+            7,
+            416,
+            422,
+            443,
+            602,
+            932,
+            1051,
+            1310,
+            1369,
+            1509,
+            1596,
+            1765,
+            1942,
+            2425,
+            2487,
+            2554
+          ],
+          "losses": [
+            1894,
+            2481,
+            1835
+          ]
+        },
+        "inference_query": {
+          "wins": [
+            61,
+            739,
+            1060,
+            1555,
+            131,
+            290,
+            393,
+            1153,
+            2405
+          ],
+          "losses": []
+        },
+        "temporal_query": {
+          "wins": [
+            272,
+            730,
+            786,
+            1160,
+            1182,
+            1296,
+            1324,
+            1504,
+            1673,
+            2155,
+            2477,
+            2534,
+            29,
+            81,
+            242,
+            360,
+            372,
+            634,
+            1089,
+            1159,
+            1209,
+            1339,
+            1739,
+            1748,
+            1800,
+            1836,
+            1906,
+            2114,
+            2415
+          ],
+          "losses": []
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "query_id": 290,
+      "question": "Who is the individual associated with the crypto exchange FTX, who has been accused of using customer funds for a buyout and is facing multiple charges of fraud and conspiracy, as reported by sources like Fortune, The Verge, and TechCrunch?",
+      "gold": "Sam Bankman-Fried",
+      "predictions": {
+        "top10": "Gary Wang",
+        "task_json10": "Sam Bankman-Fried",
+        "citation10": "Sam Bankman-Fried",
+        "citation_meta10": "Sam Bankman-Fried"
+      },
+      "citation_links": [
+        {
+          "condition": "Sam Bankman-Fried is the individual accused of using customer funds for a buyout",
+          "sentences": [
+            {
+              "id": "D1S3",
+              "text": "Two of Sam Bankman-Fried's former friends from MIT, who also worked at crypto exchange FTX while living with the company's founder in the Bahamas, took the stand in a Manhattan courtroom this week to testify against their former classmate, confidant, and boss — a man who allegedly ran a crypto empire that defrauded thousands of customers out of billions of dollars. ",
+              "id_exists": true
+            },
+            {
+              "id": "D2S4",
+              "text": "FTX’s co-founder and CTO Gary Wang testified Thursday on the extent to which Alameda Research was used for whatever purposes he and SBF saw fit. ",
+              "id_exists": true
+            },
+            {
+              "id": "D3S8",
+              "text": "He co-founded FTX in 2019 as a complement to Alameda, to help bring in revenue and liquidity for the trading arm.\n\n",
+              "id_exists": true
+            }
+          ]
+        },
+        {
+          "condition": "Sam Bankman-Fried is facing multiple charges of fraud and conspiracy",
+          "sentences": [
+            {
+              "id": "D1S4",
+              "text": "Gary Wang, the lesser-known co-founder of FTX, was asked by Assistant U.S. Attorney Nicolas Roos on Thursday, \"Did you commit financial crimes while working at FTX?\" \"Yes,\" responded Wang. ",
+              "id_exists": true
+            },
+            {
+              "id": "D2S5",
+              "text": "The crypto trading firm, according to Wang, pulled funding directly from FTX customers, whose transactions would be funneled toward Alameda and then directed elsewhere.\n\n",
+              "id_exists": true
+            },
+            {
+              "id": "D3S7",
+              "text": "Before FTX, Bankman-Fried co-founded crypto-trading firm Alameda Research in 2017. ",
+              "id_exists": true
+            }
+          ]
+        },
+        {
+          "condition": "Sam Bankman-Fried is the founder of the crypto exchange FTX",
+          "sentences": [
+            {
+              "id": "D3S8",
+              "text": "He co-founded FTX in 2019 as a complement to Alameda, to help bring in revenue and liquidity for the trading arm.\n\n",
+              "id_exists": true
+            },
+            {
+              "id": "D4S5",
+              "text": "They’re also facing civil penalties from the U.S. Securities and Exchange Commission (SEC) and Commodity Futures Trading Commission (CFTC) alongside the criminal charges. ",
+              "id_exists": true
+            },
+            {
+              "id": "D5S1",
+              "text": ", the founder of failed cryptocurrency exchange FTX, is on trial for seven counts of wire fraud and conspiracy. ",
+              "id_exists": true
+            }
+          ]
+        }
+      ],
+      "manual_note": "기존 Gary Wang에서 Sam Bankman-Fried로 변경. 지시문이 인물 혼동에 영향을 주었을 가능성이나 내부 원인은 미확인."
+    },
+    {
+      "query_id": 724,
+      "question": "Does the Insidesport article suggest that English players in the IPL may not be available for the playoffs, while The New York Times article discusses the Los Angeles Dodgers' performance in the 2020 expanded playoffs without mentioning any player availability issues?",
+      "gold": "Yes",
+      "predictions": {
+        "top10": "Unknown",
+        "task_json10": "Yes",
+        "citation10": "Yes",
+        "citation_meta10": "Yes"
+      },
+      "citation_links": [
+        {
+          "condition": "English players in the IPL may not be available for the playoffs",
+          "sentences": [
+            {
+              "id": "D6S7",
+              "text": "However, uncapped Indians such as Shubham Dubey and Sameer Rizvi too stole the show, bagging big contracts for their performances in regional T20 leagues.\n\n",
+              "id_exists": true
+            }
+          ]
+        },
+        {
+          "condition": "The New York Times article discusses the Los Angeles Dodgers' performance in the 2020 expanded playoffs without mentioning any player availability issues",
+          "sentences": [
+            {
+              "id": "D7S11",
+              "text": "The Dodgers played in all 16 of those during the 2020 expanded playoffs, sweeping the Padres in the NLDS, going seven games with the Braves in the NLCS and then winning the World Series.\n\n",
+              "id_exists": true
+            }
+          ]
+        }
+      ],
+      "manual_note": "정답 Yes와 별개로 D6S7은 인도 선수 계약 내용이며 잉글랜드 선수 출전 가능성을 뒷받침하지 않음. D7S11도 기사 전체에 출전 문제 언급이 없다는 부재 주장을 단독으로 증명하지 않음."
+    },
+    {
+      "query_id": 2405,
+      "question": "Which rugby team, recently aiming to end their leaders' careers positively, suffered home defeats to Ireland, South Africa, and Argentina, and had their consistent safe handling challenged by the blitz defence of a team they faced in a controversial and dramatic final, according to reports from 'The Independent - Sports' and multiple articles from 'The Roar | Sports Writers Blog'?",
+      "gold": "All Blacks",
+      "predictions": {
+        "top10": "New Zealand",
+        "task_json10": "All Blacks",
+        "citation10": "All Blacks",
+        "citation_meta10": "All Blacks"
+      },
+      "citation_links": [
+        {
+          "condition": "The All Blacks suffered home defeats to Ireland, South Africa, and Argentina",
+          "sentences": [
+            {
+              "id": "D2S2",
+              "text": "But here they had a legitimate chance to reverse the curse. ",
+              "id_exists": true
+            },
+            {
+              "id": "D3S6",
+              "text": "It comes despite Argentina knocking over the All Blacks last year in Christchurch, as well as a maiden defeat in 2020 in Sydney.\n\n",
+              "id_exists": true
+            },
+            {
+              "id": "D4S3",
+              "text": "Dominant wins over Argentina, Japan and Chile sealed passage to the last eight, and after being given an almighty scare by Samoa in their final pool match, England overcame a Fijian fightback in Marseille to triumph 30-24. ",
+              "id_exists": true
+            }
+          ]
+        },
+        {
+          "condition": "The All Blacks had their consistent safe handling challenged by the blitz defence of a team they faced in a controversial and dramatic final",
+          "sentences": [
+            {
+              "id": "D10S1",
+              "text": "will call time on their international careers at week’s end.\n\n",
+              "id_exists": true
+            }
+          ]
+        }
+      ],
+      "manual_note": "기존 New Zealand와 정답 All Blacks는 같은 뉴질랜드 럭비 대표팀을 지칭할 수 있음. EM 개선을 모두 새로운 사실 추론 성공으로 해석하면 안 됨."
+    }
+  ],
+  "case_scope": "Purposive diagnostic examples, not a representative estimate of semantic citation accuracy. No automated semantic entailment judgment."
+}
