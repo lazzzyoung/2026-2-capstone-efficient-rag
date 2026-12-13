@@ -1,0 +1,5 @@
+"""Request a clean stop after the current question/request finishes."""
+from pathlib import Path
+H = Path(__file__).resolve().parent
+(H / 'STOP').write_text('User requested pause. Finish current item, then stop.\n')
+print('현재 질문/요청을 마친 뒤 중단합니다. 완료된 결과는 남습니다.')
