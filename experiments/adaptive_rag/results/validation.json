@@ -1,0 +1,98 @@
+{
+  "status": "passed",
+  "scope": "T5-small routing + cached-answer replay + confidence intervention; not full paper reproduction",
+  "checks": [
+    "3000 queries x 3 cached routes complete",
+    "9000 recomputed EM flags exactly match official correct-ID labels",
+    "train/validation/test normalized question overlap absent",
+    "threshold 0.60 and checkpoint selected without test outcomes",
+    "all changed routes are low-confidence A/B -> C",
+    "no new answer generation"
+  ],
+  "archived_aggregate_metric_mismatches": [
+    {
+      "dataset": "2wikimultihopqa",
+      "route": "B",
+      "em": 0.4,
+      "f1": 0.45700908149821196,
+      "steps": 1.0,
+      "official_em": 0.4,
+      "official_f1": 0.459,
+      "em_matches_round3": true,
+      "f1_matches_round3": false
+    },
+    {
+      "dataset": "2wikimultihopqa",
+      "route": "C",
+      "em": 0.47,
+      "f1": 0.558271352560483,
+      "steps": 4.166,
+      "official_em": 0.474,
+      "official_f1": 0.564,
+      "em_matches_round3": false,
+      "f1_matches_round3": false
+    },
+    {
+      "dataset": "hotpotqa",
+      "route": "A",
+      "em": 0.166,
+      "f1": 0.2270882395382396,
+      "steps": 0.0,
+      "official_em": 0.168,
+      "official_f1": 0.223,
+      "em_matches_round3": false,
+      "f1_matches_round3": false
+    },
+    {
+      "dataset": "hotpotqa",
+      "route": "B",
+      "em": 0.344,
+      "f1": 0.4615068431568434,
+      "steps": 1.0,
+      "official_em": 0.344,
+      "official_f1": 0.451,
+      "em_matches_round3": true,
+      "f1_matches_round3": false
+    },
+    {
+      "dataset": "hotpotqa",
+      "route": "C",
+      "em": 0.446,
+      "f1": 0.5654266955266957,
+      "steps": 5.532,
+      "official_em": 0.448,
+      "official_f1": 0.558,
+      "em_matches_round3": false,
+      "f1_matches_round3": false
+    },
+    {
+      "dataset": "musique",
+      "route": "A",
+      "em": 0.024,
+      "f1": 0.10372738927738923,
+      "steps": 0.0,
+      "official_em": 0.024,
+      "official_f1": 0.097,
+      "em_matches_round3": true,
+      "f1_matches_round3": false
+    },
+    {
+      "dataset": "musique",
+      "route": "C",
+      "em": 0.206,
+      "f1": 0.3060566547831254,
+      "steps": 3.6,
+      "official_em": 0.208,
+      "official_f1": 0.305,
+      "em_matches_round3": false,
+      "f1_matches_round3": false
+    }
+  ],
+  "metric_note": "uniform official SQuAD helper + answer_extractor over processed answer spans; differs from native alias-aware scoring and some archived metrics; do not equate with paper table",
+  "hashes": {
+    "summary.json": "7db847f6026009fcb6df2cd985915611066f9b94894ad26dbaeb874c6ef5d066",
+    "per_query.csv": "129c8c2a82a2c77142db2aa49c3b3e3755c702803f4973a57c141c9135b1893f",
+    "replay.npz": "41a9d235477d1ca775bdbb2c1aa960eb99043b3041186e4694147d92c73737e3",
+    "protocol.json": "09ebad4e79bf0e2de5fa1b545eba188d6e1b438aa750a9e6f2bf2a42b09a634f"
+  }
+}

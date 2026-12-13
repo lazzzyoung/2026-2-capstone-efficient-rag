@@ -1,0 +1,3875 @@
+{
+  "sha": "0c88670af8707667eb5c1163151bb5ce61b14acb",
+  "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/0c88670af8707667eb5c1163151bb5ce61b14acb",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d63c8b1b120d066394c95501d374651a0896ddea",
+      "size": 311,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/d63c8b1b120d066394c95501d374651a0896ddea"
+    },
+    {
+      "path": ".llm_server_address.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5e5d134c2929bffa57a95cf407f2b58ddd0d2d12",
+      "size": 58,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/5e5d134c2929bffa57a95cf407f2b58ddd0d2d12"
+    },
+    {
+      "path": ".retriever_address.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "56058eb4a4a1be3f94f5e4092fb43bce24349470",
+      "size": 58,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/56058eb4a4a1be3f94f5e4092fb43bce24349470"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "29f81d812f3e768fa89638d1f72920dbfd1413a8",
+      "size": 11558,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/29f81d812f3e768fa89638d1f72920dbfd1413a8"
+    },
+    {
+      "path": "README.md",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9025716054224616f83bc0dc954c22a67c87c244",
+      "size": 10917,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9025716054224616f83bc0dc954c22a67c87c244"
+    },
+    {
+      "path": "base_configs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4aedd9213c5fbae51a0ec9a3ce3c2ceb614c1860",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/4aedd9213c5fbae51a0ec9a3ce3c2ceb614c1860"
+    },
+    {
+      "path": "base_configs/ircot_qa_flan_t5_xl_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "818f67ad972ef277967101ad663ef8f8e7d70dbc",
+      "size": 6793,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/818f67ad972ef277967101ad663ef8f8e7d70dbc"
+    },
+    {
+      "path": "base_configs/ircot_qa_flan_t5_xl_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "cb280a5913e5fea62b0bdf92b85d2f4450464bcc",
+      "size": 6786,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/cb280a5913e5fea62b0bdf92b85d2f4450464bcc"
+    },
+    {
+      "path": "base_configs/ircot_qa_flan_t5_xl_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "eae9bb70afc394e3d070df97e13bfaac0733f4ac",
+      "size": 6785,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/eae9bb70afc394e3d070df97e13bfaac0733f4ac"
+    },
+    {
+      "path": "base_configs/ircot_qa_flan_t5_xl_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8d05dc6cc4b1bbaad36b7946ec309ab90e41fef1",
+      "size": 6773,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/8d05dc6cc4b1bbaad36b7946ec309ab90e41fef1"
+    },
+    {
+      "path": "base_configs/ircot_qa_flan_t5_xl_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d5bcc17b479f3d7f303cc8b0457ce525d6521588",
+      "size": 6779,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/d5bcc17b479f3d7f303cc8b0457ce525d6521588"
+    },
+    {
+      "path": "base_configs/ircot_qa_flan_t5_xl_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0edeb09bdeca0545ad37fe3989048ee815f69bae",
+      "size": 6781,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0edeb09bdeca0545ad37fe3989048ee815f69bae"
+    },
+    {
+      "path": "base_configs/ircot_qa_flan_t5_xxl_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "16317f1084b75d273179744b8c9b7c3726fcd3be",
+      "size": 6796,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/16317f1084b75d273179744b8c9b7c3726fcd3be"
+    },
+    {
+      "path": "base_configs/ircot_qa_flan_t5_xxl_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "cfdfab5073e80b6e58f293f472461a7b3d4209dc",
+      "size": 6789,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/cfdfab5073e80b6e58f293f472461a7b3d4209dc"
+    },
+    {
+      "path": "base_configs/ircot_qa_flan_t5_xxl_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5300b13055b4be3bb0a3cfd621655383435faebf",
+      "size": 6788,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/5300b13055b4be3bb0a3cfd621655383435faebf"
+    },
+    {
+      "path": "base_configs/ircot_qa_flan_t5_xxl_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3f71b4999b10260fa806f5c6ea57e553d8bc3c97",
+      "size": 6776,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/3f71b4999b10260fa806f5c6ea57e553d8bc3c97"
+    },
+    {
+      "path": "base_configs/ircot_qa_flan_t5_xxl_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "67a3ad4bea46329b4ebace8c125f1ef5ca35230d",
+      "size": 6782,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/67a3ad4bea46329b4ebace8c125f1ef5ca35230d"
+    },
+    {
+      "path": "base_configs/ircot_qa_flan_t5_xxl_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "784397c5e3f15f93294a7986c2dce55ee370086b",
+      "size": 6784,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/784397c5e3f15f93294a7986c2dce55ee370086b"
+    },
+    {
+      "path": "base_configs/ircot_qa_gpt_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "799da23572c92ea589bab1af257b31a7c721b807",
+      "size": 6823,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/799da23572c92ea589bab1af257b31a7c721b807"
+    },
+    {
+      "path": "base_configs/ircot_qa_gpt_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "fd02ffcafd04827158f5583cd90459ffb9798bc1",
+      "size": 6816,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/fd02ffcafd04827158f5583cd90459ffb9798bc1"
+    },
+    {
+      "path": "base_configs/ircot_qa_gpt_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ea84f2c6dc863c04e8950e27453eed5e5cd89c4f",
+      "size": 6815,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/ea84f2c6dc863c04e8950e27453eed5e5cd89c4f"
+    },
+    {
+      "path": "base_configs/ircot_qa_gpt_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6d25383500748baf7b2c0a4e80d3e89f37348dd9",
+      "size": 6807,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6d25383500748baf7b2c0a4e80d3e89f37348dd9"
+    },
+    {
+      "path": "base_configs/ircot_qa_gpt_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "41f2a9b7c11d40ed82f58c64250a897a64928562",
+      "size": 6813,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/41f2a9b7c11d40ed82f58c64250a897a64928562"
+    },
+    {
+      "path": "base_configs/ircot_qa_gpt_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "57df945aa088bdabecba155fe13d0e4de7dcf6d5",
+      "size": 6815,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/57df945aa088bdabecba155fe13d0e4de7dcf6d5"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_flan_t5_xl_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "818f67ad972ef277967101ad663ef8f8e7d70dbc",
+      "size": 6793,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/818f67ad972ef277967101ad663ef8f8e7d70dbc"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_flan_t5_xl_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "cb280a5913e5fea62b0bdf92b85d2f4450464bcc",
+      "size": 6786,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/cb280a5913e5fea62b0bdf92b85d2f4450464bcc"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_flan_t5_xl_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "eae9bb70afc394e3d070df97e13bfaac0733f4ac",
+      "size": 6785,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/eae9bb70afc394e3d070df97e13bfaac0733f4ac"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_flan_t5_xl_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "389c895ecb8e9d8e37c3518eaf6fa2c8c1aeceb5",
+      "size": 7333,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/389c895ecb8e9d8e37c3518eaf6fa2c8c1aeceb5"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_flan_t5_xl_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9f9eff8e64e59d21d5d49fd2fa5d3e5abcb23991",
+      "size": 7897,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9f9eff8e64e59d21d5d49fd2fa5d3e5abcb23991"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_flan_t5_xl_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "293511efdd307a5f7ac7dd329b9a9452c0481887",
+      "size": 7341,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/293511efdd307a5f7ac7dd329b9a9452c0481887"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_flan_t5_xxl_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "16317f1084b75d273179744b8c9b7c3726fcd3be",
+      "size": 6796,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/16317f1084b75d273179744b8c9b7c3726fcd3be"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_flan_t5_xxl_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "cfdfab5073e80b6e58f293f472461a7b3d4209dc",
+      "size": 6789,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/cfdfab5073e80b6e58f293f472461a7b3d4209dc"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_flan_t5_xxl_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5300b13055b4be3bb0a3cfd621655383435faebf",
+      "size": 6788,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/5300b13055b4be3bb0a3cfd621655383435faebf"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_flan_t5_xxl_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "61746f32443642cad2bfdb735346fe9c7ec57fd3",
+      "size": 7336,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/61746f32443642cad2bfdb735346fe9c7ec57fd3"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_flan_t5_xxl_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "89a21c4938551447950b753c89161ed66ee3fe13",
+      "size": 7900,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/89a21c4938551447950b753c89161ed66ee3fe13"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_flan_t5_xxl_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e7fcff0f7ae2c3bbec677a4f4d74791781ae5cde",
+      "size": 7344,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e7fcff0f7ae2c3bbec677a4f4d74791781ae5cde"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_gpt_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "799da23572c92ea589bab1af257b31a7c721b807",
+      "size": 6823,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/799da23572c92ea589bab1af257b31a7c721b807"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_gpt_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "fd02ffcafd04827158f5583cd90459ffb9798bc1",
+      "size": 6816,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/fd02ffcafd04827158f5583cd90459ffb9798bc1"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_gpt_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ea84f2c6dc863c04e8950e27453eed5e5cd89c4f",
+      "size": 6815,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/ea84f2c6dc863c04e8950e27453eed5e5cd89c4f"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_gpt_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6d25383500748baf7b2c0a4e80d3e89f37348dd9",
+      "size": 6807,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6d25383500748baf7b2c0a4e80d3e89f37348dd9"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_gpt_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "41f2a9b7c11d40ed82f58c64250a897a64928562",
+      "size": 6813,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/41f2a9b7c11d40ed82f58c64250a897a64928562"
+    },
+    {
+      "path": "base_configs/ircot_qa_val_gpt_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "57df945aa088bdabecba155fe13d0e4de7dcf6d5",
+      "size": 6815,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/57df945aa088bdabecba155fe13d0e4de7dcf6d5"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xl_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "432fdd2f47410e5efd66d95c5594e7d8d6814d9e",
+      "size": 4613,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/432fdd2f47410e5efd66d95c5594e7d8d6814d9e"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xl_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "be7c593b75e7c03519ba7f8b94b0040d02c898dc",
+      "size": 4606,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/be7c593b75e7c03519ba7f8b94b0040d02c898dc"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xl_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4a99b4f93389df57d625d6a3095f804d58492b47",
+      "size": 4605,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4a99b4f93389df57d625d6a3095f804d58492b47"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xl_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8b30698838759fed3724dd0d23ddceb43640f0c2",
+      "size": 5153,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/8b30698838759fed3724dd0d23ddceb43640f0c2"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xl_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3eb90ae3ae851e3a9de4727ff93796fe18e0efd5",
+      "size": 5159,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/3eb90ae3ae851e3a9de4727ff93796fe18e0efd5"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xl_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "43b619684039b7648d83c667c31be75dfb9b9a8a",
+      "size": 5161,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/43b619684039b7648d83c667c31be75dfb9b9a8a"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xl_tydiqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ae6995dabd4652f52da5f70d71b0aebf022402e7",
+      "size": 5161,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/ae6995dabd4652f52da5f70d71b0aebf022402e7"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xxl_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c5579a19fb2f9f497cfaed28a8825a94d952108c",
+      "size": 4615,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c5579a19fb2f9f497cfaed28a8825a94d952108c"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xxl_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ce1ac047102585b90989feefbbe9543c5804b57d",
+      "size": 4608,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/ce1ac047102585b90989feefbbe9543c5804b57d"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xxl_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "dfa13e22f41e5daf8eebebe33bfceaed0266ed36",
+      "size": 4607,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/dfa13e22f41e5daf8eebebe33bfceaed0266ed36"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xxl_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f833f018e67308ab76d5d7ead81212b8e6eb44a2",
+      "size": 5155,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f833f018e67308ab76d5d7ead81212b8e6eb44a2"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xxl_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "820ff9226b0c8ce11ab52f58f6767378c9ffd0ca",
+      "size": 5161,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/820ff9226b0c8ce11ab52f58f6767378c9ffd0ca"
+    },
+    {
+      "path": "base_configs/nor_qa_flan_t5_xxl_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9e99221b8bc3b33660706709e5a5019f4420011b",
+      "size": 5163,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9e99221b8bc3b33660706709e5a5019f4420011b"
+    },
+    {
+      "path": "base_configs/nor_qa_gpt_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "282b33cc0833bf081ba9b66d6691453854c3313c",
+      "size": 4215,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/282b33cc0833bf081ba9b66d6691453854c3313c"
+    },
+    {
+      "path": "base_configs/nor_qa_gpt_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6bc76be6bc3becd12e60dd2ab765e1e7182b9039",
+      "size": 4208,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6bc76be6bc3becd12e60dd2ab765e1e7182b9039"
+    },
+    {
+      "path": "base_configs/nor_qa_gpt_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c3adabaa8a507ba3427c8797478c01c6ad2c470d",
+      "size": 4207,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c3adabaa8a507ba3427c8797478c01c6ad2c470d"
+    },
+    {
+      "path": "base_configs/nor_qa_gpt_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "fa2809f42683fb8698d6fce3be27bbaa545076d8",
+      "size": 4755,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/fa2809f42683fb8698d6fce3be27bbaa545076d8"
+    },
+    {
+      "path": "base_configs/nor_qa_gpt_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4c792beb70341f66385e1ae797ab8dfba941b9a3",
+      "size": 4761,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4c792beb70341f66385e1ae797ab8dfba941b9a3"
+    },
+    {
+      "path": "base_configs/nor_qa_gpt_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "581428b5cced7e3a75ef51e3071c7cb2b0e14fa3",
+      "size": 4763,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/581428b5cced7e3a75ef51e3071c7cb2b0e14fa3"
+    },
+    {
+      "path": "base_configs/nor_qa_val_flan_t5_xl_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "432fdd2f47410e5efd66d95c5594e7d8d6814d9e",
+      "size": 4613,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/432fdd2f47410e5efd66d95c5594e7d8d6814d9e"
+    },
+    {
+      "path": "base_configs/nor_qa_val_flan_t5_xl_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "be7c593b75e7c03519ba7f8b94b0040d02c898dc",
+      "size": 4606,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/be7c593b75e7c03519ba7f8b94b0040d02c898dc"
+    },
+    {
+      "path": "base_configs/nor_qa_val_flan_t5_xl_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4a99b4f93389df57d625d6a3095f804d58492b47",
+      "size": 4605,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4a99b4f93389df57d625d6a3095f804d58492b47"
+    },
+    {
+      "path": "base_configs/nor_qa_val_flan_t5_xl_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8b30698838759fed3724dd0d23ddceb43640f0c2",
+      "size": 5153,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/8b30698838759fed3724dd0d23ddceb43640f0c2"
+    },
+    {
+      "path": "base_configs/nor_qa_val_flan_t5_xl_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3eb90ae3ae851e3a9de4727ff93796fe18e0efd5",
+      "size": 5159,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/3eb90ae3ae851e3a9de4727ff93796fe18e0efd5"
+    },
+    {
+      "path": "base_configs/nor_qa_val_flan_t5_xl_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "43b619684039b7648d83c667c31be75dfb9b9a8a",
+      "size": 5161,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/43b619684039b7648d83c667c31be75dfb9b9a8a"
+    },
+    {
+      "path": "base_configs/nor_qa_val_flan_t5_xxl_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c5579a19fb2f9f497cfaed28a8825a94d952108c",
+      "size": 4615,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c5579a19fb2f9f497cfaed28a8825a94d952108c"
+    },
+    {
+      "path": "base_configs/nor_qa_val_flan_t5_xxl_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ce1ac047102585b90989feefbbe9543c5804b57d",
+      "size": 4608,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/ce1ac047102585b90989feefbbe9543c5804b57d"
+    },
+    {
+      "path": "base_configs/nor_qa_val_flan_t5_xxl_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "dfa13e22f41e5daf8eebebe33bfceaed0266ed36",
+      "size": 4607,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/dfa13e22f41e5daf8eebebe33bfceaed0266ed36"
+    },
+    {
+      "path": "base_configs/nor_qa_val_flan_t5_xxl_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f833f018e67308ab76d5d7ead81212b8e6eb44a2",
+      "size": 5155,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f833f018e67308ab76d5d7ead81212b8e6eb44a2"
+    },
+    {
+      "path": "base_configs/nor_qa_val_flan_t5_xxl_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "820ff9226b0c8ce11ab52f58f6767378c9ffd0ca",
+      "size": 5161,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/820ff9226b0c8ce11ab52f58f6767378c9ffd0ca"
+    },
+    {
+      "path": "base_configs/nor_qa_val_flan_t5_xxl_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9e99221b8bc3b33660706709e5a5019f4420011b",
+      "size": 5163,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9e99221b8bc3b33660706709e5a5019f4420011b"
+    },
+    {
+      "path": "base_configs/nor_qa_val_gpt_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "282b33cc0833bf081ba9b66d6691453854c3313c",
+      "size": 4215,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/282b33cc0833bf081ba9b66d6691453854c3313c"
+    },
+    {
+      "path": "base_configs/nor_qa_val_gpt_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6bc76be6bc3becd12e60dd2ab765e1e7182b9039",
+      "size": 4208,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6bc76be6bc3becd12e60dd2ab765e1e7182b9039"
+    },
+    {
+      "path": "base_configs/nor_qa_val_gpt_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c3adabaa8a507ba3427c8797478c01c6ad2c470d",
+      "size": 4207,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c3adabaa8a507ba3427c8797478c01c6ad2c470d"
+    },
+    {
+      "path": "base_configs/nor_qa_val_gpt_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "fa2809f42683fb8698d6fce3be27bbaa545076d8",
+      "size": 4755,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/fa2809f42683fb8698d6fce3be27bbaa545076d8"
+    },
+    {
+      "path": "base_configs/nor_qa_val_gpt_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4c792beb70341f66385e1ae797ab8dfba941b9a3",
+      "size": 4761,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4c792beb70341f66385e1ae797ab8dfba941b9a3"
+    },
+    {
+      "path": "base_configs/nor_qa_val_gpt_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "581428b5cced7e3a75ef51e3071c7cb2b0e14fa3",
+      "size": 4763,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/581428b5cced7e3a75ef51e3071c7cb2b0e14fa3"
+    },
+    {
+      "path": "base_configs/oner_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "11ceba406ab60a2809309c2b012fe900732a797a",
+      "size": 3823,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/11ceba406ab60a2809309c2b012fe900732a797a"
+    },
+    {
+      "path": "base_configs/oner_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9271ca37c82f5d1373fbd312c79bf24382c12125",
+      "size": 3816,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9271ca37c82f5d1373fbd312c79bf24382c12125"
+    },
+    {
+      "path": "base_configs/oner_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a7d899a8dab42c284812ee1bccc228b505481007",
+      "size": 3815,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a7d899a8dab42c284812ee1bccc228b505481007"
+    },
+    {
+      "path": "base_configs/oner_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "1ea46332332760ad5e96fb09e6e0d9e477830898",
+      "size": 3803,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/1ea46332332760ad5e96fb09e6e0d9e477830898"
+    },
+    {
+      "path": "base_configs/oner_qa_flan_t5_xl_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4cb53753e5a471bfc2b688f30f52c3b24c30e5b2",
+      "size": 5237,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4cb53753e5a471bfc2b688f30f52c3b24c30e5b2"
+    },
+    {
+      "path": "base_configs/oner_qa_flan_t5_xl_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "57d3f244504884b0ab88868abe6d04eb798d6a3b",
+      "size": 5230,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/57d3f244504884b0ab88868abe6d04eb798d6a3b"
+    },
+    {
+      "path": "base_configs/oner_qa_flan_t5_xl_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "50ff4d22d472a18025aa26f103b7ee3e221c2cdd",
+      "size": 5229,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/50ff4d22d472a18025aa26f103b7ee3e221c2cdd"
+    },
+    {
+      "path": "base_configs/oner_qa_flan_t5_xl_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "02d40d59d119c63b533a3e482949cab9209a62bf",
+      "size": 5777,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/02d40d59d119c63b533a3e482949cab9209a62bf"
+    },
+    {
+      "path": "base_configs/oner_qa_flan_t5_xl_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "da462117a6ce764227a26c2e5e74257fed8d62bf",
+      "size": 5783,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/da462117a6ce764227a26c2e5e74257fed8d62bf"
+    },
+    {
+      "path": "base_configs/oner_qa_flan_t5_xl_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9ae6b2e9f8f1ab465ef35ecf4b90bcf1607939c9",
+      "size": 5785,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9ae6b2e9f8f1ab465ef35ecf4b90bcf1607939c9"
+    },
+    {
+      "path": "base_configs/oner_qa_flan_t5_xxl_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e211d369fef786a0e3322b5ca8b54a8cc2b25eae",
+      "size": 5239,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e211d369fef786a0e3322b5ca8b54a8cc2b25eae"
+    },
+    {
+      "path": "base_configs/oner_qa_flan_t5_xxl_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "29c21f92a9d515747c763596ee366e88553ad553",
+      "size": 5232,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/29c21f92a9d515747c763596ee366e88553ad553"
+    },
+    {
+      "path": "base_configs/oner_qa_flan_t5_xxl_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e0f39e73945afd352175f142aaddec8d498bd79b",
+      "size": 5231,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e0f39e73945afd352175f142aaddec8d498bd79b"
+    },
+    {
+      "path": "base_configs/oner_qa_flan_t5_xxl_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4ad57028277a336ddaf093b1a90b66d16bfad6af",
+      "size": 5779,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4ad57028277a336ddaf093b1a90b66d16bfad6af"
+    },
+    {
+      "path": "base_configs/oner_qa_flan_t5_xxl_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "31cb5a09db0c53eb70deca33d2c50f05afecf385",
+      "size": 5785,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/31cb5a09db0c53eb70deca33d2c50f05afecf385"
+    },
+    {
+      "path": "base_configs/oner_qa_flan_t5_xxl_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9046ed2d2170d0b8b80f1e7a28187d2e6020cfbb",
+      "size": 5787,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9046ed2d2170d0b8b80f1e7a28187d2e6020cfbb"
+    },
+    {
+      "path": "base_configs/oner_qa_gpt_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5108b7d2bee6d8a990214d8bcdf5ebd2db4bf1c6",
+      "size": 4837,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/5108b7d2bee6d8a990214d8bcdf5ebd2db4bf1c6"
+    },
+    {
+      "path": "base_configs/oner_qa_gpt_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "546162c652374a9a1ec92bf624e9cc2459da4afe",
+      "size": 4830,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/546162c652374a9a1ec92bf624e9cc2459da4afe"
+    },
+    {
+      "path": "base_configs/oner_qa_gpt_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6186cc74bbcf168a325debe7ff6a2d7fefe58f5a",
+      "size": 4829,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6186cc74bbcf168a325debe7ff6a2d7fefe58f5a"
+    },
+    {
+      "path": "base_configs/oner_qa_gpt_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c6cb8eb36c962356247a7fe0fb4dad252b13a39e",
+      "size": 5377,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c6cb8eb36c962356247a7fe0fb4dad252b13a39e"
+    },
+    {
+      "path": "base_configs/oner_qa_gpt_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "70c6a2171787dda8289847b1096361860638ae64",
+      "size": 5383,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/70c6a2171787dda8289847b1096361860638ae64"
+    },
+    {
+      "path": "base_configs/oner_qa_gpt_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "db900994a0f05094f01b0a90b36af801376fcf54",
+      "size": 5385,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/db900994a0f05094f01b0a90b36af801376fcf54"
+    },
+    {
+      "path": "base_configs/oner_qa_val_flan_t5_xl_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4cb53753e5a471bfc2b688f30f52c3b24c30e5b2",
+      "size": 5237,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4cb53753e5a471bfc2b688f30f52c3b24c30e5b2"
+    },
+    {
+      "path": "base_configs/oner_qa_val_flan_t5_xl_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "57d3f244504884b0ab88868abe6d04eb798d6a3b",
+      "size": 5230,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/57d3f244504884b0ab88868abe6d04eb798d6a3b"
+    },
+    {
+      "path": "base_configs/oner_qa_val_flan_t5_xl_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "50ff4d22d472a18025aa26f103b7ee3e221c2cdd",
+      "size": 5229,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/50ff4d22d472a18025aa26f103b7ee3e221c2cdd"
+    },
+    {
+      "path": "base_configs/oner_qa_val_flan_t5_xl_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "02d40d59d119c63b533a3e482949cab9209a62bf",
+      "size": 5777,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/02d40d59d119c63b533a3e482949cab9209a62bf"
+    },
+    {
+      "path": "base_configs/oner_qa_val_flan_t5_xl_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "da462117a6ce764227a26c2e5e74257fed8d62bf",
+      "size": 5783,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/da462117a6ce764227a26c2e5e74257fed8d62bf"
+    },
+    {
+      "path": "base_configs/oner_qa_val_flan_t5_xl_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9ae6b2e9f8f1ab465ef35ecf4b90bcf1607939c9",
+      "size": 5785,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9ae6b2e9f8f1ab465ef35ecf4b90bcf1607939c9"
+    },
+    {
+      "path": "base_configs/oner_qa_val_flan_t5_xxl_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e211d369fef786a0e3322b5ca8b54a8cc2b25eae",
+      "size": 5239,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e211d369fef786a0e3322b5ca8b54a8cc2b25eae"
+    },
+    {
+      "path": "base_configs/oner_qa_val_flan_t5_xxl_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "29c21f92a9d515747c763596ee366e88553ad553",
+      "size": 5232,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/29c21f92a9d515747c763596ee366e88553ad553"
+    },
+    {
+      "path": "base_configs/oner_qa_val_flan_t5_xxl_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e0f39e73945afd352175f142aaddec8d498bd79b",
+      "size": 5231,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e0f39e73945afd352175f142aaddec8d498bd79b"
+    },
+    {
+      "path": "base_configs/oner_qa_val_flan_t5_xxl_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4ad57028277a336ddaf093b1a90b66d16bfad6af",
+      "size": 5779,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4ad57028277a336ddaf093b1a90b66d16bfad6af"
+    },
+    {
+      "path": "base_configs/oner_qa_val_flan_t5_xxl_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "31cb5a09db0c53eb70deca33d2c50f05afecf385",
+      "size": 5785,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/31cb5a09db0c53eb70deca33d2c50f05afecf385"
+    },
+    {
+      "path": "base_configs/oner_qa_val_flan_t5_xxl_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9046ed2d2170d0b8b80f1e7a28187d2e6020cfbb",
+      "size": 5787,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9046ed2d2170d0b8b80f1e7a28187d2e6020cfbb"
+    },
+    {
+      "path": "base_configs/oner_qa_val_gpt_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5108b7d2bee6d8a990214d8bcdf5ebd2db4bf1c6",
+      "size": 4837,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/5108b7d2bee6d8a990214d8bcdf5ebd2db4bf1c6"
+    },
+    {
+      "path": "base_configs/oner_qa_val_gpt_hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "546162c652374a9a1ec92bf624e9cc2459da4afe",
+      "size": 4830,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/546162c652374a9a1ec92bf624e9cc2459da4afe"
+    },
+    {
+      "path": "base_configs/oner_qa_val_gpt_musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6186cc74bbcf168a325debe7ff6a2d7fefe58f5a",
+      "size": 4829,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6186cc74bbcf168a325debe7ff6a2d7fefe58f5a"
+    },
+    {
+      "path": "base_configs/oner_qa_val_gpt_nq.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c6cb8eb36c962356247a7fe0fb4dad252b13a39e",
+      "size": 5377,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c6cb8eb36c962356247a7fe0fb4dad252b13a39e"
+    },
+    {
+      "path": "base_configs/oner_qa_val_gpt_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "70c6a2171787dda8289847b1096361860638ae64",
+      "size": 5383,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/70c6a2171787dda8289847b1096361860638ae64"
+    },
+    {
+      "path": "base_configs/oner_qa_val_gpt_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "db900994a0f05094f01b0a90b36af801376fcf54",
+      "size": 5385,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/db900994a0f05094f01b0a90b36af801376fcf54"
+    },
+    {
+      "path": "base_configs/oner_squad.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8fb88e268b8b8a6b901dd818505b827c94303188",
+      "size": 3809,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/8fb88e268b8b8a6b901dd818505b827c94303188"
+    },
+    {
+      "path": "base_configs/oner_trivia.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "567e53798ae20a94d225d97981770b9c89e6bba3",
+      "size": 3811,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/567e53798ae20a94d225d97981770b9c89e6bba3"
+    },
+    {
+      "path": "classifier",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a3fd708f2d6f528225477b2b4a6aab8c81c65147",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/a3fd708f2d6f528225477b2b4a6aab8c81c65147"
+    },
+    {
+      "path": "classifier/postprocess",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "40cadb75aea41ece322f51bd5af381b634c5f8c3",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/40cadb75aea41ece322f51bd5af381b634c5f8c3"
+    },
+    {
+      "path": "classifier/postprocess/postprocess_utils.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5b1e79368fc6d00a0d8d31951ec55a16c5a66f5b",
+      "size": 1925,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/5b1e79368fc6d00a0d8d31951ec55a16c5a66f5b"
+    },
+    {
+      "path": "classifier/postprocess/predict_complexity_on_classification_results.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "89ca0db9b40ef50d911d9ec41e6000298388d07b",
+      "size": 5444,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/89ca0db9b40ef50d911d9ec41e6000298388d07b"
+    },
+    {
+      "path": "classifier/preprocess",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4ea27d48ca5c8aadfdbc581895140bcaf008df31",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/4ea27d48ca5c8aadfdbc581895140bcaf008df31"
+    },
+    {
+      "path": "classifier/preprocess/concat_binary_silver_train.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a7f8f441637724c5a4b46dbbe92dfab19337f1b8",
+      "size": 1379,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a7f8f441637724c5a4b46dbbe92dfab19337f1b8"
+    },
+    {
+      "path": "classifier/preprocess/preprocess_binary_train.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "281dc02b9dbe05f188c24e651ac3629ee7666f2d",
+      "size": 2569,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/281dc02b9dbe05f188c24e651ac3629ee7666f2d"
+    },
+    {
+      "path": "classifier/preprocess/preprocess_predict.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7e84a49b07bf1c643bcde16767b0e7be61c0d31d",
+      "size": 1223,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7e84a49b07bf1c643bcde16767b0e7be61c0d31d"
+    },
+    {
+      "path": "classifier/preprocess/preprocess_silver_train.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "26ac7d33823a0f725b58a56d146e15c0e9af095a",
+      "size": 5908,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/26ac7d33823a0f725b58a56d146e15c0e9af095a"
+    },
+    {
+      "path": "classifier/preprocess/preprocess_silver_train_gpt.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8746c65063934f1279905df656523741f1f61235",
+      "size": 5872,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/8746c65063934f1279905df656523741f1f61235"
+    },
+    {
+      "path": "classifier/preprocess/preprocess_silver_valid.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b974edf34c7242db71707e97cc7390ed74590e38",
+      "size": 5774,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b974edf34c7242db71707e97cc7390ed74590e38"
+    },
+    {
+      "path": "classifier/preprocess/preprocess_silver_valid_gpt.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a5ef1c5458ee44773c564e786c69cb4cb97f7544",
+      "size": 5739,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a5ef1c5458ee44773c564e786c69cb4cb97f7544"
+    },
+    {
+      "path": "classifier/preprocess/preprocess_step_efficiency.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6fa0f5495a4efd252517e4746179bb5d989c0462",
+      "size": 2598,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6fa0f5495a4efd252517e4746179bb5d989c0462"
+    },
+    {
+      "path": "classifier/preprocess/preprocess_utils.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4dddfefb4e450378a753d84f18827215fca15073",
+      "size": 7742,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4dddfefb4e450378a753d84f18827215fca15073"
+    },
+    {
+      "path": "classifier/run",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "54e6784bd47d0381510190d104c141e74565ca92",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/54e6784bd47d0381510190d104c141e74565ca92"
+    },
+    {
+      "path": "classifier/run/run_large_train_gpt.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6cdec500d5b8b061a761196fc4b3346580b5f0f4",
+      "size": 2173,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6cdec500d5b8b061a761196fc4b3346580b5f0f4"
+    },
+    {
+      "path": "classifier/run/run_large_train_xl.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "eb6a526a6891ee39811272d650c61bed523b894e",
+      "size": 2172,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/eb6a526a6891ee39811272d650c61bed523b894e"
+    },
+    {
+      "path": "classifier/run/run_large_train_xxl.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "60307e6fd110cd8ee5d0f09f2231571b6db65061",
+      "size": 2173,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/60307e6fd110cd8ee5d0f09f2231571b6db65061"
+    },
+    {
+      "path": "classifier/run_classifier.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e50c5946119dcd79420f14fca575219ca83a4cdf",
+      "size": 29265,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e50c5946119dcd79420f14fca575219ca83a4cdf"
+    },
+    {
+      "path": "classifier/utils.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c3b1ba968bb30d9f2bdabe278ec1e5e061c223b9",
+      "size": 10957,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c3b1ba968bb30d9f2bdabe278ec1e5e061c223b9"
+    },
+    {
+      "path": "commaqa",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7c956c8f4ff599213a5069395a4b7172b376040a",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/7c956c8f4ff599213a5069395a4b7172b376040a"
+    },
+    {
+      "path": "commaqa/configs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c0f23a793861a9713b4e2b80380437582dafb7b5",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/c0f23a793861a9713b4e2b80380437582dafb7b5"
+    },
+    {
+      "path": "commaqa/configs/README.md",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "789e92884b5b508daf0fbf80ef6b340f61fc1b79",
+      "size": 6136,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/789e92884b5b508daf0fbf80ef6b340f61fc1b79"
+    },
+    {
+      "path": "commaqa/configs/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "commaqa/configs/dataset_build_config.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0b5b371329e50ff8e6297bef3202b9787e683c03",
+      "size": 691,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0b5b371329e50ff8e6297bef3202b9787e683c03"
+    },
+    {
+      "path": "commaqa/configs/entities_config.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "59ce2f5cb2d0feaf65341956c107cfd93df0af70",
+      "size": 712,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/59ce2f5cb2d0feaf65341956c107cfd93df0af70"
+    },
+    {
+      "path": "commaqa/configs/predicate_config.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2f232979bd322b3b5abc0f69d6682c197f8c44a0",
+      "size": 6796,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/2f232979bd322b3b5abc0f69d6682c197f8c44a0"
+    },
+    {
+      "path": "commaqa/configs/predicate_language_config.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "af15230a4626a3a1a6ea71f7f0c1f270bd9fee2a",
+      "size": 2800,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/af15230a4626a3a1a6ea71f7f0c1f270bd9fee2a"
+    },
+    {
+      "path": "commaqa/configs/step_config.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6be6b061c5b5dd90ee96d3c37c3197c4a6d48cc5",
+      "size": 250,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6be6b061c5b5dd90ee96d3c37c3197c4a6d48cc5"
+    },
+    {
+      "path": "commaqa/configs/theory_config.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "17454daa2aa5c07b3f1e02c6adb506083b7b6f24",
+      "size": 5921,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/17454daa2aa5c07b3f1e02c6adb506083b7b6f24"
+    },
+    {
+      "path": "commaqa/configs/utils.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0d56382d0b93ebc2098bd8ec24b646a2477315fc",
+      "size": 2044,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0d56382d0b93ebc2098bd8ec24b646a2477315fc"
+    },
+    {
+      "path": "commaqa/dataset",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3ffde0709283fe2fd4606bc47c81971f40d7b235",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/3ffde0709283fe2fd4606bc47c81971f40d7b235"
+    },
+    {
+      "path": "commaqa/dataset/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "commaqa/dataset/build_dataset.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "deafafaa010c1301380b87305e5a372a380edd07",
+      "size": 8983,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/deafafaa010c1301380b87305e5a372a380edd07"
+    },
+    {
+      "path": "commaqa/dataset/build_submodel_datasets.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "dc269f9638763cb68f25c1517ca728a3cbd72aa7",
+      "size": 8964,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/dc269f9638763cb68f25c1517ca728a3cbd72aa7"
+    },
+    {
+      "path": "commaqa/dataset/generate_decomposition_predictions.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "061c79531d2c30c734708074f06f04d04f94eb3a",
+      "size": 3893,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/061c79531d2c30c734708074f06f04d04f94eb3a"
+    },
+    {
+      "path": "commaqa/dataset/generate_decompositions_from_chains.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "32e33c76a773dc2a05edf5b679b3f0803f3f7825",
+      "size": 5246,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/32e33c76a773dc2a05edf5b679b3f0803f3f7825"
+    },
+    {
+      "path": "commaqa/dataset/utils.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b01136a75484d6decd33e095eaad1e1109e60221",
+      "size": 2890,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b01136a75484d6decd33e095eaad1e1109e60221"
+    },
+    {
+      "path": "commaqa/datasets_utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "34c79f172258d1ee5ffb6bfe6ae88c873a50bbeb",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/34c79f172258d1ee5ffb6bfe6ae88c873a50bbeb"
+    },
+    {
+      "path": "commaqa/datasets_utils/build_letter_cat_dataset.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "77af62fefa8b17e98a264d16dd97439843a663bb",
+      "size": 4662,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/77af62fefa8b17e98a264d16dd97439843a663bb"
+    },
+    {
+      "path": "commaqa/datasets_utils/build_reverse_dataset.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2657bdc3a3afafcb7d6952453cd57ed493398f98",
+      "size": 2591,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/2657bdc3a3afafcb7d6952453cd57ed493398f98"
+    },
+    {
+      "path": "commaqa/datasets_utils/convert_gsm8k_to_drop.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e3c2b4c27f2866c9db7726408b537c302c98543d",
+      "size": 1081,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e3c2b4c27f2866c9db7726408b537c302c98543d"
+    },
+    {
+      "path": "commaqa/datasets_utils/drop_eval.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "25c37d48b73159188270aa30b982bacc1df4a35f",
+      "size": 11955,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/25c37d48b73159188270aa30b982bacc1df4a35f"
+    },
+    {
+      "path": "commaqa/datasets_utils/subselect_drop_dataset.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c081d922844f3651200bf2ce2f81aa1cfcf1d4d4",
+      "size": 4455,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c081d922844f3651200bf2ce2f81aa1cfcf1d4d4"
+    },
+    {
+      "path": "commaqa/execution",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b8752e1e51b0374fead3409c759f3b76d24872d6",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/b8752e1e51b0374fead3409c759f3b76d24872d6"
+    },
+    {
+      "path": "commaqa/execution/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "commaqa/execution/constants.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "bd0f2a075faeb4cadfeeb91bddd1144620e543cc",
+      "size": 58,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/bd0f2a075faeb4cadfeeb91bddd1144620e543cc"
+    },
+    {
+      "path": "commaqa/execution/kblookup.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7171313eaaec874b0cdf06d36ec4d2d0cd91cdd3",
+      "size": 1888,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7171313eaaec874b0cdf06d36ec4d2d0cd91cdd3"
+    },
+    {
+      "path": "commaqa/execution/llm_qa_model.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a83b5e257af41e2ae7bf9d6e10c794201db789f8",
+      "size": 2777,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a83b5e257af41e2ae7bf9d6e10c794201db789f8"
+    },
+    {
+      "path": "commaqa/execution/math_model.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "216ab5dff9d5d80f7cb681a1c56ab43c3ef4f490",
+      "size": 7811,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/216ab5dff9d5d80f7cb681a1c56ab43c3ef4f490"
+    },
+    {
+      "path": "commaqa/execution/model_executer.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "93a3d5bbce31bfec809163ae0be0d46736809ee8",
+      "size": 5181,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/93a3d5bbce31bfec809163ae0be0d46736809ee8"
+    },
+    {
+      "path": "commaqa/execution/operation_executer.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f283427b37012f5f85143834faee61e4c66878a0",
+      "size": 11536,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f283427b37012f5f85143834faee61e4c66878a0"
+    },
+    {
+      "path": "commaqa/execution/utils.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5c995d030b218505403700266064bfd834338733",
+      "size": 1063,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/5c995d030b218505403700266064bfd834338733"
+    },
+    {
+      "path": "commaqa/inference",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "05d406afba71ee19eb5e7ba49fe41fba7bc1af13",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/05d406afba71ee19eb5e7ba49fe41fba7bc1af13"
+    },
+    {
+      "path": "commaqa/inference/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "commaqa/inference/configurable_inference.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a8ecde85a3acd67f9cb8c32f73fe12c13eb579fe",
+      "size": 10231,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a8ecde85a3acd67f9cb8c32f73fe12c13eb579fe"
+    },
+    {
+      "path": "commaqa/inference/constants.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9f69afb7e8aaacf594524e482503d891065473fb",
+      "size": 1005,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9f69afb7e8aaacf594524e482503d891065473fb"
+    },
+    {
+      "path": "commaqa/inference/data_instances.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "835dfab95ebf58ad6ebfc5c32f1fd7253c1d2401",
+      "size": 5857,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/835dfab95ebf58ad6ebfc5c32f1fd7253c1d2401"
+    },
+    {
+      "path": "commaqa/inference/dataset_readers.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4a3d9c712a7882f673d49802b91fba8e3d82e456",
+      "size": 11183,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4a3d9c712a7882f673d49802b91fba8e3d82e456"
+    },
+    {
+      "path": "commaqa/inference/ircot.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ef55604be9b969082dc4a02138cdc62329c386f2",
+      "size": 39294,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/ef55604be9b969082dc4a02138cdc62329c386f2"
+    },
+    {
+      "path": "commaqa/inference/model_search.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "34636da86426cfa88ecffdcdefdc4ab8e38b152c",
+      "size": 9670,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/34636da86426cfa88ecffdcdefdc4ab8e38b152c"
+    },
+    {
+      "path": "commaqa/inference/participant_execution.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "011f76312f7ed962e8a4aba2299d995ba5b40254",
+      "size": 5529,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/011f76312f7ed962e8a4aba2299d995ba5b40254"
+    },
+    {
+      "path": "commaqa/inference/participant_execution_routed.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a5d75a976f18c37f83908e27614e8421a2560843",
+      "size": 16777,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a5d75a976f18c37f83908e27614e8421a2560843"
+    },
+    {
+      "path": "commaqa/inference/participant_qa.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5f35308cd513d77f857af67dd2fadd7da90c1150",
+      "size": 7389,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/5f35308cd513d77f857af67dd2fadd7da90c1150"
+    },
+    {
+      "path": "commaqa/inference/prompt_reader.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "231d065daef7be64417b017319f2afe400053f83",
+      "size": 7887,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/231d065daef7be64417b017319f2afe400053f83"
+    },
+    {
+      "path": "commaqa/inference/utils.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ac7a90c17012f6bd4fd8c9413d586feff37ad568",
+      "size": 2317,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/ac7a90c17012f6bd4fd8c9413d586feff37ad568"
+    },
+    {
+      "path": "commaqa/models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "07fc11450fd7298c628aeaa73c2f461c07676064",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/07fc11450fd7298c628aeaa73c2f461c07676064"
+    },
+    {
+      "path": "commaqa/models/generator.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4c452efe01b135290026978e200591658e410317",
+      "size": 2415,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4c452efe01b135290026978e200591658e410317"
+    },
+    {
+      "path": "commaqa/models/gpt3generator.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c1691256ffcefb4392582f36b702498918aaa4ff",
+      "size": 6966,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c1691256ffcefb4392582f36b702498918aaa4ff"
+    },
+    {
+      "path": "commaqa/models/llm_client_generator.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8690feab999b0bfafaa7e71f5fca706efc894a63",
+      "size": 7690,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/8690feab999b0bfafaa7e71f5fca706efc894a63"
+    },
+    {
+      "path": "data.tar.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c098fd36a62962b6c8b0f0d7f7639fb0d4b719f",
+      "size": 20246445,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4c098fd36a62962b6c8b0f0d7f7639fb0d4b719f"
+    },
+    {
+      "path": "download",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "05ebd94f6ef49d13da717a9bb895928cace9015a",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/05ebd94f6ef49d13da717a9bb895928cace9015a"
+    },
+    {
+      "path": "download/official_eval.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "467bcc6d32e9bec6a48ab18cdb52ae64fe2a27c0",
+      "size": 540,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/467bcc6d32e9bec6a48ab18cdb52ae64fe2a27c0"
+    },
+    {
+      "path": "download/processed_data.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "326920762abb60b245385db4cf4806ecd3570056",
+      "size": 1313,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/326920762abb60b245385db4cf4806ecd3570056"
+    },
+    {
+      "path": "download/raw_data.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9a37a129a4f678da9871cd5028cb000412d8f4b4",
+      "size": 3014,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9a37a129a4f678da9871cd5028cb000412d8f4b4"
+    },
+    {
+      "path": "evaluate.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3d676ea14ddd8f32ce8cc0d076d6bdf6634fb24b",
+      "size": 28840,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/3d676ea14ddd8f32ce8cc0d076d6bdf6634fb24b"
+    },
+    {
+      "path": "evaluate_final_acc.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5a66516e4f6d865c46d2612a1362e3360c15535e",
+      "size": 14696,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/5a66516e4f6d865c46d2612a1362e3360c15535e"
+    },
+    {
+      "path": "images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1ef1315a18dcdac53fc4fc3b9bc83fe42cbe8787",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/1ef1315a18dcdac53fc4fc3b9bc83fe42cbe8787"
+    },
+    {
+      "path": "images/adaptiverag.png",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9390bd31ebcbe010abf98d94371accfe2286b5ab",
+      "size": 293337,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9390bd31ebcbe010abf98d94371accfe2286b5ab"
+    },
+    {
+      "path": "lib.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "81db314075086c3949d91ea19dc6b60e7a01fc27",
+      "size": 6186,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/81db314075086c3949d91ea19dc6b60e7a01fc27"
+    },
+    {
+      "path": "llm_server",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e617ec081bc3aaf52eff489af2ae067a39c2393b",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/e617ec081bc3aaf52eff489af2ae067a39c2393b"
+    },
+    {
+      "path": "llm_server/.gitignore",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "cf1b1e669766efcccf660436a3d7ecba7e82d298",
+      "size": 1957,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/cf1b1e669766efcccf660436a3d7ecba7e82d298"
+    },
+    {
+      "path": "llm_server/Dockerfile",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "eaca602dfdf663797048af5bd8ea8a78dc4c067b",
+      "size": 1358,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/eaca602dfdf663797048af5bd8ea8a78dc4c067b"
+    },
+    {
+      "path": "llm_server/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "llm_server/client.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2d4245d7fbe44bfd234115c1b30b74b8dbf741ae",
+      "size": 642,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/2d4245d7fbe44bfd234115c1b30b74b8dbf741ae"
+    },
+    {
+      "path": "llm_server/constants.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "cc04d3da748f344c0e8462390b38ccc17745e253",
+      "size": 58,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/cc04d3da748f344c0e8462390b38ccc17745e253"
+    },
+    {
+      "path": "llm_server/serve.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "039eef4ba9c684ddfa08f4dd01ec8f25a4e74cfb",
+      "size": 8454,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/039eef4ba9c684ddfa08f4dd01ec8f25a4e74cfb"
+    },
+    {
+      "path": "metrics",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "088851b544e39b7d3ec3c795e3577f856893da56",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/088851b544e39b7d3ec3c795e3577f856893da56"
+    },
+    {
+      "path": "metrics/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "metrics/answer_support_recall.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b504b2c5cfd04747f12c5ec5d518408b5a598f27",
+      "size": 2443,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b504b2c5cfd04747f12c5ec5d518408b5a598f27"
+    },
+    {
+      "path": "metrics/drop_answer_em_f1.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e809f2be8861c5c3f29e60b2055e97313a49fb10",
+      "size": 3152,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e809f2be8861c5c3f29e60b2055e97313a49fb10"
+    },
+    {
+      "path": "metrics/drop_eval.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "bb0ea879d33b9fd15500da7245275ad60676b413",
+      "size": 12176,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/bb0ea879d33b9fd15500da7245275ad60676b413"
+    },
+    {
+      "path": "metrics/metric.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7ed999ebb819b4f33db1f9f89bc58341c3e43439",
+      "size": 653,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7ed999ebb819b4f33db1f9f89bc58341c3e43439"
+    },
+    {
+      "path": "metrics/squad_answer_em_f1.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2f69e0a89acd33dba888568a859f842425e1492b",
+      "size": 3510,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/2f69e0a89acd33dba888568a859f842425e1492b"
+    },
+    {
+      "path": "metrics/support_em_f1.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "02f5be958dcbf66e68e5f1aac649e999b52ac015",
+      "size": 7672,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/02f5be958dcbf66e68e5f1aac649e999b52ac015"
+    },
+    {
+      "path": "official_evaluation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1aaac32a378b97eae45e837bb19fa49daeba3aed",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/1aaac32a378b97eae45e837bb19fa49daeba3aed"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "88bb1c1f10da5ea38952a59d858d9832fb4d0a73",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/88bb1c1f10da5ea38952a59d858d9832fb4d0a73"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/.gitignore",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "31cc02380cad22324c87e2a7317ece4dc62b670a",
+      "size": 92,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/31cc02380cad22324c87e2a7317ece4dc62b670a"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/2wikimultihop_evaluate.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6f78d40b2f956979ca66c135c61bc38825bbcbc1",
+      "size": 6396,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6f78d40b2f956979ca66c135c61bc38825bbcbc1"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/2wikimultihop_evaluate_v1.1.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e48c3a2e149e0f5d645079902be620b87e77de37",
+      "size": 9033,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e48c3a2e149e0f5d645079902be620b87e77de37"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/LICENSE",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "342ce459a34de236d05b2be3f01e5f08f6c712e8",
+      "size": 11337,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/342ce459a34de236d05b2be3f01e5f08f6c712e8"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/README.md",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "dee53ef2b7779e31e40bada00e59bcffbbde8cd5",
+      "size": 6852,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/dee53ef2b7779e31e40bada00e59bcffbbde8cd5"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/baseline_model",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4d0de623abd33319a192367578b526e07cea936b",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/4d0de623abd33319a192367578b526e07cea936b"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/baseline_model/main.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "aa24b99e5ba741494c7e48206980dce6a2833b87",
+      "size": 3839,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/aa24b99e5ba741494c7e48206980dce6a2833b87"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/baseline_model/model.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b6703530161ebfa9149228bb3a32a51cdd3daeea",
+      "size": 15139,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b6703530161ebfa9149228bb3a32a51cdd3daeea"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/baseline_model/prepro.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "1aa407ff39f5dc0fd755fb48ee9ce898d8899977",
+      "size": 17568,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/1aa407ff39f5dc0fd755fb48ee9ce898d8899977"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/baseline_model/run.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "409de67dfd354f422610e17e17c8100b017df2cd",
+      "size": 16046,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/409de67dfd354f422610e17e17c8100b017df2cd"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/baseline_model/util.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b5094c1c6011547c3e5f4661377f343e18a71b49",
+      "size": 10415,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b5094c1c6011547c3e5f4661377f343e18a71b49"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/requirements.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "26396d59d3ae7f6a1bc68da81aff399abca52cba",
+      "size": 37,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/26396d59d3ae7f6a1bc68da81aff399abca52cba"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/update_results",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2c2476663e25869f0d937c047526abf92c381e2a",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/2c2476663e25869f0d937c047526abf92c381e2a"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/update_results/table_5.png",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "71523a9e3f3cb54623891508f55f6b5a887222a3",
+      "size": 105164,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/71523a9e3f3cb54623891508f55f6b5a887222a3"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/update_results/table_6.png",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "08a32e4f600853174afddf056b2aeadcd187153b",
+      "size": 171765,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/08a32e4f600853174afddf056b2aeadcd187153b"
+    },
+    {
+      "path": "official_evaluation/2wikimultihopqa/update_results/table_7.png",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9e3864f72695b9bc3402969591377a7ed9e91ec4",
+      "size": 144713,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9e3864f72695b9bc3402969591377a7ed9e91ec4"
+    },
+    {
+      "path": "official_evaluation/hotpotqa",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "21bb365011bc9b92fe6566c694b317c0fdc67ebf",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/21bb365011bc9b92fe6566c694b317c0fdc67ebf"
+    },
+    {
+      "path": "official_evaluation/hotpotqa/LICENSE.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f3290f572e36d634ffb079fbb11a8acd50f6711a",
+      "size": 11338,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f3290f572e36d634ffb079fbb11a8acd50f6711a"
+    },
+    {
+      "path": "official_evaluation/hotpotqa/README.md",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2329f6ae30c4ef5becf3ab57730fbb4860f91e61",
+      "size": 6839,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/2329f6ae30c4ef5becf3ab57730fbb4860f91e61"
+    },
+    {
+      "path": "official_evaluation/hotpotqa/download.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "91b37a439de1dca711f8d47ffbaa7aff82b3e489",
+      "size": 496,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/91b37a439de1dca711f8d47ffbaa7aff82b3e489"
+    },
+    {
+      "path": "official_evaluation/hotpotqa/hotpot_evaluate_v1.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "061251ce67de4f856e9a5a1b0997459afa989b91",
+      "size": 4754,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/061251ce67de4f856e9a5a1b0997459afa989b91"
+    },
+    {
+      "path": "official_evaluation/hotpotqa/main.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "450d126ed456321ec92d15106606995d54fdb2dd",
+      "size": 3631,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/450d126ed456321ec92d15106606995d54fdb2dd"
+    },
+    {
+      "path": "official_evaluation/hotpotqa/model.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "1ff9c25f4f7f6da282de3fb94ee79296dbc533d1",
+      "size": 10225,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/1ff9c25f4f7f6da282de3fb94ee79296dbc533d1"
+    },
+    {
+      "path": "official_evaluation/hotpotqa/prepro.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b73ce20b2ee22a0cf5834260e24224fe4dd0abbf",
+      "size": 13516,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b73ce20b2ee22a0cf5834260e24224fe4dd0abbf"
+    },
+    {
+      "path": "official_evaluation/hotpotqa/run.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "cb895f5608523effbc8052a5eac1df67e14824a2",
+      "size": 12115,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/cb895f5608523effbc8052a5eac1df67e14824a2"
+    },
+    {
+      "path": "official_evaluation/hotpotqa/sp_model.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "670223011bad0fd1549193a779ba5f24c5bedb6e",
+      "size": 10245,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/670223011bad0fd1549193a779ba5f24c5bedb6e"
+    },
+    {
+      "path": "official_evaluation/hotpotqa/util.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a6a2235cf9fdd57bbe5ada508398601b8b9748c3",
+      "size": 11201,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a6a2235cf9fdd57bbe5ada508398601b8b9748c3"
+    },
+    {
+      "path": "official_evaluation/musique",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5a4458cea7f54851768b3c70b4458cdfba23b44c",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/5a4458cea7f54851768b3c70b4458cdfba23b44c"
+    },
+    {
+      "path": "official_evaluation/musique/.all_data_information.json",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "54f7af20f7d425a49fa057b7a823144b75454ead",
+      "size": 1408,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/54f7af20f7d425a49fa057b7a823144b75454ead"
+    },
+    {
+      "path": "official_evaluation/musique/.all_experiment_information.json",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d838932a4c2eef19c7b501acb7e10a12f8c8c311",
+      "size": 22980,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/d838932a4c2eef19c7b501acb7e10a12f8c8c311"
+    },
+    {
+      "path": "official_evaluation/musique/.answer_aliases.json",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0affb50c3f5f213ced3d9a67c50e36bbd460dffe",
+      "size": 4883219,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0affb50c3f5f213ced3d9a67c50e36bbd460dffe"
+    },
+    {
+      "path": "official_evaluation/musique/.dockerignore",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7904c61715c1059777b19e0c490a12d753a60278",
+      "size": 15,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7904c61715c1059777b19e0c490a12d753a60278"
+    },
+    {
+      "path": "official_evaluation/musique/.gitignore",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "1404fdf73640db5cda6f55d48e60fed4b32e6acb",
+      "size": 1907,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/1404fdf73640db5cda6f55d48e60fed4b32e6acb"
+    },
+    {
+      "path": "official_evaluation/musique/Dockerfile",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ade497e95272f88972394b69a2530dafaa46d48b",
+      "size": 154,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/ade497e95272f88972394b69a2530dafaa46d48b"
+    },
+    {
+      "path": "official_evaluation/musique/README.md",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "94615e62e7ac8880430d5f44e79f25eaac3862f5",
+      "size": 48623,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/94615e62e7ac8880430d5f44e79f25eaac3862f5"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp.diff",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8fbda76f2c58b086d95a835934dede05b2977a1b",
+      "size": 3210,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/8fbda76f2c58b086d95a835934dede05b2977a1b"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a5788baf55aa8ea556075278701653e4a811a3fd",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/a5788baf55aa8ea556075278701653e4a811a3fd"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6602c740458491b9645b9015e0e91ab760715fd4",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/6602c740458491b9645b9015e0e91ab760715fd4"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/models/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/models/bart.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7f1306ce9ab0190cf7d95984b7b61ebe407fee0b",
+      "size": 16415,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7f1306ce9ab0190cf7d95984b7b61ebe407fee0b"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/models/text_ranker.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "13ccc076a3bc46b8c8e338b9ae4cfeb93d4dc9d2",
+      "size": 6663,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/13ccc076a3bc46b8c8e338b9ae4cfeb93d4dc9d2"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/models/transformer_rc.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "de8034c680ee120d593c78e46a9e616d9878b65b",
+      "size": 22454,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/de8034c680ee120d593c78e46a9e616d9878b65b"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/models/utils.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "39ac1ec4cae28c75c4419dfaba31010c87e604eb",
+      "size": 3653,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/39ac1ec4cae28c75c4419dfaba31010c87e604eb"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/nn",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dce6d766a4c36b200afde0611579a54ccf9e2b3f",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/dce6d766a4c36b200afde0611579a54ccf9e2b3f"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/nn/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/nn/utils.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d7bb37e0bbb00088cbe9bc125600e443fd01f25d",
+      "size": 1177,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/d7bb37e0bbb00088cbe9bc125600e443fd01f25d"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/predictors",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e36529a46b0f08db893f5ae5632fc9d3b7a24d8d",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/e36529a46b0f08db893f5ae5632fc9d3b7a24d8d"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/predictors/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/predictors/inplace_text_ranker.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "62a9e4184c7fd51ec57727509f943845dac2fa79",
+      "size": 2454,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/62a9e4184c7fd51ec57727509f943845dac2fa79"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/predictors/multi_step_end2end_transformer_rc.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2b856eb746b1ab62b59cf4352354f6e2a9abd2f3",
+      "size": 4995,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/2b856eb746b1ab62b59cf4352354f6e2a9abd2f3"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/predictors/multi_step_select_and_answer_transformer_rc.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "eef59cac9a3d7d699c0f8602d07e9811d6790053",
+      "size": 6690,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/eef59cac9a3d7d699c0f8602d07e9811d6790053"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/predictors/multi_step_transformer_rc.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7aba2bee4c1c900f37830436d15299097bfdff96",
+      "size": 8619,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7aba2bee4c1c900f37830436d15299097bfdff96"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/predictors/question_translator.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "eabb46c97640901b432c8878683b4a3b097e79e7",
+      "size": 2963,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/eabb46c97640901b432c8878683b4a3b097e79e7"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/predictors/transformer_rc.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6c3c34ae0c59981a92db47aac1f7fdde3c865a8b",
+      "size": 4792,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6c3c34ae0c59981a92db47aac1f7fdde3c865a8b"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/tools",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c2ec2dfd4dacda7fe7de38740eeb5484aa7c2cf8",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/c2ec2dfd4dacda7fe7de38740eeb5484aa7c2cf8"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/tools/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/tools/squad.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0548a6a18ea0fe526f6ac801be829325d42e666e",
+      "size": 2360,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0548a6a18ea0fe526f6ac801be829325d42e666e"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/training",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3626ac045379cbfe654ad3af966372b70c2e4a82",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/3626ac045379cbfe654ad3af966372b70c2e4a82"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/training/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/training/metrics",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dbb7e4f60e28fd979d9a25642734168c36cdcfad",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/dbb7e4f60e28fd979d9a25642734168c36cdcfad"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/training/metrics/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "dc49ff5b70fbcffe151ae750dab40cd0b2321c9c",
+      "size": 462,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/dc49ff5b70fbcffe151ae750dab40cd0b2321c9c"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/training/metrics/answer_with_sufficiency.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "66a5fa05cd9e7b3cf8e63a91558c2687d5ed6537",
+      "size": 2797,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/66a5fa05cd9e7b3cf8e63a91558c2687d5ed6537"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/training/metrics/full_recall_rank.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0974e67825b663a5bf324f7bf1cbb58dec29f225",
+      "size": 1393,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0974e67825b663a5bf324f7bf1cbb58dec29f225"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/training/metrics/group.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9b99e10d91c7072522db1aeb7664c57e76c70f94",
+      "size": 1171,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9b99e10d91c7072522db1aeb7664c57e76c70f94"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/training/metrics/hotpotqa_eval.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a3305654b1608eb49843775ffe5685beea3df2a3",
+      "size": 2627,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a3305654b1608eb49843775ffe5685beea3df2a3"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/training/metrics/list_compare_em_and_f1.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "21f4d771a6d7f572100c098bcfd847d7e26f934b",
+      "size": 2536,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/21f4d771a6d7f572100c098bcfd847d7e26f934b"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/training/metrics/squad_em_and_f1.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b06766a3e3037218276c2d73dfc166717aa93301",
+      "size": 2624,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b06766a3e3037218276c2d73dfc166717aa93301"
+    },
+    {
+      "path": "official_evaluation/musique/allennlp_lib/training/metrics/support_with_sufficiency.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "92744ba90a1ceeb3ed5b1ae0b7e2a478f6907463",
+      "size": 2967,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/92744ba90a1ceeb3ed5b1ae0b7e2a478f6907463"
+    },
+    {
+      "path": "official_evaluation/musique/download_data.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2b67d1e51dcca47c550c04f57e9e5a53e5c0442a",
+      "size": 445,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/2b67d1e51dcca47c550c04f57e9e5a53e5c0442a"
+    },
+    {
+      "path": "official_evaluation/musique/download_models.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "743cfc4319c4758fa0d6fdcf609352f0a0c0d7e8",
+      "size": 2358,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/743cfc4319c4758fa0d6fdcf609352f0a0c0d7e8"
+    },
+    {
+      "path": "official_evaluation/musique/download_predictions.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "19f7859652671b5416169fe39486da3ed1b9842c",
+      "size": 457,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/19f7859652671b5416169fe39486da3ed1b9842c"
+    },
+    {
+      "path": "official_evaluation/musique/download_raw_data.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3b5ccc21ca963161fb9743097c535dfc3b7a2d7c",
+      "size": 1093,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/3b5ccc21ca963161fb9743097c535dfc3b7a2d7c"
+    },
+    {
+      "path": "official_evaluation/musique/download_raw_predictions.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "351e57612cf0eac9d29d969698cbe7008505991e",
+      "size": 2797,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/351e57612cf0eac9d29d969698cbe7008505991e"
+    },
+    {
+      "path": "official_evaluation/musique/evaluate_v1.0.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "814d195f92213995043700e44a2c3f5dfd0b65c3",
+      "size": 4674,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/814d195f92213995043700e44a2c3f5dfd0b65c3"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e8a5f9675de7f70d26e505d43d11de424ead6ff3",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/e8a5f9675de7f70d26e505d43d11de424ead6ff3"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/end2end_model_for_2wikimultihopqa_20k_dataset.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a8d373f76a1a9caf2686ae0faeacee712f750eb0",
+      "size": 3742,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a8d373f76a1a9caf2686ae0faeacee712f750eb0"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/end2end_model_for_hotpotqa_20k_dataset.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "683e7649359be3bc062fdd55837fbcb99a9d2a08",
+      "size": 3697,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/683e7649359be3bc062fdd55837fbcb99a9d2a08"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/end2end_model_for_musique_ans_dataset.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "659f12c2ef22a47e9cc82482f527c850bfbcd517",
+      "size": 3388,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/659f12c2ef22a47e9cc82482f527c850bfbcd517"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/end2end_model_for_musique_full_dataset.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "00eb31ceb9a8dbe53bb58361dbd60248c0e5d753",
+      "size": 3413,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/00eb31ceb9a8dbe53bb58361dbd60248c0e5d753"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/execution_by_end2end_model_for_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b6946c2af3f0d2f3f09c11cc9fffb9662d76c356",
+      "size": 3777,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b6946c2af3f0d2f3f09c11cc9fffb9662d76c356"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/execution_by_end2end_model_for_musique_ans.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4884ad08de4482fe39c772e0b487e69f6e7a011c",
+      "size": 3468,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4884ad08de4482fe39c772e0b487e69f6e7a011c"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/execution_by_end2end_model_for_musique_full.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c53044c192c210f5b11fcf702c77a9740c8c879a",
+      "size": 3538,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c53044c192c210f5b11fcf702c77a9740c8c879a"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/execution_by_select_and_answer_model_answerer_for_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "165ba7b8be620f27df612a5834a82bc66247c2b0",
+      "size": 3794,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/165ba7b8be620f27df612a5834a82bc66247c2b0"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/execution_by_select_and_answer_model_answerer_for_musique_ans.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "370001bb9b1a307eda827a52e47012be7244a1ed",
+      "size": 3692,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/370001bb9b1a307eda827a52e47012be7244a1ed"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/execution_by_select_and_answer_model_answerer_for_musique_full.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "683428dbc90526d103dee2605ea3a5586ec04b24",
+      "size": 3763,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/683428dbc90526d103dee2605ea3a5586ec04b24"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/execution_by_select_and_answer_model_selector_for_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "efc7c1fa0c5e3eb3b4d80ab5abfab0e8a4f2ad21",
+      "size": 3146,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/efc7c1fa0c5e3eb3b4d80ab5abfab0e8a4f2ad21"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/execution_by_select_and_answer_model_selector_for_musique_ans.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a84a2e240a505bcba4b92ab0de8ac08caac2c20e",
+      "size": 3210,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a84a2e240a505bcba4b92ab0de8ac08caac2c20e"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/execution_by_select_and_answer_model_selector_for_musique_full.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c1eed68875dad511ada36006470b0ee0778e8ba5",
+      "size": 3229,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c1eed68875dad511ada36006470b0ee0778e8ba5"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/execution_model_decomposer_for_2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "615db995116b2c98b44c8a2630010b0381821a96",
+      "size": 1872,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/615db995116b2c98b44c8a2630010b0381821a96"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/execution_model_decomposer_for_musique_ans_and_full.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ab419e97f4d776961c1b723433403700f0e58db2",
+      "size": 1741,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/ab419e97f4d776961c1b723433403700f0e58db2"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/select_and_answer_model_answerer_for_2wikimultihopqa_20k_dataset.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "33b6834b296885177e8d107e30f6813138694ed3",
+      "size": 3759,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/33b6834b296885177e8d107e30f6813138694ed3"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/select_and_answer_model_answerer_for_hotpotqa_20k.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ee0f6355bc6da0274da3e72b7e85e9b053def240",
+      "size": 3708,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/ee0f6355bc6da0274da3e72b7e85e9b053def240"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/select_and_answer_model_answerer_for_musique_ans.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b6c3e1f32db8cfb82edcfe376519c809b48ef999",
+      "size": 3637,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b6c3e1f32db8cfb82edcfe376519c809b48ef999"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/select_and_answer_model_answerer_for_musique_full.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b3667fca9ee975a8938a875abb28d24db62706ab",
+      "size": 3664,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b3667fca9ee975a8938a875abb28d24db62706ab"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/select_and_answer_model_selector_for_2wikimultihopqa_20k_dataset.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e9863ea0c0d6c66d999480a49118e5c798258766",
+      "size": 3094,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e9863ea0c0d6c66d999480a49118e5c798258766"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/select_and_answer_model_selector_for_hotpotqa_20k.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "87f6a2567827f13273e2b9aeec0cb810e180ef4e",
+      "size": 3073,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/87f6a2567827f13273e2b9aeec0cb810e180ef4e"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/select_and_answer_model_selector_for_musique_ans.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "517b55c9b7681720e2fdd13c4c27c873ca9f6c7a",
+      "size": 3180,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/517b55c9b7681720e2fdd13c4c27c873ca9f6c7a"
+    },
+    {
+      "path": "official_evaluation/musique/experiment_configs/select_and_answer_model_selector_for_musique_full.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f815b0fbe4a3c812c3de97c6acd4a84c5335debf",
+      "size": 3199,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f815b0fbe4a3c812c3de97c6acd4a84c5335debf"
+    },
+    {
+      "path": "official_evaluation/musique/metrics",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e4143fd8b60d8c7c172e6e2a652855f23105a7b8",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/e4143fd8b60d8c7c172e6e2a652855f23105a7b8"
+    },
+    {
+      "path": "official_evaluation/musique/metrics/__init__.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "official_evaluation/musique/metrics/answer.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "cae24326567c6c4adee37e79714e44c039ffe664",
+      "size": 3420,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/cae24326567c6c4adee37e79714e44c039ffe664"
+    },
+    {
+      "path": "official_evaluation/musique/metrics/group.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9750df95beb56cd50e68bd8b125bc2b3c28209e4",
+      "size": 1152,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9750df95beb56cd50e68bd8b125bc2b3c28209e4"
+    },
+    {
+      "path": "official_evaluation/musique/metrics/group_answer_sufficiency.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "990d708e9b2fd969c9f355accb0cf94972900864",
+      "size": 2320,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/990d708e9b2fd969c9f355accb0cf94972900864"
+    },
+    {
+      "path": "official_evaluation/musique/metrics/group_support_sufficiency.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "579bf78e01775fd0149670a92b81eddcfd969c45",
+      "size": 2546,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/579bf78e01775fd0149670a92b81eddcfd969c45"
+    },
+    {
+      "path": "official_evaluation/musique/metrics/metric.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "615883d427aff113ae8bf578ca4b79d46556f483",
+      "size": 628,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/615883d427aff113ae8bf578ca4b79d46556f483"
+    },
+    {
+      "path": "official_evaluation/musique/metrics/support.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8ca57f63cd2f7fdcb589a098be356b252da6f054",
+      "size": 2315,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/8ca57f63cd2f7fdcb589a098be356b252da6f054"
+    },
+    {
+      "path": "official_evaluation/musique/raw_data_to_official_format.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2c8121347dc6e8bd1a38ef3086854c6bdc3af93b",
+      "size": 6466,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/2c8121347dc6e8bd1a38ef3086854c6bdc3af93b"
+    },
+    {
+      "path": "official_evaluation/musique/raw_predictions_to_official_format.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7e622df35af69d33f79ccaf94effec991520df14",
+      "size": 2278,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7e622df35af69d33f79ccaf94effec991520df14"
+    },
+    {
+      "path": "official_evaluation/musique/run.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "1a63dcaad57c235dcdb82465a656bbf5b0db9795",
+      "size": 1580,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/1a63dcaad57c235dcdb82465a656bbf5b0db9795"
+    },
+    {
+      "path": "official_evaluation/musique/utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "43341ee23153000b133ef7777988786eb1d83365",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/43341ee23153000b133ef7777988786eb1d83365"
+    },
+    {
+      "path": "official_evaluation/musique/utils/common.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7f1f00822c94671bdb926dc7ac2d07231d3d6fb2",
+      "size": 2174,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7f1f00822c94671bdb926dc7ac2d07231d3d6fb2"
+    },
+    {
+      "path": "official_evaluation/musique/utils/constants.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ea3aed0aa4be9559bee4a5b2b96526842ce3e574",
+      "size": 425,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/ea3aed0aa4be9559bee4a5b2b96526842ce3e574"
+    },
+    {
+      "path": "predict.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "af6d15027c8fec02717b0a98edec247768048842",
+      "size": 5056,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/af6d15027c8fec02717b0a98edec247768048842"
+    },
+    {
+      "path": "predictions.tar.gz",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2eef3de949b400079e4bee12f5ad2b3e5a801de",
+      "size": 22596794,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/d2eef3de949b400079e4bee12f5ad2b3e5a801de"
+    },
+    {
+      "path": "processed_data.tar.gz",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6fdd734295cf32aedf1553b1abf4baef4abf3c7c",
+      "size": 19890027,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6fdd734295cf32aedf1553b1abf4baef4abf3c7c"
+    },
+    {
+      "path": "processing_scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8c80785443bc0898d17b7b9c9c17da1bad99fe11",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/8c80785443bc0898d17b7b9c9c17da1bad99fe11"
+    },
+    {
+      "path": "processing_scripts/check_duplicate.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f4a0a0171a4cf414fe431c95ffd396779f9378ae",
+      "size": 807,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f4a0a0171a4cf414fe431c95ffd396779f9378ae"
+    },
+    {
+      "path": "processing_scripts/lib.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0f7939b19c42bb4fcccc96c91d59e73780458e84",
+      "size": 5911,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0f7939b19c42bb4fcccc96c91d59e73780458e84"
+    },
+    {
+      "path": "processing_scripts/process_2wikimultihopqa.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6738e2633024e7102bfa570cd25e5d347ff4b976",
+      "size": 2342,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6738e2633024e7102bfa570cd25e5d347ff4b976"
+    },
+    {
+      "path": "processing_scripts/process_hotpotqa.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "1041a14d848d73c95fe46a6ea779e09534be58ac",
+      "size": 3289,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/1041a14d848d73c95fe46a6ea779e09534be58ac"
+    },
+    {
+      "path": "processing_scripts/process_musique.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f472a25107ac3a8e037af2a1d7153ecce4a165c8",
+      "size": 2603,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f472a25107ac3a8e037af2a1d7153ecce4a165c8"
+    },
+    {
+      "path": "processing_scripts/process_nq.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ba3027a9ff06b3c84b41e3305e2e3b81baaa8f6f",
+      "size": 3866,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/ba3027a9ff06b3c84b41e3305e2e3b81baaa8f6f"
+    },
+    {
+      "path": "processing_scripts/process_squad.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "25c43e4dd7c297a11976d5e21f898b65c279b1b3",
+      "size": 3895,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/25c43e4dd7c297a11976d5e21f898b65c279b1b3"
+    },
+    {
+      "path": "processing_scripts/process_trivia.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c881f51be93b09f487e0ad1aa2cc8675e5cc5a32",
+      "size": 3902,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c881f51be93b09f487e0ad1aa2cc8675e5cc5a32"
+    },
+    {
+      "path": "processing_scripts/subsample_dataset_and_remap_paras.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c47baf1adc27d80852524f1a247740a7b26bf16b",
+      "size": 2937,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c47baf1adc27d80852524f1a247740a7b26bf16b"
+    },
+    {
+      "path": "prompt_generator",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6690d76f5b0beec5214f173508909cf11dbcf180",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/6690d76f5b0beec5214f173508909cf11dbcf180"
+    },
+    {
+      "path": "prompt_generator/attach_data_annotations.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "6407128ceb4de0364340d0e2f302266bba412535",
+      "size": 9217,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/6407128ceb4de0364340d0e2f302266bba412535"
+    },
+    {
+      "path": "prompt_generator/common.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e7e5f10049f7a060f006e8e20855804f7986ccd3",
+      "size": 11570,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e7e5f10049f7a060f006e8e20855804f7986ccd3"
+    },
+    {
+      "path": "prompt_generator/data_annotations",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "af146b1ed3ede2fd703e3dd715f70c3561a0919e",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/af146b1ed3ede2fd703e3dd715f70c3561a0919e"
+    },
+    {
+      "path": "prompt_generator/data_annotations/2wikimultihopqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "51ad6766723cda86536256af47111ed1869ad63c",
+      "size": 39337,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/51ad6766723cda86536256af47111ed1869ad63c"
+    },
+    {
+      "path": "prompt_generator/data_annotations/hotpotqa.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b456b9a858e260fb997887efb459a4d6a2867d12",
+      "size": 49600,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b456b9a858e260fb997887efb459a4d6a2867d12"
+    },
+    {
+      "path": "prompt_generator/data_annotations/iirc.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "31a05d31f6bed5753d6ad773723adbc3f5e0d348",
+      "size": 32364,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/31a05d31f6bed5753d6ad773723adbc3f5e0d348"
+    },
+    {
+      "path": "prompt_generator/data_annotations/musique.jsonnet",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "43555c5eab84cac4f848cf20abc84027f760c37b",
+      "size": 23351,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/43555c5eab84cac4f848cf20abc84027f760c37b"
+    },
+    {
+      "path": "prompt_generator/generate_prompts.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0fe40add2c1e173c82a1221a0277ed57f742e25d",
+      "size": 4565,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0fe40add2c1e173c82a1221a0277ed57f742e25d"
+    },
+    {
+      "path": "prompts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "04ec5f19a7d395fe62e7e32e33107db892e2367d",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/04ec5f19a7d395fe62e7e32e33107db892e2367d"
+    },
+    {
+      "path": "prompts/2wikimultihopqa",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4fc31c303ce72200337fcb53ade5ace9838e3a19",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/4fc31c303ce72200337fcb53ade5ace9838e3a19"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f95e45a69a56bc7da8783be87002569884dbdf31",
+      "size": 44181,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f95e45a69a56bc7da8783be87002569884dbdf31"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3a3ebc40cf6fc0b04d96087f651f3ae248dceca7",
+      "size": 42673,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/3a3ebc40cf6fc0b04d96087f651f3ae248dceca7"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "662de5d1be67b21f70e17e80f36f7fea17924b2c",
+      "size": 36987,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/662de5d1be67b21f70e17e80f36f7fea17924b2c"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "76c931085139e7c5537b53f236ac96bc39a0fca2",
+      "size": 38002,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/76c931085139e7c5537b53f236ac96bc39a0fca2"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4f44dbf880ab562c61cfb553c195b08e2f0914f0",
+      "size": 50475,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4f44dbf880ab562c61cfb553c195b08e2f0914f0"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b6d5e7a69d5094e69e032f032f8095f906eada1c",
+      "size": 47404,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b6d5e7a69d5094e69e032f032f8095f906eada1c"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9e187bd20815fa3c72c6a7a9118bca62d370b59b",
+      "size": 43803,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9e187bd20815fa3c72c6a7a9118bca62d370b59b"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8884e0d15072a128b9db7af69a8bc67cd6e9b337",
+      "size": 44845,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/8884e0d15072a128b9db7af69a8bc67cd6e9b337"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f8c8c5948672f2aa5dcc8c14f7585542b59d8725",
+      "size": 54548,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f8c8c5948672f2aa5dcc8c14f7585542b59d8725"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c0e924d21d9b3af7672b55760e0e4afae76f64ed",
+      "size": 56101,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c0e924d21d9b3af7672b55760e0e4afae76f64ed"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "391a53d28c3468791860363c15f81cfe30f2ea66",
+      "size": 49197,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/391a53d28c3468791860363c15f81cfe30f2ea66"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d8e2365cbf077275f96b71ebee93bb3a46a5b40c",
+      "size": 47777,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/d8e2365cbf077275f96b71ebee93bb3a46a5b40c"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/no_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7a04bee280b977205f610b5c28c27c88b07a00de",
+      "size": 6706,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7a04bee280b977205f610b5c28c27c88b07a00de"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/no_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c4d422fab518fecca0f18fc3995d251a407e73e1",
+      "size": 7866,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c4d422fab518fecca0f18fc3995d251a407e73e1"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/no_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "fa8844a58bdeb9d4e320cd0151f42e3bc460780e",
+      "size": 3107,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/fa8844a58bdeb9d4e320cd0151f42e3bc460780e"
+    },
+    {
+      "path": "prompts/2wikimultihopqa/no_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a457524fafe6098e100f9817844d97ccab330549",
+      "size": 3747,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a457524fafe6098e100f9817844d97ccab330549"
+    },
+    {
+      "path": "prompts/hotpotqa",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7e7ab98046f2429cbbdc78df04a70bd3985bc76b",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/7e7ab98046f2429cbbdc78df04a70bd3985bc76b"
+    },
+    {
+      "path": "prompts/hotpotqa/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "64168763d0892ed933016eacdfb7148e435e34e8",
+      "size": 51166,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/64168763d0892ed933016eacdfb7148e435e34e8"
+    },
+    {
+      "path": "prompts/hotpotqa/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a1dc4724d9cb5bca1202496dbcc10592b8a1ff45",
+      "size": 51939,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a1dc4724d9cb5bca1202496dbcc10592b8a1ff45"
+    },
+    {
+      "path": "prompts/hotpotqa/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "103f9d59070df027ab353db806cd66ad79225e0b",
+      "size": 48926,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/103f9d59070df027ab353db806cd66ad79225e0b"
+    },
+    {
+      "path": "prompts/hotpotqa/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f6a38bcc0480c10b17074e58ee8734845905b1c8",
+      "size": 49863,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f6a38bcc0480c10b17074e58ee8734845905b1c8"
+    },
+    {
+      "path": "prompts/hotpotqa/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7b61de1c68da02d8235004c2edefea2fb3c96785",
+      "size": 70122,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7b61de1c68da02d8235004c2edefea2fb3c96785"
+    },
+    {
+      "path": "prompts/hotpotqa/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "362a4530a186ac806c3e83ee1e907725bbc6cfcf",
+      "size": 70196,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/362a4530a186ac806c3e83ee1e907725bbc6cfcf"
+    },
+    {
+      "path": "prompts/hotpotqa/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b95940681fe63dc0ae642e96ab4c7e6888533f6e",
+      "size": 63492,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b95940681fe63dc0ae642e96ab4c7e6888533f6e"
+    },
+    {
+      "path": "prompts/hotpotqa/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "73c334aaa9b55a5452004875a9e3af3ae20fd37e",
+      "size": 64423,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/73c334aaa9b55a5452004875a9e3af3ae20fd37e"
+    },
+    {
+      "path": "prompts/hotpotqa/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "29f909daf30689aaf9f6f1352bd2ff9bb7790430",
+      "size": 84711,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/29f909daf30689aaf9f6f1352bd2ff9bb7790430"
+    },
+    {
+      "path": "prompts/hotpotqa/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "373d74e83e405128ed1c0927c1f29d83a5c0d54f",
+      "size": 87955,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/373d74e83e405128ed1c0927c1f29d83a5c0d54f"
+    },
+    {
+      "path": "prompts/hotpotqa/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "bf7f0f381cce7a12204175aed43cb59120351737",
+      "size": 82124,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/bf7f0f381cce7a12204175aed43cb59120351737"
+    },
+    {
+      "path": "prompts/hotpotqa/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0059ee9aafa644cb565d7639cabf832265a0de20",
+      "size": 85097,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0059ee9aafa644cb565d7639cabf832265a0de20"
+    },
+    {
+      "path": "prompts/hotpotqa/no_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f933ae8bff4979e2fb4bdceb22dac16ea8d6474c",
+      "size": 9673,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f933ae8bff4979e2fb4bdceb22dac16ea8d6474c"
+    },
+    {
+      "path": "prompts/hotpotqa/no_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "125fa8ef33c0cbeb7e22edb38152fb7a666be92d",
+      "size": 11355,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/125fa8ef33c0cbeb7e22edb38152fb7a666be92d"
+    },
+    {
+      "path": "prompts/hotpotqa/no_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "937dc29321c22c971f8a1b2f14aaa4cf08fc5561",
+      "size": 4795,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/937dc29321c22c971f8a1b2f14aaa4cf08fc5561"
+    },
+    {
+      "path": "prompts/hotpotqa/no_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4ae89c6d1c7716f2e56b1fb5c71203b918fd3667",
+      "size": 5723,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4ae89c6d1c7716f2e56b1fb5c71203b918fd3667"
+    },
+    {
+      "path": "prompts/iirc",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4c6bfd638099a717b330672898b11ee77a48e52b",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/4c6bfd638099a717b330672898b11ee77a48e52b"
+    },
+    {
+      "path": "prompts/iirc/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0db3d9417eb48d1a55180d878d99749ba71f2ecb",
+      "size": 54371,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0db3d9417eb48d1a55180d878d99749ba71f2ecb"
+    },
+    {
+      "path": "prompts/iirc/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9bc4b24eedcee903e5778ff691f90ec8c8b14fea",
+      "size": 52162,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9bc4b24eedcee903e5778ff691f90ec8c8b14fea"
+    },
+    {
+      "path": "prompts/iirc/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3e00ff93a9cf8a6ef84a658c8c3cdf3e99480e5c",
+      "size": 50338,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/3e00ff93a9cf8a6ef84a658c8c3cdf3e99480e5c"
+    },
+    {
+      "path": "prompts/iirc/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "941e2bb1595e1a2ac612c49af28bc50177b3c4fb",
+      "size": 49749,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/941e2bb1595e1a2ac612c49af28bc50177b3c4fb"
+    },
+    {
+      "path": "prompts/iirc/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3097e52a9feb31f084aa447b680bf67c2290f75b",
+      "size": 63371,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/3097e52a9feb31f084aa447b680bf67c2290f75b"
+    },
+    {
+      "path": "prompts/iirc/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "62f2849cad68426ed5d5a56fffb83652bd750b26",
+      "size": 61487,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/62f2849cad68426ed5d5a56fffb83652bd750b26"
+    },
+    {
+      "path": "prompts/iirc/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7b22b32f6847b560476bacbcf21bb68b31e07e37",
+      "size": 55513,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7b22b32f6847b560476bacbcf21bb68b31e07e37"
+    },
+    {
+      "path": "prompts/iirc/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4a82fa948372b7ed7d214434c8af56eb39ae8e53",
+      "size": 58030,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4a82fa948372b7ed7d214434c8af56eb39ae8e53"
+    },
+    {
+      "path": "prompts/iirc/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7a1892a1b68b665f01b3f6c786264a05e2e86af4",
+      "size": 73178,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7a1892a1b68b665f01b3f6c786264a05e2e86af4"
+    },
+    {
+      "path": "prompts/iirc/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "545e094d3da3fc467591a652d3cb70a1ed358eef",
+      "size": 71182,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/545e094d3da3fc467591a652d3cb70a1ed358eef"
+    },
+    {
+      "path": "prompts/iirc/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "61a3c979e80f451aa214461fb0f259da9ad783da",
+      "size": 63369,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/61a3c979e80f451aa214461fb0f259da9ad783da"
+    },
+    {
+      "path": "prompts/iirc/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "262e632dd5fbf0e9932d8c55011d562f78dfdf7a",
+      "size": 69175,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/262e632dd5fbf0e9932d8c55011d562f78dfdf7a"
+    },
+    {
+      "path": "prompts/iirc/no_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "244a4a3bb92010691c9175df1d503f6b43eead44",
+      "size": 29727,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/244a4a3bb92010691c9175df1d503f6b43eead44"
+    },
+    {
+      "path": "prompts/iirc/no_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a0de4948411effbc37c8e755ebd572e513e5b344",
+      "size": 30887,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a0de4948411effbc37c8e755ebd572e513e5b344"
+    },
+    {
+      "path": "prompts/iirc/no_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "397951bc6736fa2bbb6ecb10273d15913e44a296",
+      "size": 25501,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/397951bc6736fa2bbb6ecb10273d15913e44a296"
+    },
+    {
+      "path": "prompts/iirc/no_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a31d661e004c4b1af35c0ecd8c3ff0b3f8ff52cc",
+      "size": 26141,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a31d661e004c4b1af35c0ecd8c3ff0b3f8ff52cc"
+    },
+    {
+      "path": "prompts/iirc/no_context_open_llm_retrieval_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c387bbf3b65fda098b64f634cce470ba5b5fd296",
+      "size": 28200,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c387bbf3b65fda098b64f634cce470ba5b5fd296"
+    },
+    {
+      "path": "prompts/iirc/no_context_open_llm_retrieval_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "5c4e7bb3d64dba6938c0c3233c241347192a0839",
+      "size": 28748,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/5c4e7bb3d64dba6938c0c3233c241347192a0839"
+    },
+    {
+      "path": "prompts/musique",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b34e36ae6527b665086ae3558115e06b1e9cfa89",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/b34e36ae6527b665086ae3558115e06b1e9cfa89"
+    },
+    {
+      "path": "prompts/musique/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e0ff859350ff1db508097543a4b3a8c3aa381c72",
+      "size": 38909,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e0ff859350ff1db508097543a4b3a8c3aa381c72"
+    },
+    {
+      "path": "prompts/musique/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "58f736b407ebfdc3bd54329edd3f2671712fc2fa",
+      "size": 40020,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/58f736b407ebfdc3bd54329edd3f2671712fc2fa"
+    },
+    {
+      "path": "prompts/musique/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f9bb3b1b3cb06a9366784025d1c8c8f7e93aee45",
+      "size": 34896,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f9bb3b1b3cb06a9366784025d1c8c8f7e93aee45"
+    },
+    {
+      "path": "prompts/musique/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c5af280e00c3f3db9ba551a79a6b0156e64bbd1f",
+      "size": 37798,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c5af280e00c3f3db9ba551a79a6b0156e64bbd1f"
+    },
+    {
+      "path": "prompts/musique/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7c5f0c558cfbcf280d894ddcbaa1a9ea890f3359",
+      "size": 47786,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7c5f0c558cfbcf280d894ddcbaa1a9ea890f3359"
+    },
+    {
+      "path": "prompts/musique/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0e3a0180755c647450e108f3a3d6e42c1da546d1",
+      "size": 50021,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0e3a0180755c647450e108f3a3d6e42c1da546d1"
+    },
+    {
+      "path": "prompts/musique/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2433d9fbf929da91c628a5b3cc2cd428b46b4583",
+      "size": 46489,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/2433d9fbf929da91c628a5b3cc2cd428b46b4583"
+    },
+    {
+      "path": "prompts/musique/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b43fd7e65615fd87fddd29cbcde3b8d456a73057",
+      "size": 48512,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b43fd7e65615fd87fddd29cbcde3b8d456a73057"
+    },
+    {
+      "path": "prompts/musique/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "aecddd31c7c0e5772e7d31c2ff546114ff931123",
+      "size": 58696,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/aecddd31c7c0e5772e7d31c2ff546114ff931123"
+    },
+    {
+      "path": "prompts/musique/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "935cc0713c3d45878ab868324fcd5af0adc8f0a6",
+      "size": 61317,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/935cc0713c3d45878ab868324fcd5af0adc8f0a6"
+    },
+    {
+      "path": "prompts/musique/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "88e6d8c40b7f6b310c2a216b7eed23f344812a84",
+      "size": 56274,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/88e6d8c40b7f6b310c2a216b7eed23f344812a84"
+    },
+    {
+      "path": "prompts/musique/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "eacebde526f1f403afc211f682579493c077b991",
+      "size": 52978,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/eacebde526f1f403afc211f682579493c077b991"
+    },
+    {
+      "path": "prompts/musique/no_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e95677628295fa19ad31aaa7eeb9e346ad78d7b5",
+      "size": 6363,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e95677628295fa19ad31aaa7eeb9e346ad78d7b5"
+    },
+    {
+      "path": "prompts/musique/no_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "481ebac07e711407f4e847397078dbbf7b846b67",
+      "size": 7523,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/481ebac07e711407f4e847397078dbbf7b846b67"
+    },
+    {
+      "path": "prompts/musique/no_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c7e955b26d849faaa8eee384b97127649dbf6e5e",
+      "size": 3234,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c7e955b26d849faaa8eee384b97127649dbf6e5e"
+    },
+    {
+      "path": "prompts/musique/no_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "066430e3d749d670ea2cd91b631876d06bcec71a",
+      "size": 3874,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/066430e3d749d670ea2cd91b631876d06bcec71a"
+    },
+    {
+      "path": "prompts/nq",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7e7ab98046f2429cbbdc78df04a70bd3985bc76b",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/7e7ab98046f2429cbbdc78df04a70bd3985bc76b"
+    },
+    {
+      "path": "prompts/nq/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "64168763d0892ed933016eacdfb7148e435e34e8",
+      "size": 51166,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/64168763d0892ed933016eacdfb7148e435e34e8"
+    },
+    {
+      "path": "prompts/nq/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a1dc4724d9cb5bca1202496dbcc10592b8a1ff45",
+      "size": 51939,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a1dc4724d9cb5bca1202496dbcc10592b8a1ff45"
+    },
+    {
+      "path": "prompts/nq/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "103f9d59070df027ab353db806cd66ad79225e0b",
+      "size": 48926,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/103f9d59070df027ab353db806cd66ad79225e0b"
+    },
+    {
+      "path": "prompts/nq/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f6a38bcc0480c10b17074e58ee8734845905b1c8",
+      "size": 49863,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f6a38bcc0480c10b17074e58ee8734845905b1c8"
+    },
+    {
+      "path": "prompts/nq/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7b61de1c68da02d8235004c2edefea2fb3c96785",
+      "size": 70122,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7b61de1c68da02d8235004c2edefea2fb3c96785"
+    },
+    {
+      "path": "prompts/nq/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "362a4530a186ac806c3e83ee1e907725bbc6cfcf",
+      "size": 70196,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/362a4530a186ac806c3e83ee1e907725bbc6cfcf"
+    },
+    {
+      "path": "prompts/nq/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b95940681fe63dc0ae642e96ab4c7e6888533f6e",
+      "size": 63492,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b95940681fe63dc0ae642e96ab4c7e6888533f6e"
+    },
+    {
+      "path": "prompts/nq/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "73c334aaa9b55a5452004875a9e3af3ae20fd37e",
+      "size": 64423,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/73c334aaa9b55a5452004875a9e3af3ae20fd37e"
+    },
+    {
+      "path": "prompts/nq/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "29f909daf30689aaf9f6f1352bd2ff9bb7790430",
+      "size": 84711,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/29f909daf30689aaf9f6f1352bd2ff9bb7790430"
+    },
+    {
+      "path": "prompts/nq/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "373d74e83e405128ed1c0927c1f29d83a5c0d54f",
+      "size": 87955,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/373d74e83e405128ed1c0927c1f29d83a5c0d54f"
+    },
+    {
+      "path": "prompts/nq/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "bf7f0f381cce7a12204175aed43cb59120351737",
+      "size": 82124,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/bf7f0f381cce7a12204175aed43cb59120351737"
+    },
+    {
+      "path": "prompts/nq/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0059ee9aafa644cb565d7639cabf832265a0de20",
+      "size": 85097,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0059ee9aafa644cb565d7639cabf832265a0de20"
+    },
+    {
+      "path": "prompts/nq/no_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f933ae8bff4979e2fb4bdceb22dac16ea8d6474c",
+      "size": 9673,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f933ae8bff4979e2fb4bdceb22dac16ea8d6474c"
+    },
+    {
+      "path": "prompts/nq/no_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "125fa8ef33c0cbeb7e22edb38152fb7a666be92d",
+      "size": 11355,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/125fa8ef33c0cbeb7e22edb38152fb7a666be92d"
+    },
+    {
+      "path": "prompts/nq/no_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "937dc29321c22c971f8a1b2f14aaa4cf08fc5561",
+      "size": 4795,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/937dc29321c22c971f8a1b2f14aaa4cf08fc5561"
+    },
+    {
+      "path": "prompts/nq/no_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4ae89c6d1c7716f2e56b1fb5c71203b918fd3667",
+      "size": 5723,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4ae89c6d1c7716f2e56b1fb5c71203b918fd3667"
+    },
+    {
+      "path": "prompts/squad",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7e7ab98046f2429cbbdc78df04a70bd3985bc76b",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/7e7ab98046f2429cbbdc78df04a70bd3985bc76b"
+    },
+    {
+      "path": "prompts/squad/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "64168763d0892ed933016eacdfb7148e435e34e8",
+      "size": 51166,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/64168763d0892ed933016eacdfb7148e435e34e8"
+    },
+    {
+      "path": "prompts/squad/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a1dc4724d9cb5bca1202496dbcc10592b8a1ff45",
+      "size": 51939,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a1dc4724d9cb5bca1202496dbcc10592b8a1ff45"
+    },
+    {
+      "path": "prompts/squad/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "103f9d59070df027ab353db806cd66ad79225e0b",
+      "size": 48926,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/103f9d59070df027ab353db806cd66ad79225e0b"
+    },
+    {
+      "path": "prompts/squad/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f6a38bcc0480c10b17074e58ee8734845905b1c8",
+      "size": 49863,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f6a38bcc0480c10b17074e58ee8734845905b1c8"
+    },
+    {
+      "path": "prompts/squad/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7b61de1c68da02d8235004c2edefea2fb3c96785",
+      "size": 70122,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7b61de1c68da02d8235004c2edefea2fb3c96785"
+    },
+    {
+      "path": "prompts/squad/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "362a4530a186ac806c3e83ee1e907725bbc6cfcf",
+      "size": 70196,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/362a4530a186ac806c3e83ee1e907725bbc6cfcf"
+    },
+    {
+      "path": "prompts/squad/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b95940681fe63dc0ae642e96ab4c7e6888533f6e",
+      "size": 63492,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b95940681fe63dc0ae642e96ab4c7e6888533f6e"
+    },
+    {
+      "path": "prompts/squad/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "73c334aaa9b55a5452004875a9e3af3ae20fd37e",
+      "size": 64423,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/73c334aaa9b55a5452004875a9e3af3ae20fd37e"
+    },
+    {
+      "path": "prompts/squad/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "29f909daf30689aaf9f6f1352bd2ff9bb7790430",
+      "size": 84711,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/29f909daf30689aaf9f6f1352bd2ff9bb7790430"
+    },
+    {
+      "path": "prompts/squad/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "373d74e83e405128ed1c0927c1f29d83a5c0d54f",
+      "size": 87955,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/373d74e83e405128ed1c0927c1f29d83a5c0d54f"
+    },
+    {
+      "path": "prompts/squad/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "bf7f0f381cce7a12204175aed43cb59120351737",
+      "size": 82124,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/bf7f0f381cce7a12204175aed43cb59120351737"
+    },
+    {
+      "path": "prompts/squad/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0059ee9aafa644cb565d7639cabf832265a0de20",
+      "size": 85097,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0059ee9aafa644cb565d7639cabf832265a0de20"
+    },
+    {
+      "path": "prompts/squad/no_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f933ae8bff4979e2fb4bdceb22dac16ea8d6474c",
+      "size": 9673,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f933ae8bff4979e2fb4bdceb22dac16ea8d6474c"
+    },
+    {
+      "path": "prompts/squad/no_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "125fa8ef33c0cbeb7e22edb38152fb7a666be92d",
+      "size": 11355,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/125fa8ef33c0cbeb7e22edb38152fb7a666be92d"
+    },
+    {
+      "path": "prompts/squad/no_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "937dc29321c22c971f8a1b2f14aaa4cf08fc5561",
+      "size": 4795,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/937dc29321c22c971f8a1b2f14aaa4cf08fc5561"
+    },
+    {
+      "path": "prompts/squad/no_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4ae89c6d1c7716f2e56b1fb5c71203b918fd3667",
+      "size": 5723,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4ae89c6d1c7716f2e56b1fb5c71203b918fd3667"
+    },
+    {
+      "path": "prompts/trivia",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7e7ab98046f2429cbbdc78df04a70bd3985bc76b",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/7e7ab98046f2429cbbdc78df04a70bd3985bc76b"
+    },
+    {
+      "path": "prompts/trivia/gold_with_1_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "64168763d0892ed933016eacdfb7148e435e34e8",
+      "size": 51166,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/64168763d0892ed933016eacdfb7148e435e34e8"
+    },
+    {
+      "path": "prompts/trivia/gold_with_1_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "a1dc4724d9cb5bca1202496dbcc10592b8a1ff45",
+      "size": 51939,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/a1dc4724d9cb5bca1202496dbcc10592b8a1ff45"
+    },
+    {
+      "path": "prompts/trivia/gold_with_1_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "103f9d59070df027ab353db806cd66ad79225e0b",
+      "size": 48926,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/103f9d59070df027ab353db806cd66ad79225e0b"
+    },
+    {
+      "path": "prompts/trivia/gold_with_1_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f6a38bcc0480c10b17074e58ee8734845905b1c8",
+      "size": 49863,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f6a38bcc0480c10b17074e58ee8734845905b1c8"
+    },
+    {
+      "path": "prompts/trivia/gold_with_2_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7b61de1c68da02d8235004c2edefea2fb3c96785",
+      "size": 70122,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7b61de1c68da02d8235004c2edefea2fb3c96785"
+    },
+    {
+      "path": "prompts/trivia/gold_with_2_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "362a4530a186ac806c3e83ee1e907725bbc6cfcf",
+      "size": 70196,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/362a4530a186ac806c3e83ee1e907725bbc6cfcf"
+    },
+    {
+      "path": "prompts/trivia/gold_with_2_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b95940681fe63dc0ae642e96ab4c7e6888533f6e",
+      "size": 63492,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/b95940681fe63dc0ae642e96ab4c7e6888533f6e"
+    },
+    {
+      "path": "prompts/trivia/gold_with_2_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "73c334aaa9b55a5452004875a9e3af3ae20fd37e",
+      "size": 64423,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/73c334aaa9b55a5452004875a9e3af3ae20fd37e"
+    },
+    {
+      "path": "prompts/trivia/gold_with_3_distractors_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "29f909daf30689aaf9f6f1352bd2ff9bb7790430",
+      "size": 84711,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/29f909daf30689aaf9f6f1352bd2ff9bb7790430"
+    },
+    {
+      "path": "prompts/trivia/gold_with_3_distractors_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "373d74e83e405128ed1c0927c1f29d83a5c0d54f",
+      "size": 87955,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/373d74e83e405128ed1c0927c1f29d83a5c0d54f"
+    },
+    {
+      "path": "prompts/trivia/gold_with_3_distractors_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "bf7f0f381cce7a12204175aed43cb59120351737",
+      "size": 82124,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/bf7f0f381cce7a12204175aed43cb59120351737"
+    },
+    {
+      "path": "prompts/trivia/gold_with_3_distractors_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "0059ee9aafa644cb565d7639cabf832265a0de20",
+      "size": 85097,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/0059ee9aafa644cb565d7639cabf832265a0de20"
+    },
+    {
+      "path": "prompts/trivia/no_context_cot_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f933ae8bff4979e2fb4bdceb22dac16ea8d6474c",
+      "size": 9673,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f933ae8bff4979e2fb4bdceb22dac16ea8d6474c"
+    },
+    {
+      "path": "prompts/trivia/no_context_cot_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "125fa8ef33c0cbeb7e22edb38152fb7a666be92d",
+      "size": 11355,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/125fa8ef33c0cbeb7e22edb38152fb7a666be92d"
+    },
+    {
+      "path": "prompts/trivia/no_context_direct_qa_codex.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "937dc29321c22c971f8a1b2f14aaa4cf08fc5561",
+      "size": 4795,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/937dc29321c22c971f8a1b2f14aaa4cf08fc5561"
+    },
+    {
+      "path": "prompts/trivia/no_context_direct_qa_flan_t5.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4ae89c6d1c7716f2e56b1fb5c71203b918fd3667",
+      "size": 5723,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/4ae89c6d1c7716f2e56b1fb5c71203b918fd3667"
+    },
+    {
+      "path": "pyproject.toml",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "9b90cbcb915a73b462262cbdfb97d76833a3c64e",
+      "size": 631,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/9b90cbcb915a73b462262cbdfb97d76833a3c64e"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "dc726b95292462b37315964a17dbe47c7c899942",
+      "size": 475,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/dc726b95292462b37315964a17dbe47c7c899942"
+    },
+    {
+      "path": "retriever_server",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e25d818ef99c89891c38e0a0e792ac6e867727d9",
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/trees/e25d818ef99c89891c38e0a0e792ac6e867727d9"
+    },
+    {
+      "path": "retriever_server/build_index.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "74bb59905dbe857097091c99ab16b580f266644b",
+      "size": 12650,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/74bb59905dbe857097091c99ab16b580f266644b"
+    },
+    {
+      "path": "retriever_server/elasticsearch_retriever.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "fe946177628245e221bc080ebaa86d83f2cf6195",
+      "size": 6788,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/fe946177628245e221bc080ebaa86d83f2cf6195"
+    },
+    {
+      "path": "retriever_server/elasticsearch_server.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "500839628af3bcff3fbef8d1cddd0f216e9092d9",
+      "size": 1948,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/500839628af3bcff3fbef8d1cddd0f216e9092d9"
+    },
+    {
+      "path": "retriever_server/interactive_query.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "c732590282252080ac4d7f1bd8e43f2c9123cba0",
+      "size": 2036,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/c732590282252080ac4d7f1bd8e43f2c9123cba0"
+    },
+    {
+      "path": "retriever_server/requirements.txt",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "065c1dc26c71fc253e49f36608a7045fb4ba8e07",
+      "size": 138,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/065c1dc26c71fc253e49f36608a7045fb4ba8e07"
+    },
+    {
+      "path": "retriever_server/serve.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "05ec7dcc78d5bf9cedc2334213e25df4ed1f50bb",
+      "size": 855,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/05ec7dcc78d5bf9cedc2334213e25df4ed1f50bb"
+    },
+    {
+      "path": "retriever_server/unified_retriever.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "61492ac08a8af8a4935a4af74b4a424b376fb574",
+      "size": 2448,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/61492ac08a8af8a4935a4af74b4a424b376fb574"
+    },
+    {
+      "path": "run.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "7b1d00700692be8decd04f3ff2e1a5b19f300f02",
+      "size": 69631,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/7b1d00700692be8decd04f3ff2e1a5b19f300f02"
+    },
+    {
+      "path": "run_retrieval_dev.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f2f6352e5f7092077f7bc789dfa5fcf5271f989a",
+      "size": 1897,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/f2f6352e5f7092077f7bc789dfa5fcf5271f989a"
+    },
+    {
+      "path": "run_retrieval_test.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "900c7177e4490fd23906a584cc508c4e1fdc0b8e",
+      "size": 1574,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/900c7177e4490fd23906a584cc508c4e1fdc0b8e"
+    },
+    {
+      "path": "runner.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e60e3b8389374ba2ce03af6582084006549b50a0",
+      "size": 5484,
+      "url": "https://api.github.com/repos/starsuzi/Adaptive-RAG/git/blobs/e60e3b8389374ba2ce03af6582084006549b50a0"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,16 @@
+{
+  "best_epoch": 15,
+  "validation_loss": 0.330393498559282,
+  "label_token_ids": [
+    71,
+    272,
+    205
+  ],
+  "seed": 20261007,
+  "train_count": 2953,
+  "validation_count": 739,
+  "architecture": "T5-small",
+  "torch": "2.14.0",
+  "platform": "macOS-15.3.1-arm64-arm-64bit-Mach-O",
+  "threads": 4
+}
