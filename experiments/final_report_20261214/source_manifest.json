@@ -1,0 +1,46 @@
+{
+  "a": {
+    "path": "experiments/citation_ablation_20261128/results/summary.json",
+    "sha256": "05d8329861da36ba69e300223e5ac2c2336a2eed7108970efb29ad066e75f9a7"
+  },
+  "b": {
+    "path": "experiments/generation_factors_20261202/results/summary.json",
+    "sha256": "ca5427b1847e68bb216ac9be0a7def507b336e2735279701a2e1e1fdaa78453d"
+  },
+  "c": {
+    "path": "experiments/generation_transfer_20261204/results/summary.json",
+    "sha256": "a6f23110301d36c970e0b310778b6b2152dbef98f951feb91f145c5aecb9ca45"
+  },
+  "diagnostic": {
+    "path": "experiments/final_validation_20261205/results/summary.json",
+    "sha256": "dfdc67142802bf4aeebb86386fe8e12e79c44a89094302876aaabf2c43e1e6e6"
+  },
+  "audit": {
+    "path": "experiments/final_validation_20261205/results/evidence_audit.json",
+    "sha256": "d434491b539d0a8ae8cfc7b5270e62611ffbe1699f66f82b0f8bc4cdeedd44d9"
+  },
+  "spec": {
+    "path": "experiments/final_validation_20261205/results/method_specification.json",
+    "sha256": "8dd985ff5fabfafc5baeb1c7c6fbe4b3baeaff492470b2e7cdc8909091bff001"
+  },
+  "cohorts": {
+    "path": "output/2026-11-10/질문확대분석/analysis.json",
+    "sha256": "21341af9fdc1e3c6e69dc216dd51ff44982bf4a8a349850176def366b0c5831d"
+  },
+  "car": {
+    "path": "experiments/car_study/results/summary.json",
+    "sha256": "44c9e85c8c8f232e75ead191b620924e47d85f4cbbc92575753e0ed2467efdc8"
+  },
+  "taak": {
+    "path": "experiments/taak_study/results/summary.json",
+    "sha256": "c7f644e7c7effbf5b0ce4faeb26e98ab55877e80a615860ed15ca4e97ed651d5"
+  },
+  "order": {
+    "path": "experiments/recomp_order_20261110/results/summary.json",
+    "sha256": "920bda6b7b80f132dca1f5efa11b83f005d75eceeb820527dab8647ef1a51514"
+  },
+  "trend": {
+    "path": "experiments/generation_transfer_20261204/results/test_trend.json",
+    "sha256": "6738ef16d104f77d8a0f5b8b241f40aeda4767b11fefa764521fa460f732965f"
+  }
+}
