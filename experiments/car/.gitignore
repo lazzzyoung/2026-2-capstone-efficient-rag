@@ -1,0 +1,6 @@
+.venv/
+.cache/
+__pycache__/
+.env
+data/
+results/*/prompts.jsonl

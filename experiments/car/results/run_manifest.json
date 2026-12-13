@@ -1,0 +1,24 @@
+{
+  "code_sha256": {
+    "car.py": "eed9b139b4ddc972f35f96a35bcb1a5233dffbfaac4ae5ee9eb4f197e1746306",
+    "generate.py": "4494543f8acb8815a2721382b5000405d34d07ba87cd5cf7e1f412ec815cdfae",
+    "prepare.py": "c504ecdac74e191d9915e0be3b4d6d5267d72266d279992f674f3f6908803b0e",
+    "run.py": "13f52d625a8a0915b2986e0fccd52467755d9dbe659daf59d3e9b047439bf0d1",
+    "test_car.py": "bbe73481bb3880b5b6557c3677cbba756fa572717d32a05818be5ee0f8727aac"
+  },
+  "seed": 20260920,
+  "clusterer": "KMeans",
+  "random_state": 42,
+  "n_init": 10,
+  "grid": "2..max(2,floor(N/2)); N<3 retain all",
+  "primary": "raw rank",
+  "sensitivity": "rank minmax normalized",
+  "selection_threads": 1,
+  "timing_repetitions": 3,
+  "warmup_calls": 3,
+  "bootstrap_repetitions": 10000,
+  "generation_status": "not executed: OPENAI_API_KEY missing",
+  "unit_tests_passed": 8,
+  "evaluation_queries": 200,
+  "pilot_queries": 30
+}

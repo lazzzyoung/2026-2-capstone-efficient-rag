@@ -1,0 +1,12 @@
+{
+  "chunks": 20.0,
+  "prompt_tokens": 5745.843764275925,
+  "selection_ms": 0.0,
+  "fact_recall": 0.5308359981726816,
+  "all_evidence": 0.23892188213796253,
+  "top40_all_evidence": 0.3969849246231156,
+  "search_failure": 0.6030150753768844,
+  "selection_failure": 0.15806304248515304,
+  "selection_failure_given_top40_success": 0.39815880322209435,
+  "n": 2189
+}

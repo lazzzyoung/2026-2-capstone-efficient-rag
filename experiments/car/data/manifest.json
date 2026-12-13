@@ -1,0 +1,30 @@
+{
+  "dataset": "hotpotqa/hotpot_qa",
+  "dataset_revision": "1908d6afbbead072334abe2965f91bd2709910ab",
+  "config": "distractor",
+  "source_split": "validation",
+  "source_count": 7405,
+  "seed": 20260920,
+  "tuning_count": 100,
+  "evaluation_count": 200,
+  "sample_sha256": "994f9933e29a5ebef992ea19b7aea93502209ffaae9587ff911338ef94a2e50d",
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "encoder_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "device": "cpu",
+  "torch_threads": 4,
+  "max_sequence_length": 256,
+  "truncated_paragraphs": 141,
+  "paragraph_count": 2976,
+  "candidate_counts": {
+    "2": 2,
+    "3": 1,
+    "9": 1,
+    "10": 296
+  },
+  "embedding_seconds": 23.21780641609803,
+  "platform": "macOS-15.3.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "python": "3.14.7",
+  "prompt_tokenizer": "o200k_base",
+  "generation_model": "gpt-4.1-mini-2025-04-14"
+}
