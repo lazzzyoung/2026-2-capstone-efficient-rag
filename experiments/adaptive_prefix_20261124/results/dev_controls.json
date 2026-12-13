@@ -1,0 +1,25 @@
+{
+  "fixed_k": [
+    5,
+    10,
+    20,
+    35,
+    36,
+    40
+  ],
+  "mean_k": 36.0,
+  "brackets": {
+    "final_tokens": {
+      "value": 10445.966666666667,
+      "lower": 35,
+      "upper": 36,
+      "outside_fixed_range": false
+    },
+    "cumulative_tokens": {
+      "value": 19828.1,
+      "lower": 40,
+      "upper": null,
+      "outside_fixed_range": true
+    }
+  }
+}

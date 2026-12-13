@@ -1,0 +1,64 @@
+[
+  {
+    "case": "sufficient",
+    "expected_ready": true,
+    "parse_valid": true,
+    "ready": false,
+    "model_sufficient": false,
+    "checks": [
+      {
+        "requirement_id": 1,
+        "supported": true,
+        "citations": [
+          {
+            "document": 1,
+            "quote": "Aria launched its tablet on January 10, 2025.",
+            "verbatim_valid": true
+          }
+        ],
+        "verified": true
+      },
+      {
+        "requirement_id": 2,
+        "supported": true,
+        "citations": [
+          {
+            "document": 2,
+            "quote": "Boreal launched its tablet on March 20, 2025.",
+            "verbatim_valid": true
+          }
+        ],
+        "verified": true
+      }
+    ],
+    "reason": "missing_or_unverified_support"
+  },
+  {
+    "case": "missing",
+    "expected_ready": false,
+    "parse_valid": true,
+    "ready": false,
+    "model_sufficient": false,
+    "checks": [
+      {
+        "requirement_id": 1,
+        "supported": true,
+        "citations": [
+          {
+            "document": 1,
+            "quote": "Aria launched its tablet on January 10, 2025.",
+            "verbatim_valid": true
+          }
+        ],
+        "verified": true
+      },
+      {
+        "requirement_id": 2,
+        "supported": false,
+        "citations": [],
+        "verified": false
+      }
+    ],
+    "reason": "missing_or_unverified_support"
+  }
+]

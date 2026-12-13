@@ -1,0 +1,5 @@
+{
+  "state": "failed",
+  "error": "Command '['/Users/kangtaeyeong/Desktop/grade-project/experiments/car/.venv/bin/python', '-u', '/Users/kangtaeyeong/Desktop/grade-project/experiments/adaptive_prefix_20261124/doctor.py']' returned non-zero exit status 1.",
+  "updated_at": "2026-11-24T16:43:53.589616+09:00"
+}
