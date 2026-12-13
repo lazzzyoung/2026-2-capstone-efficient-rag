@@ -1,0 +1,8 @@
+{
+  "model_load_seconds": 0.6832968749804422,
+  "threads": 4,
+  "repeats": 1,
+  "torch": "2.5.1",
+  "native_implementation": true,
+  "trace_observer": false
+}

@@ -1,0 +1,30 @@
+{
+  "logical_results": 288,
+  "unique_generation_calls": 262,
+  "complete_questions": 24,
+  "source_hashes_match": true,
+  "token_parity_all": true,
+  "cache_empty_all": true,
+  "selection_and_compression_parity_all": true,
+  "preprocessing_records": 288,
+  "truncated_outputs": 9,
+  "shared_results": 26,
+  "timing_anomaly_calls": 6,
+  "timing_excluded_question_ids": [
+    1343,
+    1461
+  ],
+  "matched_timing_questions": 22,
+  "script_hashes": {
+    "experiments/answer_eval_20261029/run.py": "cd2a0a2b94c8a90956fa5deb8dc410bf69eaa40ee44c148addea832bfa28622a",
+    "experiments/answer_eval_20261029/benchmark.py": "52dbc863013263e7d0e8be4fe06ec22db94936f42b3f1b896715dea85bbf7b91",
+    "experiments/answer_eval_20261029/benchmark_long.py": "89febaa6e621a3335189cce417a470608536bab5ade99c7a3aa112c6dc7acbfa",
+    "experiments/answer_eval_20261029/plots.py": "ad89ec0f57da5041ef25bdba0169249021b3becf45a2f7837781f9c07ad0a050",
+    "experiments/answer_eval_20261029/pipeline.py": "2e7e3df8b2ba84791c50483b433a8ee7b5748ebd31d237d849d64257648f50ba",
+    "experiments/answer_eval_20261029/progress.py": "80c7b1cf87b90fee2cf4dbe737f894d0fa81d491652f6ca3cd77abc1de2838a3",
+    "experiments/answer_eval_20261029/report.py": "019230a17c04324b0caa35e25b98f0e711e324efc086d0683b854e3e69105ef5",
+    "experiments/answer_eval_20261029/prepare.py": "0f516ff41143a0241cd2559af500a162b8c7d58c4953dad73c056fe7388ae83f",
+    "experiments/answer_eval_20261029/analyze.py": "abe76a9ecb7cf571d4bf1ace093daa459ba4df0e1893a4412796fe69c873b6f2",
+    "experiments/answer_eval_20261029/status.py": "3fa374bfc71a82bcc56a6b222d4bb7f692dda7bf85abb1ea9fe961a065f57d83"
+  }
+}

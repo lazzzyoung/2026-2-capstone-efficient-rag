@@ -1,0 +1,164 @@
+{
+  "study": "Exploratory common 24-question local answer evaluation",
+  "query_ids": [
+    57,
+    93,
+    190,
+    271,
+    328,
+    582,
+    606,
+    670,
+    735,
+    861,
+    952,
+    1087,
+    1178,
+    1343,
+    1461,
+    1516,
+    1522,
+    1598,
+    1646,
+    1722,
+    1901,
+    2451,
+    2488,
+    2537
+  ],
+  "question_type_counts": {
+    "comparison_query": 8,
+    "inference_query": 8,
+    "temporal_query": 8
+  },
+  "model": "llama3.2:latest",
+  "model_blob_digest": "sha256:dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff",
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+      "llama"
+    ],
+    "parameter_size": "3.2B",
+    "quantization_level": "Q4_K_M"
+  },
+  "automatic_bos_tokens": 1,
+  "num_ctx": 16384,
+  "num_predict": 64,
+  "temperature": 0,
+  "seed": 20261029,
+  "generation_repeats": 1,
+  "generation_policy": "fresh model load before each distinct prompt; no prefix cache; byte-identical same-question prompts share one generated answer and one measured generation latency, explicitly marked",
+  "methods": [
+    "top5",
+    "top10",
+    "top18",
+    "top19",
+    "top20",
+    "top22",
+    "top23",
+    "top40",
+    "car_raw",
+    "taak_wide",
+    "recomp_dedup5746",
+    "long_reduced50"
+  ],
+  "representative_settings": {
+    "car_raw": "independent Algorithm-1-based implementation; raw rank; chosen before this answer evaluation",
+    "taak_wide": "official selector functions; modified candidate cutoffs 1..35",
+    "recomp_dedup5746": "official HotpotQA model scores in local pipeline; same-article exact dedup; historical o200k full prompt budget5746",
+    "long_reduced50": "official LongLLMLingua algorithm with GPT-2 CPU feasibility substitute; rate=.5 and modified context_budget=+100; NOT paper LLaMA-2 compressor"
+  },
+  "fixed_controls": [
+    5,
+    10,
+    18,
+    19,
+    20,
+    22,
+    23,
+    40
+  ],
+  "comparators": {
+    "car_raw": {
+      "token_lower_k": 19,
+      "token_upper_k": 20,
+      "mean_llama_tokens": 5880.791666666667,
+      "mean_chunks": 19.958333333333332,
+      "count_floor_ceil_k": [
+        19,
+        20
+      ]
+    },
+    "taak_wide": {
+      "token_lower_k": 22,
+      "token_upper_k": 23,
+      "mean_llama_tokens": 6494.208333333333,
+      "mean_chunks": 22,
+      "count_floor_ceil_k": [
+        22
+      ]
+    },
+    "recomp_dedup5746": {
+      "token_lower_k": 19,
+      "token_upper_k": 20,
+      "mean_llama_tokens": 5784.458333333333,
+      "count_control": "Sentences / coarse pre-compression chunks are not equivalent to final chunks; actual tokens control the comparison."
+    },
+    "long_reduced50": {
+      "token_lower_k": 18,
+      "token_upper_k": 19,
+      "mean_llama_tokens": 5332.166666666667,
+      "count_control": "Sentences / coarse pre-compression chunks are not equivalent to final chunks; actual tokens control the comparison."
+    }
+  },
+  "logical_requests": 288,
+  "distinct_generation_requests": 262,
+  "max_prompt_tokens": 12690,
+  "preprocessing": {
+    "sample": "same 24 questions",
+    "repeats": 1,
+    "threads": 4,
+    "numeric_threads": 1,
+    "source": "fresh executions; fixed/CAR/TAA/RECOMP measured together; LongLLMLingua separate process with original library environment",
+    "cache_mode": "frozen retrieval; pre-split RECOMP sentences and sentence vectors; query encoding and ranking recomputed",
+    "retrieval_seconds": null,
+    "sentence_split_seconds": null,
+    "offline_sentence_embedding": "historical record only, excluded from current online time"
+  },
+  "metrics": [
+    "normalized answer EM",
+    "token-overlap answer F1",
+    "Llama input/output tokens",
+    "all-gold exact retention",
+    "mean gold fact recall",
+    "preprocessor mean/p95 seconds",
+    "model load/prefill/decode seconds",
+    "client generation wall seconds",
+    "separately measured preprocessing plus generation sum"
+  ],
+  "uncertainty": "paired, question-type stratified bootstrap; 10000 resamples seed20261029. Does not capture shared-topic dependence or generation nondeterminism. Exploratory contrasts, no multiple-testing-adjusted confirmation.",
+  "answer_scoring": "normalized exact match and token overlap F1 from car/generate.py; yes/no/noanswer mismatch receives F1=0; unknown preserved as unknown",
+  "limits": [
+    "24 balanced previously reviewed selection/compression questions; not a fresh untouched test set.",
+    "One 3B quantized generator; results not generalizable to all LLMs.",
+    "No retrieval rerun; component sum is not measured end-to-end RAG latency.",
+    "Adaptive-RAG routing/repeated retrieval not evaluated here.",
+    "Exact source-fact retention is not semantic sufficiency.",
+    "Representative choice uses previous selection/compression evidence, not current answer outcomes.",
+    "Byte-identical prompts reuse one answer; not independent repeated runs."
+  ],
+  "source_sha256": {
+    "experiments/car/results/multihop_top40/retrievals.jsonl": "95f350d1c8615215d19d4dc124ac2245d15c7074f9b98d961cd6ef019cf1bc6c",
+    "experiments/car/multihop_data/cache/chunks.jsonl": "bd2f6df30a48156ab35b0466fb64d85583c5705b0b9a5be355da97155fc57f82",
+    "experiments/recomp_study/results/details.jsonl": "bdb14434fa2a26b5242f7a1b64cb583067e646be7c97bed986bd45242c6ecc82",
+    "experiments/longllmlingua_study/evaluation/details.jsonl": "d7855e1d0c84d5cff74f9ae1d421890c8b0050fccc1f1d827ea59a1d445920e4",
+    "experiments/car_study/results/per_query.csv": "978aec7492d9996db058b0676f3a1c05345186d142373115992d8a2b746af4f2",
+    "experiments/taak_study/results/per_query.csv": "d5c972e3a240d9a7f9855b1a4ee51328c96cc1b0ad3f1c66965707bf289ff4a3",
+    "experiments/answer_pilot_20261029/tokenizer_local.py": "04d47833083ff657a9788a0b00b14b9574e9ef9680333c40a0261c40540f9464",
+    "experiments/car/generate.py": "4494543f8acb8815a2721382b5000405d34d07ba87cd5cf7e1f412ec815cdfae",
+    "experiments/answer_eval_20261029/prepare.py": "0f516ff41143a0241cd2559af500a162b8c7d58c4953dad73c056fe7388ae83f"
+  },
+  "output_limit_handling": "Keep num_predict=64 fixed; if done_reason=length, record truncation and score observed response without regenerating or excluding it. Token-count mismatch or incomplete transport stops the run."
+}

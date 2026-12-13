@@ -1,0 +1,70 @@
+"""Audience-facing common answer evaluation report, generated only from complete results."""
+from pathlib import Path
+import json,html,shutil
+H=Path(__file__).parent;R=H.parents[1];O=H/'results';OUT=R/'output/2026-10-29/공통24질문답변평가';CRITERIA=OUT.parent/'공통기준'
+esc=lambda v:html.escape(str(v),quote=True)
+LABEL={'car_raw':'CAR 기본 구현','taak_wide':'TAA-k 검사 범위 확장','recomp_dedup5746':'RECOMP 동일 기사 중복 제거','long_reduced50':'LongLLMLingua 수정 · GPT-2'}
+def label(m):return LABEL.get(m,m.replace('top','고정 Top-'))
+def main():
+ result=json.loads((O/'summary.json').read_text());cfg=json.loads((H/'protocol.json').read_text());s=result['methods'];methods=cfg['methods'];reps=list(LABEL);n=result['questions'];rows=[json.loads(l) for l in (O/'logical_results.jsonl').open()];by={(r['query_id'],r['method']):r for r in rows}
+ prev=(R/'output/2026-10-29/RECOMP/index.html').read_text();css=prev.split('<style>')[1].split('</style>')[0]+'.chart{display:block;width:100%;height:auto;margin:28px 0}.badge{font-size:14px;color:#ffad77}td{font-variant-numeric:tabular-nums}.compare{min-width:950px}details .scroll table{min-width:850px}'
+ def image(name,alt):return f'<a href="{name}.png"><img class="chart" src="{name}.png" alt="{alt}"></a>'
+ def mean(m,k):return s[m][k]['mean']
+ def tm(m,k):return result['timing_common'][m][k]['mean']
+ def ci(v,scale=1):return f'{v[0]*scale:+.1f} ~ {v[1]*scale:+.1f}'
+ def page(title,body):return '<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+title+'</title><style>'+css+'</style><main>'+body+'</main></html>'
+ body='<nav><a href="../index.html">분석 목록</a><a href="../공통기준/index.html">이번 답변 평가의 공통 기준</a><a href="../RECOMP/index.html">RECOMP 실제 중복 사례</a></nav><p class="kicker">2026.10.29 · 공통 24질문 · 로컬 답변 평가</p><h1>선택·압축은 실제 답변과 처리 비용을 어떻게 바꿨나?</h1>'
+ body+=f'<p class="lead">같은 24질문과 검색 Top-40에서 12설정을 비교했습니다.<br>비교 결과는 {result["logical_results"]}개, 서로 다른 입력의 실제 답변 생성은 {result["generation_calls"]}회입니다.</p><div class="box"><b>해석 범위</b><p>비교·추론·시간 질문을 8개씩 고른 소규모 탐색 평가입니다. 생성 모델은 Llama 3.2 Instruct 3B(Q4_K_M)로 고정했습니다. 이 표본에서의 품질·비용 차이를 확인하는 실험이며, 특정 기법의 일반적인 우위를 확정하는 실험은 아닙니다.</p><p>선택·압축 결과를 이미 검토한 24질문입니다. 이번 답변 결과를 보고 설정을 바꾸지는 않았습니다. LongLLMLingua는 원 논문의 LLaMA-2 압축 모델 대신 GPT-2를 사용한 기존 CPU 적용 설정입니다.</p></div>'
+ body+='<section><h2>1. 대표 설정과 비교 기준</h2><div class="scroll"><table><tr><th>방법</th><th>고정한 설정</th><th>입력량이 가까운 비교</th></tr>'
+ descriptions={'car_raw':'논문 Algorithm 1 기반 독립 구현. 검색 순위 원값과 질문 거리를 군집화해 절단.','taak_wide':'공식 선택 함수를 사용하되 절단 후보 검사 범위를 1~35개로 확장한 기존 수정안.','recomp_dedup5746':'공식 HotpotQA 추출 모델의 점수 사용. 같은 기사의 동일 문자열을 제거하고 기존 5,746 o200k 토큰 한도 내 문장 선택.','long_reduced50':'공식 LongLLMLingua 알고리즘, GPT-2 압축 모델. rate=0.5, context_budget=+100인 기존 수정안.'}
+ for m in reps:
+  c=cfg['comparators'][m];count=''
+  if 'mean_chunks' in c:count=f'<br>평균 선택 {c["mean_chunks"]:.3f}개 → 개수 기준 '+', '.join('Top-'+str(k) for k in c['count_floor_ceil_k'])
+  body+=f'<tr><td>{label(m)}</td><td>{descriptions[m]}</td><td>실제 토큰 기준 Top-{c["token_lower_k"]}·{c["token_upper_k"]}{count}</td></tr>'
+ body+='</table></div><p>고정 Top-5·10·20·40은 공통 기준입니다. 문장 수와 검색 조각 수를 같은 단위로 취급하지 않았고, LongLLMLingua의 압축 전 문서 수를 최종 입력 크기로 간주하지 않았습니다. 원래 방식과 모든 수정안을 이번에 다시 비교한 것은 아니며, 기존 분석으로 고른 대표 설정을 비교했습니다.</p></section>'
+ body+=f'<p class="small">고유 입력 {result["generation_calls"]}회 중 출력 64토큰 한도에 도달한 호출은 {sum(r["output_truncated"] for r in {a["generation_job"]:a for a in rows}.values())}회입니다. 답변을 재생성하거나 유리한 일부 문장만 추출하지 않고 실제 출력 그대로 채점했습니다. 질문별 기록에 한도 도달 여부를 표시합니다.</p>'
+ body+='<section><h2>2. 답변 품질과 실제 토큰</h2><div class="scroll"><table class="compare"><tr><th>방법</th><th>평균 입력 토큰</th><th>평균 출력 토큰</th><th>Top-40 대비 입력 절감</th><th>정확한 답변 EM</th><th>답변 F1</th><th>모든 지정 근거 보존</th><th>평균 근거 보존</th></tr>'
+ for m in methods:
+  a=s[m];saving=1-mean(m,'input_tokens')/mean('top40','input_tokens');body+=f'<tr><td>{label(m)}</td><td>{mean(m,"input_tokens"):,.2f}</td><td>{mean(m,"output_tokens"):.2f}</td><td>{saving:.2%}</td><td>{int(a["exact_answers"])}/{n}<br>{mean(m,"em"):.2%}</td><td>{mean(m,"f1")*100:.2f}</td><td>{a["all_gold_questions"]}/{n}<br>{mean(m,"all_evidence"):.2%}</td><td>{mean(m,"fact_recall"):.2%}</td></tr>'
+ body+='</table></div><p>입력·출력 토큰은 Llama 서버가 실제 처리한 수입니다. 과거 o200k 기반 예상 입력량과 단위가 다릅니다. EM은 정규화 후 정확히 같은 답의 비율이며, F1은 정답과 생성 답변의 단어 겹침 점수입니다. 지정 근거 보존은 출처가 맞는 근거 문구가 입력에 남았는지를 나타내며 답변 정답률과 구분합니다.</p>'
+ body+=image('tokens_answers','실제 입력 토큰과 답변 EM 비교 및 불확실성 범위')
+ body+='<p class="small">고정 방식의 선은 실제 답변을 평가한 8개 지점을 연결한 보조선입니다. 사이에 있는 다른 k의 답변 정확도를 측정한 것은 아닙니다. 오차막대는 질문 유형별 대응 bootstrap 95% 범위입니다.</p></section>'
+ body+='<section><h2>3. 비슷한 입력량에서도 차이가 남았나?</h2><p>토큰 양만 줄인 효과와, 같은 양에서 더 잘 고른 효과를 구분합니다. 아래 차이는 ‘해당 기법 − 고정 방식’입니다. 정답 수 합계가 같더라도 맞힌 질문이 같은지 별도로 확인했습니다.</p><div class="scroll"><table class="compare"><tr><th>기법 / 비교</th><th>입력 토큰 차이</th><th>EM 차이</th><th>EM 차이 95% 범위</th><th>정답 획득 / 손실</th><th>동일 입력 질문</th><th>공통 22질문 시간 합계 차이</th></tr>'
+ for m in reps:
+  c=cfg['comparators'][m]
+  for k in sorted(set([c['token_lower_k'],c['token_upper_k']]+c.get('count_floor_ceil_k',[]))):
+   b=f'top{k}';p=result['paired_comparisons'][m][b];body+=f'<tr><td>{label(m)}<br>vs Top-{k}</td><td>{p["input_tokens"]["mean_difference"]:+,.2f}</td><td>{p["em"]["mean_difference"]*100:+.2f}%p</td><td>{ci(p["em"]["ci95"],100)}%p</td><td>{len(p["em_wins"])} / {len(p["em_losses"])}</td><td>{len(p["identical_prompt_questions"])}/{n}</td><td>{p["matched_time_sum_difference"]:+.3f}초</td></tr>'
+ body+='</table></div>'+image('paired_changes','유사 입력량의 고정 방식 대비 정답을 얻거나 잃은 질문 수')
+ body+='<p class="small">범위가 0을 포함하면 증가와 감소를 명확히 구분하기 어렵습니다. 0을 포함하지 않더라도 24질문의 탐색 결과이며, 같은 주제의 질문 간 의존성·모델 반복 생성 변동·여러 비교의 영향을 이 구간이 모두 반영하지는 않습니다. 표본을 벗어난 확정적 개선으로 해석하지 않습니다.</p></section>'
+ body+='<section><h2>4. 전처리까지 포함하면 얼마나 걸렸나?</h2><div class="box"><b>시간 비교는 공통 22질문</b><p>262회 중 6회에서 서버 단계별 시간 합계와 클라이언트 호출 타이머가 일치하지 않았습니다. 불일치는 두 측정값 차이가 1초와 클라이언트 시간의 5% 중 큰 값을 초과한 경우로 판정했습니다. 원인은 확정하지 않았습니다. 해당 질문 #1343·#1461을 모든 방법의 시간 비교에서 함께 제외했습니다. 답변·토큰·근거 평가는 24질문 전체를 유지하고, 원래 시간 기록도 보존했습니다. 아래 시간 표와 그래프는 같은 22질문 기준입니다.</p></div><p>동일한 24질문에서 각 방법의 온라인 전처리를 1회씩 재측정했습니다. 그중 시간 비교에 사용하는 공통 22질문에도 같은 측정 조건을 적용했습니다. LongLLMLingua는 공식 구현을 관찰용 추적 코드 없이 실행했고, 압축문이 기존 기록과 정확히 같은지 대조했습니다. RECOMP는 저장된 문장 벡터를 사용하되 질문 인코딩·점수·정렬·선택을 다시 수행했습니다.</p><div class="scroll"><table class="compare"><tr><th>방법</th><th>선택·압축 평균 / p95</th><th>전처리 전체 평균 / p95</th><th>모델 로딩</th><th>LLM 입력 처리</th><th>답변 생성</th><th>LLM 호출 전체</th><th>전처리+호출 합산</th></tr>'
+ for m in methods:
+  a=result['timing_common'][m];body+=f'<tr><td>{label(m)}</td><td>{tm(m,"selector_seconds"):.6f} / {a["selector_seconds"]["p95"]:.6f}</td><td>{tm(m,"preprocess_seconds"):.6f} / {a["preprocess_seconds"]["p95"]:.6f}</td><td>{tm(m,"model_load_seconds"):.3f}</td><td>{tm(m,"prefill_seconds"):.3f}</td><td>{tm(m,"decode_seconds"):.3f}</td><td>{tm(m,"client_generation_seconds"):.3f}</td><td>{tm(m,"measured_sum_seconds"):.3f}</td></tr>'
+ body+='</table></div><p class="small">단위는 초입니다. 전처리 전체는 후보 구성부터 최종 입력 구성까지입니다. ‘선택·압축’은 CAR/TAA-k의 절단 계산, RECOMP의 중복 검사·토큰 한도 선택, LongLLMLingua의 문서 점수·선택·토큰 삭제를 포함합니다. RECOMP의 질문 인코딩·문장 점수 계산은 전처리 전체에 포함되며 순수 선택 열과 구분합니다.</p>'
+ body+=image('time_components','전처리, 모델 로딩, 입력 처리, 출력 생성 시간을 분리한 그래프')
+ body+='<div class="box"><b>전체 RAG 응답 시간과 구분</b><p>전처리와 LLM 호출은 서로 다른 시점에 측정했습니다. 합산값에는 처음 검색하는 시간, 코퍼스의 오프라인 문장 분할·벡터화, RECOMP 모델 초기 로딩이 포함되지 않습니다. 미측정 구간을 0으로 보지 않았습니다. 답변 생성은 매 호출 모델을 재로딩하여 프롬프트 캐시를 제거한 조건이며, 항상 모델이 올라와 있는 서비스와 같은 지연 시간은 아닙니다.</p><p>기존 문장 벡터화 기록은 고유 문장 53,972개에 415.036초입니다. 과거의 일회성 준비 비용으로 별도 보존했으며, 새 기사를 실시간으로 처리하는 비용으로 환산하지 않았습니다. 전처리는 CPU 4스레드, 생성은 로컬 Ollama의 GPU 메모리 배치 조건입니다.</p><p>사용 중인 Mac에서 순차 실행한 1회 측정입니다. 실행 중 처리 속도 변화가 있었으므로 작은 시간 차이를 기법 자체의 확정적인 속도 차이로 해석하지 않습니다. 캐시 제거를 위한 모델 종료 요청은 실험 준비 구간이며 호출 합계에서 제외했습니다.</p></div></section>'
+ body+='<section><h2>5. 근거 보존과 정답은 같은 결과였나?</h2>'+image('tokens_evidence','전체 고정 Top-k 경향과 각 기법의 지정 근거 보존')
+ body+=f'<p>이 24질문 중 Top-40에 모든 지정 근거가 있었던 질문은 {s["top40"]["all_gold_questions"]}개입니다. 검색에서 빠진 근거와 선택·압축 중 추가로 빠진 근거를 구분해야 합니다.</p><div class="scroll"><table><tr><th>방법</th><th>모든 근거 보존 + 정답</th><th>모든 근거 보존 + 오답</th><th>일부 근거 누락 + 정답</th><th>일부 근거 누락 + 오답</th></tr>'
+ for m in ['top40']+reps:
+  rr=[by[q,m] for q in cfg['query_ids']];counts=[sum(r['all_evidence']==g and r['em']==a for r in rr) for g,a in [(1,1),(1,0),(0,1),(0,0)]];body+='<tr><td>'+label(m)+'</td>'+''.join(f'<td>{v}</td>' for v in counts)+'</tr>'
+ body+='</table></div><details><summary>처음 검색에서 근거가 모두 있었던 질문과 부족했던 질문을 구분한 답변 결과</summary><div class="scroll"><table><tr><th>방법</th><th>Top-40에 모든 근거 있음 · 정답/질문</th><th>Top-40에 일부 근거 없음 · 정답/질문</th></tr>'
+ for m in methods:
+  a=s[m]['by_retrieval_coverage'];body+=f'<tr><td>{label(m)}</td><td>{int(a["complete"]["exact_answers"])}/{a["complete"]["n"]}</td><td>{int(a["incomplete"]["exact_answers"])}/{a["incomplete"]["n"]}</td></tr>'
+ body+='</table></div></details><p>근거 문구가 일부 없어도 답변이 맞을 수 있고, 지정 근거가 모두 있어도 생성 모델이 틀릴 수 있습니다. 내부 지식·부분 근거·압축 후 의미 보존 중 무엇이 원인인지는 이 집계만으로 구분할 수 없습니다. 특히 압축문에서 원문 문구가 사라졌다는 사실이 곧 의미 전체의 손실이라는 뜻은 아닙니다.</p></section>'
+ body+='<section><h2>6. 이번 표본에서의 적용 판단</h2><p>RECOMP는 Top-20보다 정답 2개를 얻고 1개를 잃어 합계 1개가 늘었습니다. CAR는 Top-20과 23질문에서 입력이 같았고 정답 질문 집합도 같았습니다. TAA-k는 비슷한 토큰의 Top-22보다 정답 1개가 많았습니다. LongLLMLingua는 Top-18보다 정답 1개가 적었고 압축 비용이 추가됐습니다. 같은 입력량에서의 안정적인 개선은 더 큰 별도 표본에서 확인할 필요가 있습니다.</p>'
+ for m in reps:
+  c=cfg['comparators'][m];k=min([c['token_lower_k'],c['token_upper_k']],key=lambda k:abs(mean(f'top{k}','input_tokens')-mean(m,'input_tokens')));base=f'top{k}';p=result['paired_comparisons'][m][base];p40=result['paired_comparisons'][m]['top40']
+  body+=f'<div class="box"><h3>{label(m)}</h3><p>Top-40 대비 입력 {p40["token_saving_fraction"]:.1%} 절감, 모든 근거를 남긴 질문 수 {s[m]["all_gold_questions"]-s["top40"]["all_gold_questions"]:+d}개, 정확한 답변 수 {int(s[m]["exact_answers"]-s["top40"]["exact_answers"]):+d}개였습니다.</p><p>입력 토큰이 가장 가까운 Top-{k}와 비교하면 정답을 얻은 질문 {len(p["em_wins"])}개, 잃은 질문 {len(p["em_losses"])}개입니다. 공통 22질문의 전처리+호출 합산 시간 차이는 {p["matched_time_sum_difference"]:+.3f}초입니다. 답변 EM 차이의 95% 범위는 {ci(p["em"]["ci95"],100)}%p였습니다.</p></div>'
+ body+='<p>입력 절감, 답변 변화, 근거 손실과 추가 전처리 비용을 함께 판단해야 합니다. 허용할 품질 손실이나 통합 점수의 가중치를 임의로 정하지 않았습니다. 후속 RECOMP 규칙 실험은 문장 끝 구두점과 반복 안내문 문제를 각각 분리하고, 개발 질문에서 정한 규칙을 별도 평가 질문에 고정 적용하는 방식으로 이어갈 수 있습니다.</p></section>'
+ body+='<section><h2>질문별 답변 기록</h2><p>같은 입력을 공유한 설정은 동일한 생성 결과를 사용했습니다. 다른 설정의 정답 여부에 맞춰 답변을 다시 생성하거나 선택하지 않았습니다.</p>'
+ for q in cfg['query_ids']:
+  a=by[q,'top40'];body+=f'<details><summary>질문 #{q} · {esc(a["question_type"])}</summary><p>{esc(a["question"])}</p><p><b>저장 정답: {esc(a["gold_answer"])}</b></p><div class="scroll"><table><tr><th>방법</th><th>실제 답변</th><th>EM / F1</th><th>입력 토큰</th><th>지정 근거 보존</th><th>답변 공유</th></tr>'
+  for m in methods:
+   a=by[q,m];body+=f'<tr><td>{label(m)}</td><td>{esc(a["prediction"])}'+(' <span class="badge">출력 한도 도달</span>' if a['output_truncated'] else '')+f'</td><td>{a["em"]:.0f} / {a["f1"]:.3f}</td><td>{a["input_tokens"]}</td><td>{a["fact_recall"]:.1%}</td><td>'+(', '.join(label(x) for x in a['shared_with']) if a['shared_answer'] else '별도 입력')+'</td></tr>'
+  body+='</table></div></details>'
+ body+='</section><section><h2>자료와 실행 근거</h2><p><a href="protocol.json">고정 평가 조건</a> · <a href="summary.json">집계와 대응 비교</a> · <a href="logical_results.jsonl">288개 질문·설정 결과</a> · <a href="validation.json">입력·선택·토큰 대조</a></p><p class="small">시간·토큰 항목: <a href="https://docs.ollama.com/api/usage">Ollama 공식 사용량 정의</a>. 입력 토큰 검증: 설치된 GGUF 어휘와 <a href="https://github.com/meta-llama/llama3/blob/main/llama/tokenizer.py">Meta Llama 3 토크나이저 규칙</a>. 논문별 구현 범위와 원 실험은 <a href="../../2026-10-07/index.html">기존 논문별 분석</a>에 구분해 기록했습니다.</p></section>'
+ OUT.mkdir(exist_ok=True);(OUT/'index.html').write_text(page('공통 24질문 답변 품질·비용 평가',body))
+ for fn in ['summary.json','logical_results.jsonl','validation.json','fixed_trend.json','preprocessing.jsonl','preprocessing_long.jsonl','run_manifest.json']:(OUT/fn).write_bytes((O/fn).read_bytes())
+ (OUT/'protocol.json').write_bytes((H/'protocol.json').read_bytes())
+ criteria='<nav><a href="../index.html">분석 목록</a><a href="../공통24질문답변평가/index.html">24질문 답변 평가</a></nav><h1>공통 기준 · 답변 평가 단계</h1><section><h2>데이터와 평가 범위</h2><p>공통 데이터셋은 MultiHop-RAG이며 CDP를 로컬 데이터로 사용하지 않았습니다. 기존 2,189질문 중 미리 정한 24질문을 사용했습니다. 비교·추론·시간 질문 각 8개로 구성되어 전체 데이터의 자연 비율과는 다릅니다. 이전 단계에서 선택·압축 결과를 검토한 표본이므로 새로운 미관측 시험셋은 아닙니다.</p><p>질문당 검색 후보 40개와 순위를 고정했습니다. 새로운 검색을 하지 않았고, 각 방법은 같은 후보로 LLM 입력을 구성했습니다. Adaptive-RAG의 무검색·단일검색·반복검색 경로와 저자 답변 재평가는 이 고정 후보 실험에 포함되지 않습니다.</p></section><section><h2>생성과 비교</h2><p>Llama 3.2 Instruct 3B(Q4_K_M), 문맥 16,384토큰, 최대 출력 64토큰, temperature=0, seed=20261029입니다. 지시문과 대화 형식은 모든 방법에서 같습니다. 같은 질문의 입력이 글자 단위로 같을 때만 답변 한 개를 공유했습니다. 서로 다른 입력은 각각 한 번 생성했습니다.</p><p>대표 설정은 기존 선택·압축 분석에 근거해 생성 전에 정했습니다. 고정 Top-5·10·20·40에 평균 선택 개수의 내림·올림과 실제 입력 토큰을 사이에 두는 고정 k를 더했습니다. 문장 수와 검색 조각 수를 구분하고, 압축 전 조각 수를 최종 입력 크기로 해석하지 않습니다.</p></section><section><h2>지표</h2><p>답변 EM은 소문자 변환·구두점·영문 관사·공백 정규화 후 정확히 같은 답인지 평가합니다. 답변 F1은 단어 빈도 겹침을 사용합니다. yes/no/noanswer 불일치는 F1=0으로 처리합니다. Unknown을 정답에 맞춰 수정하지 않습니다. 원 데이터셋의 느슨한 단어 교집합 판정과는 별도의 평가 정의입니다.</p><p>모든 지정 근거 보존과 평균 근거 보존은 출처를 고려한 원문 근거 문구의 잔존 여부입니다. 답변 정확도나 압축문의 의미적 충분성과 같지 않습니다. 입력·출력 토큰은 실제 Llama 서버 측정값이며 기존 o200k 추정값과 분리합니다.</p></section><section><h2>시간과 불확실성</h2><p>같은 24질문에서 전처리 한 번과 서로 다른 입력의 생성 한 번을 측정했습니다. 전처리는 CPU 4스레드·BLAS 1스레드, 생성은 로컬 Ollama를 사용했습니다. RECOMP는 사전 문장 벡터를 사용합니다. 6회 호출의 서버 단계별 합계와 클라이언트 호출 타이머가 일치하지 않아, 해당 2질문을 모든 방법의 시간 비교에서 함께 제외했습니다. 시간의 주 비교는 공통 22질문이며, 답변 평가는 24질문입니다. 평균과 p95를 보고하되 반복 시행의 변동은 이번 측정에 포함되지 않습니다.</p><p>프롬프트 캐시를 비우기 위해 각 생성 전에 모델을 내렸습니다. 모델 로딩·입력 처리·출력 생성을 별도로 기록합니다. 전처리와 호출 시간의 합은 검색을 포함한 실제 전체 RAG 응답 시간이 아닙니다. 검색·오프라인 분할·벡터화의 미측정 비용을 0으로 간주하지 않습니다.</p><p>질문 유형별 8개를 유지한 대응 bootstrap 10,000회로 차이의 95% 범위를 계산합니다. 작은 표본, 질문 간 주제 의존성, 모델 반복 생성 변동 및 여러 비교의 영향은 남아 있습니다. 허용할 품질 손실과 임의의 통합 효용 점수는 설정하지 않았습니다.</p></section>'
+ CRITERIA.mkdir(exist_ok=True);(CRITERIA/'index.html').write_text(page('공통 기준 · 답변 평가',criteria));print(OUT/'index.html')
+if __name__=='__main__':main()
