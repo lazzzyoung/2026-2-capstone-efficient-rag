@@ -1,0 +1,10 @@
+const {chromium}=require('/Users/kangtaeyeong/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const path=require('path');
+(async()=>{const browser=await chromium.launch({executablePath:'/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',headless:true});
+const page=await browser.newPage({viewport:{width:1280,height:900},deviceScaleFactor:1});
+const folder=process.argv[2]||'full';await page.goto('file://'+path.resolve('experiments/taak/results/'+folder+'/TAAk_CAR_비교분석.html'));
+console.log(await page.evaluate(()=>({title:document.title,overflow:document.documentElement.scrollWidth>innerWidth,tables:document.querySelectorAll('table').length,headings:[...document.querySelectorAll('h2')].map(x=>x.textContent)})));
+await page.screenshot({path:'experiments/taak/results/'+folder+'/report-top.png'});
+await page.getByText('3. 전수 비교 결과',{exact:true}).scrollIntoViewIfNeeded();await page.screenshot({path:'experiments/taak/results/'+folder+'/report-results.png'});
+await page.setViewportSize({width:700,height:900});console.log(await page.evaluate(()=>({width:innerWidth,overflow:document.documentElement.scrollWidth>innerWidth})));
+await browser.close();})();

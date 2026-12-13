@@ -1,0 +1,5 @@
+ABANDONED EXPLORATION - NOT FINAL RESULTS
+The official repository files API was recovered on 2026-10-06.
+This interpreted implementation was interrupted before a full run completed.
+Its pilot outputs are not used in the final comparison.
+Use ../taak.py and ../results/full/ for the unchanged official selector instead.

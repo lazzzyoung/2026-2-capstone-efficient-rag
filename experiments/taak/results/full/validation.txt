@@ -1,0 +1,1 @@
+PASS: 10,945 unique method-query rows; 2,189 identical query sets; independently recomputed evidence; unchanged input/source SHA256; exact legacy quality/token metrics; valid cutoff bounds.

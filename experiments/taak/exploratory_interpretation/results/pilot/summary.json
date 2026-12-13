@@ -1,0 +1,85 @@
+{
+  "n": 10,
+  "methods": {
+    "top16": {
+      "chunks": 16.0,
+      "prompt_tokens": 4732.1,
+      "selection_ms": 0.0013543999999999997,
+      "fact_recall": 0.475,
+      "all_evidence": 0.1,
+      "selection_ms_p95": 0.0017583,
+      "all_evidence_count": 1,
+      "selection_failures": 4,
+      "selection_failure_given_top40_success": 0.8,
+      "cutoff_histogram": {
+        "16": 10
+      }
+    },
+    "top20": {
+      "chunks": 20.0,
+      "prompt_tokens": 5904.6,
+      "selection_ms": 0.0007875,
+      "fact_recall": 0.525,
+      "all_evidence": 0.2,
+      "selection_ms_p95": 0.0022187499999999994,
+      "all_evidence_count": 2,
+      "selection_failures": 3,
+      "selection_failure_given_top40_success": 0.6,
+      "cutoff_histogram": {
+        "20": 10
+      }
+    },
+    "top40": {
+      "chunks": 40.0,
+      "prompt_tokens": 11647.2,
+      "selection_ms": 0.0005417,
+      "fact_recall": 0.7583333333333333,
+      "all_evidence": 0.5,
+      "selection_ms_p95": 0.0010296499999999994,
+      "all_evidence_count": 5,
+      "selection_failures": 0,
+      "selection_failure_given_top40_success": 0.0,
+      "cutoff_histogram": {
+        "40": 10
+      }
+    },
+    "car_raw": {
+      "chunks": 20.0,
+      "prompt_tokens": 5904.6,
+      "selection_ms": 75.6892832,
+      "fact_recall": 0.525,
+      "all_evidence": 0.2,
+      "selection_ms_p95": 76.8943981,
+      "all_evidence_count": 2,
+      "selection_failures": 3,
+      "selection_failure_given_top40_success": 0.6,
+      "cutoff_histogram": {
+        "20": 10
+      }
+    },
+    "taak_interpreted": {
+      "chunks": 13.3,
+      "prompt_tokens": 3957.5,
+      "selection_ms": 336.1069707,
+      "fact_recall": 0.475,
+      "all_evidence": 0.2,
+      "selection_ms_p95": 416.9525062499999,
+      "all_evidence_count": 2,
+      "selection_failures": 3,
+      "selection_failure_given_top40_success": 0.6,
+      "cutoff_histogram": {
+        "5": 1,
+        "6": 1,
+        "9": 1,
+        "10": 1,
+        "11": 1,
+        "15": 1,
+        "17": 1,
+        "18": 1,
+        "20": 1,
+        "22": 1
+      }
+    }
+  },
+  "legacy_audit_differences": []
+}

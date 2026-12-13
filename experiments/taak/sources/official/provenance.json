@@ -1,0 +1,19 @@
+{
+  "retrieved": "2026-10-06",
+  "paper": "https://arxiv.org/html/2606.11907v1",
+  "repository": "https://anonymous.4open.science/r/pkdd2026taak",
+  "files": {
+    "reranker.py": {
+      "sha256": "799a82a6c9b6326372652329cd78d6b8efa4dec645f248432799608d21908310",
+      "url": "https://anonymous.4open.science/api/repo/pkdd2026taak/file/reranker.py"
+    },
+    "TAA-k.py": {
+      "sha256": "224a23392dde513f880889a2b23ed61c8fc323aeb0ea2046fd809ddfca2bcf97",
+      "url": "https://anonymous.4open.science/api/repo/pkdd2026taak/file/TAA-k.py"
+    },
+    "README.md": {
+      "sha256": "a3950c00ad32a74943feae6448aa25bda1b335d928cb5fc47ac479cd96850c2d",
+      "url": "https://anonymous.4open.science/api/repo/pkdd2026taak/file/README.md"
+    }
+  }
+}

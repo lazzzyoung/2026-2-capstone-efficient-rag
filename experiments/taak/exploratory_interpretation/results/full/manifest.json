@@ -1,0 +1,24 @@
+{
+  "status": "independent_interpreted_TAAk_not_official_reproduction",
+  "n": 2189,
+  "retrievals_sha256": "95f350d1c8615215d19d4dc124ac2245d15c7074f9b98d961cd6ef019cf1bc6c",
+  "chunks_sha256": "bd2f6df30a48156ab35b0466fb64d85583c5705b0b9a5be355da97155fc57f82",
+  "selector_sha256": "4b3395161c1b59b5f9c6743750de05cb23165df8e36bd4137ce6735bc59265fe",
+  "car_sha256": "eed9b139b4ddc972f35f96a35bcb1a5233dffbfaac4ae5ee9eb4f197e1746306",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "platform": "macOS-15.3.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "threads": 1,
+  "timing": "one warmed call per query; rotated method order; selection only; same process",
+  "fixed_baseline_timing": "measured cutoff dispatch, not assumed zero",
+  "notes": [
+    "no gold used by selectors",
+    "no retrieval/model calls",
+    "prompt token count is o200k estimate, not API usage",
+    "TAAk uses descending chord knee, positive deficits, unrestricted-shape scipy MLE with loc=0, CVM integral W2/m",
+    "official repository unavailable: not_connected; source formulas ambiguous"
+  ]
+}

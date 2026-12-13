@@ -1,0 +1,41 @@
+{
+  "counts": {
+    "retrieval_failure": 5,
+    "taak_wins_car": 0,
+    "taak_loses_car": 1,
+    "same_cutoff_car": 0,
+    "all_evidence_kept": 1,
+    "taak_selection_failure": 4
+  },
+  "cutoff_quantiles": {
+    "min": 2.0,
+    "p25": 4.25,
+    "median": 6.5,
+    "p75": 8.0,
+    "max": 31.0
+  },
+  "knee_histogram": {
+    "39": 1,
+    "1": 7,
+    "37": 1,
+    "4": 1
+  },
+  "window_radius_histogram": {
+    "8": 10
+  },
+  "knee_first_rank": 7,
+  "cutoff_le9": 8,
+  "cutoff_ge30": 2,
+  "by_question_type": {
+    "comparison_query": {
+      "n": 3,
+      "mean_k": 5,
+      "all_evidence": 0
+    },
+    "inference_query": {
+      "n": 7,
+      "mean_k": 12.714285714285714,
+      "all_evidence": 0.14285714285714285
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "official_selector_on_MultiHopRAG_application_test",
+  "n": 2189,
+  "retrievals_sha256": "95f350d1c8615215d19d4dc124ac2245d15c7074f9b98d961cd6ef019cf1bc6c",
+  "chunks_sha256": "bd2f6df30a48156ab35b0466fb64d85583c5705b0b9a5be355da97155fc57f82",
+  "selector_sha256": "dfb960ca444e10373d11186d6fdb1dff1cd2fb07f25836d55c8a7ffa10b1a95f",
+  "car_sha256": "eed9b139b4ddc972f35f96a35bcb1a5233dffbfaac4ae5ee9eb4f197e1746306",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "platform": "macOS-15.3.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "threads": 1,
+  "timing": "one warmed call per query; rotated method order; selection only; same process",
+  "fixed_baseline_timing": "measured cutoff dispatch, not assumed zero",
+  "notes": [
+    "no gold used by selectors",
+    "no retrieval/model calls",
+    "prompt token count is o200k estimate, not API usage",
+    "author selector functions loaded unchanged; log10 floor window; GPD loc=0 initial guess (not fixed); CVM statistic",
+    "source files API accessible although repository landing page returned not_connected; no API calls in evaluation"
+  ],
+  "official_source_sha256": {
+    "reranker.py": "799a82a6c9b6326372652329cd78d6b8efa4dec645f248432799608d21908310",
+    "TAA-k.py": "224a23392dde513f880889a2b23ed61c8fc323aeb0ea2046fd809ddfca2bcf97"
+  }
+}
