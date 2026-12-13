@@ -1,0 +1,28 @@
+{
+  "logical_results": 1300,
+  "unique_generation_calls": 1181,
+  "complete_questions": 100,
+  "source_hashes_match": true,
+  "token_parity_all": true,
+  "cache_empty_all": true,
+  "selection_and_compression_parity_all": true,
+  "preprocessing_records": 1300,
+  "truncated_outputs": 9,
+  "shared_results": 119,
+  "timing_anomaly_calls": 0,
+  "timing_excluded_question_ids": [],
+  "matched_timing_questions": 100,
+  "script_hashes": {
+    "experiments/answer_eval200_20261110/run.py": "cced2b427e9266aa35d469e2ab03bf2a81da018da70c4678798401f1a7ab40c2",
+    "experiments/answer_eval200_20261110/benchmark.py": "5a7db69cb3a441a257bbe4ea516520b0d2478a42d5234727a132eb33458d781b",
+    "experiments/answer_eval200_20261110/stop.py": "7c10ee84bc941802aa33eaa4bdbe136a6ddc2c7b71c14f6282f1edf1e6542647",
+    "experiments/answer_eval200_20261110/cohort_report.py": "5adb228940b6bb7b391635ba268537c4524675c638c87738c41277c471e7e693",
+    "experiments/answer_eval200_20261110/launch.py": "239f77a204f43c396ff98ef187a625a1d56b9078ca7d9a5d53922d3560209bb6",
+    "experiments/answer_eval200_20261110/pipeline.py": "ded28f0498599b02be0ae740b5ddc7e65bbcbba074839aee16c1ee48cf17d0ec",
+    "experiments/answer_eval200_20261110/long_inputs.py": "76440b827c7678af56a20d980747f3884614ce2f537d693db575b8919f7e42c3",
+    "experiments/answer_eval200_20261110/doctor.py": "313b4567e772ef2295229a6be6716f2512b4ff5404764e7c501acf7ef2b3ce56",
+    "experiments/answer_eval200_20261110/prepare.py": "829d009ff7be4e717329108160363f586b67227dbdb44be376dedea2905db8cb",
+    "experiments/answer_eval200_20261110/analyze.py": "e6462f214d5f84e85eb38c8a00a54be9c18d8bd536b5cf3b2a56241f77c5f66f",
+    "experiments/answer_eval200_20261110/status.py": "6b33fa19c49b5a5c57a03a6db64effdc5b4b4d0b4873e63230a4ab7ab23b766b"
+  }
+}
