@@ -1,0 +1,18 @@
+{
+  "methods": [
+    "top5",
+    "top10",
+    "top11",
+    "top12",
+    "top13",
+    "top14",
+    "top20",
+    "top40",
+    "citation10",
+    "task_json10",
+    "citation_meta10"
+  ],
+  "total_questions": 200,
+  "total_calls": 2200,
+  "frozen_at": "2026-12-01T18:33:53.394467+09:00"
+}

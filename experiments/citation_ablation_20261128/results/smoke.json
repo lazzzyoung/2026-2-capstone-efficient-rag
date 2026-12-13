@@ -1,0 +1,98 @@
+[
+  {
+    "name": "answer_only",
+    "response": {
+      "answer": "true"
+    },
+    "server": {
+      "model": "llama3.2:latest",
+      "created_at": "2026-11-28T11:35:45.112886Z",
+      "response": "{\n  \"answer\": \"true\" }",
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 4904731708,
+      "load_duration": 4389579625,
+      "prompt_eval_count": 54,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 191676000,
+      "eval_count": 10,
+      "eval_duration": 314667000
+    },
+    "client_seconds": 5.224670208059251,
+    "epoch_elapsed_seconds": 5.2247419357299805,
+    "started_at": "2026-11-28T20:35:40.194541+09:00",
+    "request_started_at": "2026-11-28T20:35:40.207234+09:00",
+    "finished_at": "2026-11-28T20:35:45.432527+09:00",
+    "whole_epoch_seconds": 5.2710559368133545,
+    "whole_active_seconds": 5.271015916951001,
+    "sleep_suspected": false,
+    "cache_reset_seconds": 0.012492707930505276,
+    "request_sha256": "ea064284137d9fd76d011bb6e417aa7d868aea6e9f922bbd039d1065e6c76e25",
+    "prompt_sha256": "a98db695a31fba1d223abb39a320e1c464f4af74d6230d119a8cec0404de04fb"
+  },
+  {
+    "name": "evidence_first",
+    "response": {
+      "evidence": [
+        {
+          "condition": "Did Cedar launch before Maple?",
+          "sentence_ids": [
+            "[D1S1]",
+            "[D2S1]"
+          ]
+        },
+        {
+          "condition": "Did Cedar launch before Maple?",
+          "sentence_ids": [
+            "[D2S1]",
+            "[D1S1]"
+          ]
+        },
+        {
+          "condition": "Did Cedar launch before Maple?",
+          "sentence_ids": [
+            "[D1S1]",
+            "[D1S1]"
+          ]
+        },
+        {
+          "condition": "Did Cedar launch before Maple?",
+          "sentence_ids": [
+            "[D2S1]",
+            "[D2S1]"
+          ]
+        }
+      ],
+      "missing": [
+        "[D1S1]",
+        "[D2S1]"
+      ],
+      "answer": "Yes"
+    },
+    "server": {
+      "model": "llama3.2:latest",
+      "created_at": "2026-11-28T11:35:55.148951Z",
+      "response": "{\n  \"evidence\": [\n    {\n      \"condition\": \"Did Cedar launch before Maple?\",\n      \"sentence_ids\": [\"[D1S1]\", \"[D2S1]\"]\n    },\n    {\n      \"condition\": \"Did Cedar launch before Maple?\",\n      \"sentence_ids\": [\"[D2S1]\", \"[D1S1]\"]\n    },\n    {\n      \"condition\": \"Did Cedar launch before Maple?\",\n      \"sentence_ids\": [\"[D1S1]\", \"[D1S1]\"]\n    },\n    {\n      \"condition\": \"Did Cedar launch before Maple?\",\n      \"sentence_ids\": [\"[D2S1]\", \"[D2S1]\"]\n    }\n  ],\n  \"missing\": [\n    \"[D1S1]\",\n    \"[D2S1]\"\n  ],\n  \"answer\": \"Yes\"\n}",
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 8889906042,
+      "load_duration": 2835580750,
+      "prompt_eval_count": 68,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 279355000,
+      "eval_count": 179,
+      "eval_duration": 5773594000
+    },
+    "client_seconds": 8.893963458016515,
+    "epoch_elapsed_seconds": 8.894043922424316,
+    "started_at": "2026-11-28T20:35:45.502136+09:00",
+    "request_started_at": "2026-11-28T20:35:46.258485+09:00",
+    "finished_at": "2026-11-28T20:35:55.152597+09:00",
+    "whole_epoch_seconds": 9.651419878005981,
+    "whole_active_seconds": 9.651349999941885,
+    "sleep_suspected": false,
+    "cache_reset_seconds": 0.7561200000345707,
+    "request_sha256": "9efaf37927f71b2ad23341d75bcfcbe173a8f3dedaf5405e9ab54b1686b87d85",
+    "prompt_sha256": "e7450de2541cf7bff1a18e4b05e00d37c993e08725addbb054877692088da80a"
+  }
+]

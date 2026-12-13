@@ -1,0 +1,139 @@
+{
+  "scope": "Historical exploratory pilot30; not fresh confirmation. No performance claims from ID validity alone.",
+  "wins": [
+    581,
+    1204,
+    1668,
+    1692,
+    1780,
+    1782,
+    2046,
+    2209,
+    2231,
+    2307
+  ],
+  "losses": [],
+  "wins_from_unknown": [
+    1204,
+    1668,
+    1692,
+    1780,
+    2046,
+    2209
+  ],
+  "wins_without_all_gold": [
+    581,
+    1204,
+    1668,
+    1692,
+    1782,
+    2046,
+    2231,
+    2307
+  ],
+  "gold_distribution": {
+    "yes": 14,
+    "snapchat": 1,
+    "valve": 1,
+    "openai": 1,
+    "google": 2,
+    "no": 4,
+    "taylor swift": 1,
+    "sam bankman-fried": 3,
+    "consistent": 1,
+    "sam altman": 1,
+    "agree": 1
+  },
+  "cases": [
+    {
+      "query_id": 581,
+      "question": "Which company, covered by both Engadget and Polygon, is set to release an updated version of their hardware with numerous improvements and immediate availability starting November 16th?",
+      "gold": "Valve",
+      "baseline": "Steam Deck OLED",
+      "citation": "Valve",
+      "all_gold": 0,
+      "fact_recall": 0.25
+    },
+    {
+      "query_id": 1204,
+      "question": "Does the TechCrunch article suggest that Sam Bankman-Fried's use of wealth was primarily for personal gain, while The Verge article focuses on the ethicality of his financial practices, and does the second TechCrunch article imply that his actions were driven by fraudulent intentions?",
+      "gold": "no",
+      "baseline": "Unknown",
+      "citation": "No",
+      "all_gold": 0,
+      "fact_recall": 0.0
+    },
+    {
+      "query_id": 1668,
+      "question": "Between the TechCrunch report on Sam Bankman-Fried's trial published on October 1, 2023, and the TechCrunch report on the allegations against Sam Bankman-Fried published on October 7, 2023, was there consistency in the portrayal of the accusations against Sam Bankman-Fried?",
+      "gold": "Yes",
+      "baseline": "Unknown",
+      "citation": "Yes",
+      "all_gold": 0,
+      "fact_recall": 0.0
+    },
+    {
+      "query_id": 1692,
+      "question": "After the TechCrunch report on November 18, 2023, suggesting that Sam Altman was not being fully truthful with the board, and the subsequent Fortune article on the same day accusing the board of going rogue in firing Altman, did the TechCrunch report published later on November 18, 2023, maintain consistency in the narrative regarding Sam Altman's future plans?",
+      "gold": "Yes",
+      "baseline": "Unknown",
+      "citation": "Yes",
+      "all_gold": 0,
+      "fact_recall": 0.3333333333333333
+    },
+    {
+      "query_id": 1780,
+      "question": "Has the Sporting News' approach to reporting on opportunities for bettors before the Chiefs-Jets Week 4 game on September 28, 2023, remained consistent with their coverage of bonus offers for bettors before the NFL Monday Night Football Eagles vs. Seahawks game?",
+      "gold": "Yes",
+      "baseline": "Unknown",
+      "citation": "Yes",
+      "all_gold": 1,
+      "fact_recall": 1.0
+    },
+    {
+      "query_id": 1782,
+      "question": "Has the portrayal of childhood perceptions of horror and fantasy characters in Polygon's coverage remained consistent between the report on \"Five Nights at Freddy's\" on October 26, 2023, and the depiction of children's reactions to the character Link in \"Tears of the Kingdom\" on October 19, 2023?",
+      "gold": "Yes",
+      "baseline": "Here are the answers to the question based on the provided documents:\n\n1. Yes\n2. Unknown",
+      "citation": "Yes",
+      "all_gold": 0,
+      "fact_recall": 0.5
+    },
+    {
+      "query_id": 2046,
+      "question": "Does the article from The Verge suggest that Sam Bankman-Fried used FTX customer funds for a specific transaction, while the TechCrunch articles imply that his overall wealth and alleged fraudulent activities were directed towards different goals, such as influencing politics and achieving personal gain?",
+      "gold": "Yes",
+      "baseline": "Unknown",
+      "citation": "Yes",
+      "all_gold": 0,
+      "fact_recall": 0.3333333333333333
+    },
+    {
+      "query_id": 2209,
+      "question": "Does the Sporting News article stating the Los Angeles Rams and Seattle Seahawks as the best candidates for the wild-card spots align with the same publication's claim regarding the impact of a Minnesota Vikings loss on the wild card race standings for the Los Angeles Rams, New Orleans Saints, and Green Bay Packers?",
+      "gold": "Yes",
+      "baseline": "Unknown",
+      "citation": "Yes",
+      "all_gold": 1,
+      "fact_recall": 1.0
+    },
+    {
+      "query_id": 2231,
+      "question": "Does the TechCrunch article claim that Google's release of the Gemini Pro model was incomplete compared to the full Gemini Ultra model, while the same TechCrunch article accuses Google of anticompetitive behavior towards news publishers, and does The Verge article also discuss Google's dominance but in the context of there being no valid alternative search engine according to Eddy Cue?",
+      "gold": "Yes",
+      "baseline": "Gemini Pro",
+      "citation": "Yes",
+      "all_gold": 0,
+      "fact_recall": 0.6666666666666666
+    },
+    {
+      "query_id": 2307,
+      "question": "Who is the individual associated with FTX and Alameda Research that allegedly used customer funds to secure personal gains and simultaneously expressed to Paradigm a desire to establish an expert board for FTX while admitting challenges in managing the rapid expansion of both companies, as reported by Cnbc | World Business News Leader, The Verge, and TechCrunch?",
+      "gold": "Sam Bankman-Fried",
+      "baseline": "Matt Huang",
+      "citation": "Sam Bankman-Fried",
+      "all_gold": 0,
+      "fact_recall": 0.25
+    }
+  ]
+}
