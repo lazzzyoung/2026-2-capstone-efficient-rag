@@ -1,0 +1,24 @@
+{
+  "selected": "C",
+  "scores": {
+    "A": {
+      "correct": 12.0,
+      "f1": 0.4,
+      "preprocess": 0.05739877626377468
+    },
+    "B": {
+      "correct": 12.0,
+      "f1": 0.4,
+      "preprocess": 5.122793548325232
+    },
+    "C": {
+      "correct": 13.0,
+      "f1": 0.43333333333333335,
+      "preprocess": 5.128107835845245
+    }
+  },
+  "selected_at": "2026-11-18T18:42:41.981394+09:00",
+  "dev_results_sha256": "30df8388085c98695817b89006826b7dc0ba88b4ac7d30ddf98f592ef9bfcca1",
+  "dev_improved": true,
+  "rule": "Select B or C by dev EM, then F1, then lower mean online preprocessing time, then B. Freeze choice before test answers. Test best modification even if dev result is negative; report that fact."
+}

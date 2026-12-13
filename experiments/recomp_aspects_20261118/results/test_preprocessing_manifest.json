@@ -1,0 +1,9 @@
+{
+  "model_load_seconds": 0.3710795419756323,
+  "threads": 4,
+  "blas_threads": 1,
+  "offline_cache": true,
+  "retrieval_seconds": null,
+  "offline_sentence_encoding_seconds": null,
+  "decomposition": "One measured call reused and charged to each B/C. Original-query encoding shared and charged to every method. Cold model reset overhead recorded separately."
+}

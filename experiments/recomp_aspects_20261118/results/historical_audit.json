@@ -1,0 +1,3711 @@
+{
+  "n": 200,
+  "counts": {
+    "all_gold_retained": {
+      "n": 46,
+      "wrong": 31
+    },
+    "retrieval_missing": {
+      "n": 121,
+      "wrong": 66
+    },
+    "selection_missing": {
+      "n": 33,
+      "wrong": 19
+    }
+  },
+  "any_retrieved_fact_lost": 71,
+  "examples": [
+    {
+      "query_id": 495,
+      "question": "Do the articles from Sporting News discussing sportsbooks' practices indicate that sportsbooks consistently adjust their odds and lines in response to events and information, such as injuries, roster changes, and gathered data on NBA rookies, or do they suggest different practices for these adjustments?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Consistently",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Line Shopping in Sports Betting - How to Find the Best Odds",
+          "author": "Martin Derbyshire",
+          "url": "https://www.sportingnews.com/us/betting/news/line-shopping/0f917db9336b2772ba044571",
+          "source": "Sporting News",
+          "category": "sports",
+          "published_at": "2023-11-06T22:21:05+00:00",
+          "fact": "That allows sportsbooks to earn the profit built into the odds and lines without worrying about which side wins."
+        }
+      ]
+    },
+    {
+      "query_id": 101,
+      "question": "Between the TechCrunch report on Meta's moderation bias problem suppressing Palestinian voices published on October 19, 2023, and the TechCrunch report on Meta's perfect compliance with the Children’s Online Privacy Protection Act published on November 27, 2023, was there a change in the nature of issues reported concerning Meta's platform practices?",
+      "question_type": "temporal_query",
+      "prediction": "unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Meta has a moderation bias problem, not just a ‘bug,’ that’s suppressing Palestinian voices",
+          "author": "Morgan Sung",
+          "url": "https://techcrunch.com/2023/10/19/meta-instagram-palestine-israel-shadowban-censorship-moderation-bias/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-10-19T23:43:15+00:00",
+          "fact": "Al Saadi said that her frustration with Meta is common among Palestinians, both in occupied territories and across the diaspora."
+        },
+        {
+          "title": "Meta turned a blind eye to kids on its platforms for years, unredacted lawsuit alleges",
+          "author": "Devin Coldewey",
+          "url": "https://techcrunch.com/2023/11/27/meta-turned-a-blind-eye-to-kids-on-its-platforms-for-years-unredacted-lawsuit-alleges/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-11-27T21:20:32+00:00",
+          "fact": "In one respect at least, however, the documentation obtained by the attorneys general of 42 states is quite specific, “and it is damning,” as AG Rob Bonta of California put it."
+        }
+      ]
+    },
+    {
+      "query_id": 146,
+      "question": "Was there no change in the portrayal of Google's impact on the industry between the TechCrunch article on Google's Gemini and its performance claims, and the TechCrunch report on the class action antitrust suit against Google?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 229,
+      "question": "Between the TechCrunch report on Epic Games' antitrust battle with Google published on November 6, 2023, and the TechCrunch report on the news publisher's antitrust suit against Google published on December 15, 2023, was there consistency in reporting Google's engagement in anticompetitive behavior?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    }
+  ],
+  "rows": [
+    {
+      "query_id": 25,
+      "question": "Was the news about Taylor Swift's relationship with Travis Kelce inconsistent with the later report from The Independent - Life and Style on December 6, 2023?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Travis Kelce says he tried to delete his ‘nonsense’ tweets before they went viral",
+          "author": "Amber Raiken",
+          "url": "https://www.independent.co.uk/life-style/taylor-swift-travis-kelce-tweets-b2453410.html",
+          "source": "The Independent - Life and Style",
+          "category": "entertainment",
+          "published_at": "2023-11-25T14:50:53+00:00",
+          "fact": "On his podcast, he later invited the “Anti-Hero” singer to one of his games at Arrowhead Stadium - an invitation she famously accepted on 24 September."
+        }
+      ]
+    },
+    {
+      "query_id": 50,
+      "question": "Between the TechCrunch report on Epic Games' antitrust battle with Google published on November 6, 2023, and the TechCrunch report on a news publisher filing a class action antitrust suit against Google published on December 15, 2023, was there consistency in the portrayal of Google's anticompetitive allegations?",
+      "question_type": "temporal_query",
+      "prediction": "unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 57,
+      "question": "Was there inconsistency in the promotional offers reported by Sporting News on September 26, 2023, regarding the Caesars Sportsbook promo for new sign-ups in Vermont, and by CBSSports.com on October 13, 2023, about the Caesars Sportsbook offer for new customers?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "2023 Kentucky online sports betting sites: Best legal sportsbooks, promos, bonuses, mobile apps, how to bet",
+          "author": "CBS Sports Staff",
+          "url": "https://www.cbssports.com/general/news/2023-kentucky-online-sports-betting-sites-best-legal-sportsbooks-promos-bonuses-mobile-apps-how-to-bet/",
+          "source": "CBSSports.com",
+          "category": "sports",
+          "published_at": "2023-10-13T21:17:17+00:00",
+          "fact": "New customers can get up to $1000 in bonus bets if they lose their first bet."
+        }
+      ]
+    },
+    {
+      "query_id": 83,
+      "question": "Has the portrayal of Sam Bankman-Fried's legal situation in TechCrunch articles changed between the report published on October 2, 2023, and the one published on October 7, 2023?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 86,
+      "question": "Between the TechCrunch article published on October 31, 2023, regarding Google's financial strategies to maintain its default search engine status, and the TechCrunch article on November 13, 2023, covering similar aspects of Google's expenditures for default search engine positioning, was there a discrepancy in the reported amount Google spent in 2021?",
+      "question_type": "temporal_query",
+      "prediction": "Yes",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 93,
+      "question": "Who is the individual under 30, previously likened to a notable investor by some but not by TechCrunch, accused of misusing a billion dollars of customer funds from a cryptocurrency exchange, and has faced allegations of fraud with the intent of gaining wealth, power, and influence, as reported by TechCrunch and The Verge?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        3
+      ],
+      "missing_facts": [
+        {
+          "title": "Sam Altman backs teens’ startup, Google unveils the Pixel 8 and TikTok tests an ad-free tier",
+          "author": "Kyle Wiggers",
+          "url": "https://techcrunch.com/2023/10/07/sam-altman-backs-a-teens-startup-google-unveils-the-pixel-8-and-tiktok-tests-an-ad-free-tier/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-10-07T20:15:26+00:00",
+          "fact": "The prosecution painted Bankman-Fried as someone who knowingly committed fraud to achieve great wealth, power and influence, while the defense countered that the FTX founder acted in good faith, never meant to commit fraud or steal and basically got in over his head."
+        }
+      ]
+    },
+    {
+      "query_id": 101,
+      "question": "Between the TechCrunch report on Meta's moderation bias problem suppressing Palestinian voices published on October 19, 2023, and the TechCrunch report on Meta's perfect compliance with the Children’s Online Privacy Protection Act published on November 27, 2023, was there a change in the nature of issues reported concerning Meta's platform practices?",
+      "question_type": "temporal_query",
+      "prediction": "unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Meta has a moderation bias problem, not just a ‘bug,’ that’s suppressing Palestinian voices",
+          "author": "Morgan Sung",
+          "url": "https://techcrunch.com/2023/10/19/meta-instagram-palestine-israel-shadowban-censorship-moderation-bias/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-10-19T23:43:15+00:00",
+          "fact": "Al Saadi said that her frustration with Meta is common among Palestinians, both in occupied territories and across the diaspora."
+        },
+        {
+          "title": "Meta turned a blind eye to kids on its platforms for years, unredacted lawsuit alleges",
+          "author": "Devin Coldewey",
+          "url": "https://techcrunch.com/2023/11/27/meta-turned-a-blind-eye-to-kids-on-its-platforms-for-years-unredacted-lawsuit-alleges/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-11-27T21:20:32+00:00",
+          "fact": "In one respect at least, however, the documentation obtained by the attorneys general of 42 states is quite specific, “and it is damning,” as AG Rob Bonta of California put it."
+        }
+      ]
+    },
+    {
+      "query_id": 107,
+      "question": "Which company, often covered by The Verge and TechCrunch, has been reported to make deals with major tech companies to maintain its default search engine status, influences local search rankings with specific criteria, and faces a class action antitrust suit for its impact on news publishers' content and revenue?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 108,
+      "question": "What institution, as reported by The Sydney Morning Herald, has the power to significantly influence global financial markets with its interest rate decisions, which are currently anticipated by investors to remain steady based on weak US economic data and the institution's commitment to data-dependent policymaking?",
+      "question_type": "inference_query",
+      "prediction": "Federal Reserve",
+      "gold_answer": "The Federal Reserve",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "ASX to rise after interest rate hopes boost US shares",
+          "author": "",
+          "url": "https://www.smh.com.au/business/markets/asx-to-rise-after-interest-rate-hopes-boost-us-shares-20231106-p5ehsi.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+          "source": "The Sydney Morning Herald",
+          "category": "business",
+          "published_at": "2023-11-05T20:56:22+00:00",
+          "fact": "Stocks surged through the week on rising hopes that the Federal Reserve is finally done with its market-crunching hikes to interest rates, in order to get inflation under control."
+        }
+      ]
+    },
+    {
+      "query_id": 136,
+      "question": "Who is the San Francisco 49ers player that has recently been a valuable fantasy football pick according to Sporting News, demonstrated a strong performance against the Cowboys with four touchdowns, yet has shown vulnerability under pressure as reported by CBSSports.com?",
+      "question_type": "inference_query",
+      "prediction": "Christian McCaffrey",
+      "gold_answer": "Brock Purdy",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 146,
+      "question": "Was there no change in the portrayal of Google's impact on the industry between the TechCrunch article on Google's Gemini and its performance claims, and the TechCrunch report on the class action antitrust suit against Google?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 182,
+      "question": "Does 'The Guardian' article suggest that Manchester United has been successful in their recent matches, in contrast to the 'Sporting News' article which implies that Manchester United has been eliminated from European competitions?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 190,
+      "question": "Which sports betting platform, featured in articles by both Sporting News and CBSSports.com, provides a cash-out option to settle bets early and offers new customers up to $1000 in bonus bets if their first bet loses, including expected promotions for new sign-ups in Vermont?",
+      "question_type": "inference_query",
+      "prediction": "BetMGM Sportsbook",
+      "gold_answer": "Caesars Sportsbook",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "2023 Kentucky online sports betting sites: Best legal sportsbooks, promos, bonuses, mobile apps, how to bet",
+          "author": "CBS Sports Staff",
+          "url": "https://www.cbssports.com/general/news/2023-kentucky-online-sports-betting-sites-best-legal-sportsbooks-promos-bonuses-mobile-apps-how-to-bet/",
+          "source": "CBSSports.com",
+          "category": "sports",
+          "published_at": "2023-10-13T21:17:17+00:00",
+          "fact": "New customers can get up to $1000 in bonus bets if they lose their first bet."
+        }
+      ]
+    },
+    {
+      "query_id": 195,
+      "question": "Which company, covered by both TechCrunch and The Verge, is not only claimed to have developed an AI model with superior architecture that rivals GPT-4 but also has been accused of altering the internet's appearance and harming news publishers' bottom lines through anticompetitive practices?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 209,
+      "question": "Between the TechCrunch report on Epic Games' antitrust battle with Google published on November 6, 2023, and the TechCrunch report on a news publisher filing a class action antitrust suit against Google published on December 15, 2023, was there inconsistency in the portrayal of Google's anticompetitive allegations?",
+      "question_type": "temporal_query",
+      "prediction": "Yes",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 229,
+      "question": "Between the TechCrunch report on Epic Games' antitrust battle with Google published on November 6, 2023, and the TechCrunch report on the news publisher's antitrust suit against Google published on December 15, 2023, was there consistency in reporting Google's engagement in anticompetitive behavior?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 232,
+      "question": "Was there disagreement between Polygon and Engadget on the immediate availability of the Steam Deck OLED units from Valve after the Polygon report on the Steam Deck hardware updates published at 18:00:00 on November 9, 2023, and the Engadget review of the Steam Deck OLED published at 18:00:38 on the same day?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "The Steam Deck OLED improves much more than its screen",
+          "author": "Chris Plante",
+          "url": "https://www.polygon.com/reviews/23950861/steam-deck-oled-review-valve-handheld-gaming",
+          "source": "Polygon",
+          "category": "entertainment",
+          "published_at": "2023-11-09T18:00:00+00:00",
+          "fact": "Since the original Steam Deck launched, Valve has been improving the hardware through updates — its team estimates around 300 to date."
+        }
+      ]
+    },
+    {
+      "query_id": 252,
+      "question": "Who is the individual implicated in decisions involving the misuse of $1 billion of customer funds for a buyout and $14 billion for debt repayment as reported by The Verge and TechCrunch, and is also facing allegations of committing fraud for personal gain according to another TechCrunch article?",
+      "question_type": "inference_query",
+      "prediction": "Caroline Ellison",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 259,
+      "question": "Did the performance of \"Nike's Latin America and Asia Pacific unit\" as reported by 'Cnbc | World Business News Leader' before the report of 'The Sydney Morning Herald' on the 'S&P 500' show agreement or disagreement in terms of positive financial growth?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Agreement",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 268,
+      "question": "Which company, recently compared for its product's performance with OpenAI's GPT-3.5 by TechCrunch, is also accused by The Age of manipulating its primary service to maximize ad revenue and is the subject of a class-action antitrust suit reported by TechCrunch for harming news publishers' bottom lines through anticompetitive practices?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 271,
+      "question": "Does the 'Sporting News' article suggest that the 'New York Giants' are facing a broader scope of team injuries affecting both offense and defense, unlike the 'The Guardian' article which focuses on 'Reece James' individual injury impact on the team?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 274,
+      "question": "Who is the subject of a criminal trial reported by TechCrunch, accused by Fortune of secretly accessing customer funds through a proxy at Alameda Research, claimed by The Verge to have struggled with the management of FTX due to its growth, and alleged by TechCrunch to have committed fraud for personal gain?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 282,
+      "question": "Between the Sporting News report on the Minnesota Vikings' offensive performance published on November 13, 2023, and the Sporting News report on the Minnesota Vikings' performance against the Chicago Bears published on November 27, 2023, was there a change in the effectiveness of the Vikings' offense as reported?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 292,
+      "question": "Before the TechCrunch report on Sam Altman backing a teen's AI startup published on October 7, 2023, compared to the TechCrunch report suggesting Sam Altman was not being fully truthful with the board published on November 18, 2023, was there a change in the portrayal of Sam Altman's professional conduct?",
+      "question_type": "temporal_query",
+      "prediction": "Yes",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 297,
+      "question": "Which country, discussed in articles from both Hacker News and Zee Business, banned Falun Gong following protests in its capital city in 1999 and is also experiencing growing economic headwinds in contrast to other emerging markets?",
+      "question_type": "inference_query",
+      "prediction": "China",
+      "gold_answer": "China",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 301,
+      "question": "Do the articles from Sporting News on 'Line Shopping in Sports Betting' and 'Moneyline Betting' both state that Sportsbooks do not adjust odds, or does the 'NBA Rookie of the Year Odds' article from the same source also confirm that Sportsbooks do not modify betting lines based on gathered information?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Line Shopping in Sports Betting - How to Find the Best Odds",
+          "author": "Martin Derbyshire",
+          "url": "https://www.sportingnews.com/us/betting/news/line-shopping/0f917db9336b2772ba044571",
+          "source": "Sporting News",
+          "category": "sports",
+          "published_at": "2023-11-06T22:21:05+00:00",
+          "fact": "That allows sportsbooks to earn the profit built into the odds and lines without worrying about which side wins."
+        }
+      ]
+    },
+    {
+      "query_id": 303,
+      "question": "Which company, recently reviewed by TechCrunch for its 16-inch M3 Max MacBook Pro, is known for its stance on user privacy and its association with Google, is involved in an 18-month appeal process regarding a patent dispute with Masimo, and has been critiqued by Tim Sweeney for enforcing uniform terms on developers, OEMs, and carriers through its store and payment system, as reported by The Verge?",
+      "question_type": "inference_query",
+      "prediction": "Apple",
+      "gold_answer": "Apple",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        3
+      ],
+      "missing_facts": [
+        {
+          "title": "Tim Sweeney on Epic’s victory royale over Google",
+          "author": "Sean Hollister",
+          "url": "https://www.theverge.com/23996474/epic-tim-sweeney-interview-win-google-antitrust-lawsuit-district-court",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-12-12T19:17:14+00:00",
+          "fact": "They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms."
+        }
+      ]
+    },
+    {
+      "query_id": 307,
+      "question": "Between the report from The Age on the Sydney Swans' position in the AFLW standings published on October 20, 2023, and the subsequent report from The Age on the Sydney Swans' standings published on November 3, 2023, was there no change in the Sydney Swans' ranking in the AFLW?",
+      "question_type": "temporal_query",
+      "prediction": "Yes",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        2
+      ],
+      "missing_facts": [
+        {
+          "title": "Comeback kings Richmond take the AFLW points in Cairns",
+          "author": "",
+          "url": "https://www.theage.com.au/sport/afl/aflw-round-eight-tigers-beat-hawks-to-stay-in-finals-race-20231021-p5edz4.html?ref=rss&utm_medium=rss&utm_source=rss_sport",
+          "source": "The Age",
+          "category": "sports",
+          "published_at": "2023-10-20T23:51:34+00:00",
+          "fact": "For the Swans, however, the victory has them challenging for a top-eight spot alongside the likes of Gold Coast, Geelong, Collingwood, St Kilda and Carlton."
+        },
+        {
+          "title": "Craft beer and cheese boxes: Swans tap into something ‘uniquely Sydney’ to draw AFLW crowds | Jack Snape",
+          "author": "Jack Snape",
+          "url": "https://www.theguardian.com/sport/2023/oct/27/craft-beer-and-cheese-boxes-swans-tap-in-something-uniquely-sydney-to-draw-aflw-crowds",
+          "source": "The Guardian",
+          "category": "sports",
+          "published_at": "2023-10-26T23:42:29+00:00",
+          "fact": "“Our team has put a lot of work into sourcing some wonderful food offerings, entertainment and activities for kids, while we’ve had a local focus in promoting our games,” she said."
+        }
+      ]
+    },
+    {
+      "query_id": 309,
+      "question": "What is the name of the AI developed by OpenAI that was reported by both Engadget and TechCrunch to have not only reached its first anniversary and 100 million daily users but also has the ability to perform diverse tasks such as coding, composing music, and writing poetry?",
+      "question_type": "inference_query",
+      "prediction": "ChatGPT",
+      "gold_answer": "ChatGPT",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "How OpenAI's ChatGPT has changed the world in just a year",
+          "author": "Andrew Tarantola",
+          "url": "https://www.engadget.com/how-openais-chatgpt-has-changed-the-world-in-just-a-year-140050053.html?src=rss",
+          "source": "Engadget",
+          "category": "technology",
+          "published_at": "2023-11-30T14:00:50+00:00",
+          "fact": "On the first anniversary of its release, let’s take a look back on the year of ChatGPT that brought us here."
+        },
+        {
+          "title": "How OpenAI's ChatGPT has changed the world in just a year",
+          "author": "Andrew Tarantola",
+          "url": "https://www.engadget.com/how-openais-chatgpt-has-changed-the-world-in-just-a-year-140050053.html?src=rss",
+          "source": "Engadget",
+          "category": "technology",
+          "published_at": "2023-11-30T14:00:50+00:00",
+          "fact": "ChatGPT also notched 100 million users per day in March, 30 times higher than two months prior."
+        }
+      ]
+    },
+    {
+      "query_id": 325,
+      "question": "Which company is depicted as an antagonist in a trial covered by The Verge, is capable of addressing Android app distribution and payment system issues according to another article from The Verge, and is accused by news publishers in a class action antitrust suit reported by TechCrunch of harming their business through anticompetitive practices?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Tim Sweeney on Epic’s victory royale over Google",
+          "author": "Sean Hollister",
+          "url": "https://www.theverge.com/23996474/epic-tim-sweeney-interview-win-google-antitrust-lawsuit-district-court",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-12-12T19:17:14+00:00",
+          "fact": "For all the other benefits they get from Android, Google could solve this problem today if they wanted to."
+        }
+      ]
+    },
+    {
+      "query_id": 328,
+      "question": "Does the TechCrunch article suggest that Snapchat is not being used to document events in Gaza, while the Globes English | Israel Business Arena article discusses the actions of the state during crises, without mentioning the use of social media platforms for documentation?",
+      "question_type": "comparison_query",
+      "prediction": "No",
+      "gold_answer": "no",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 363,
+      "question": "Does the article from The Age suggest that 'People with an Aboriginal ancestor' have a different process to identify with their Aboriginal heritage compared to the stance of 'Indigenous people' on cultural identity as presented by The Guardian?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 380,
+      "question": "Has the portrayal of Google's market practices in reports by The Age after October 22, 2023, remained consistent with the depiction in The Verge's coverage of the Epic v. Google case, and with TechCrunch's report on the class action antitrust suit filed against Google?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 404,
+      "question": "Who is the individual whose legal team and the government's attorneys are presenting conflicting narratives in court, who acknowledged being aware of a significant financial discrepancy post a judge's inquiry, and is accused of instructing a subordinate to use billions of customer funds to settle debts, all while facing allegations of committing fraud for personal gain?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+          "author": "Ben Weiss",
+          "url": "https://fortune.com/crypto/2023/10/04/sam-bankman-fried-lawyers-opening-statements-witnesses-marc-antoine-julliard-adam-yedidia-ftx-commodities-trader-developer/",
+          "source": "Fortune",
+          "category": "business",
+          "published_at": "2023-10-04T23:32:53+00:00",
+          "fact": "That answer ultimately lies with the jury, which was selected on Wednesday morning before lawyers for the government and then Bankman-Fried swapped two very different stories of the former crypto mogul’s sudden rise and almost instantaneous fall."
+        },
+        {
+          "title": "Sam Bankman-Fried didn’t ask where the $8 billion went",
+          "author": "Elizabeth Lopatto",
+          "url": "https://www.theverge.com/2023/10/31/23940814/sam-bankman-fried-ftx-alameda-customer-funds-fraud-trial",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-10-31T19:52:07+00:00",
+          "fact": "It was not until Judge Lewis Kaplan intervened to ask if Bankman-Fried had ever been told by Yedidia about that money, in words or in substance, that Bankman-Fried admitted he’d been told."
+        }
+      ]
+    },
+    {
+      "query_id": 417,
+      "question": "Do 'The Age' and 'FOX News - Lifestyle' suggest that the actions of parents have no impact on their children, or do their claims deny any consequences of parental behavior?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 418,
+      "question": "What type of establishments, as reported by Sporting News, not only modify their betting lines due to events such as injuries or team changes but also offer incentives for new users and are designed to ensure profitability regardless of betting outcomes, specifically in scenarios like forecasting the NBA Rookie of the Year?",
+      "question_type": "inference_query",
+      "prediction": "Sportsbooks",
+      "gold_answer": "Sportsbooks",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Line Shopping in Sports Betting - How to Find the Best Odds",
+          "author": "Martin Derbyshire",
+          "url": "https://www.sportingnews.com/us/betting/news/line-shopping/0f917db9336b2772ba044571",
+          "source": "Sporting News",
+          "category": "sports",
+          "published_at": "2023-11-06T22:21:05+00:00",
+          "fact": "Every sportsbook jumps on board when a line moves or odds change for a legitimate reason, like an injury or roster move."
+        }
+      ]
+    },
+    {
+      "query_id": 439,
+      "question": "Does the 'Fortune' article suggest that Sam Bankman-Fried's actions regarding the management of FTX and customer funds at Alameda Research were based on deceit and misuse, similarly to the allegations of fraud for personal gain mentioned in the 'TechCrunch' article?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+          "author": "Ben Weiss",
+          "url": "https://fortune.com/crypto/2023/10/04/sam-bankman-fried-lawyers-opening-statements-witnesses-marc-antoine-julliard-adam-yedidia-ftx-commodities-trader-developer/",
+          "source": "Fortune",
+          "category": "business",
+          "published_at": "2023-10-04T23:32:53+00:00",
+          "fact": "But “all of that, all of it, was built on lies,” Rehn declared to the jury."
+        }
+      ]
+    },
+    {
+      "query_id": 440,
+      "question": "Does the 'Insidesport' article claim that the Indian Premier League 2024 auction is scheduled for a specific date and location, in contrast to the 'Polygon' article which rounds up weekly deals without specifying a recurring event schedule?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 453,
+      "question": "Did TechCrunch report on Meta's moderation issues affecting Palestinian voices on a date other than October 19, 2023, and again on Meta's ad-free subscription service being potentially illegal and unfair on a date other than November 30, 2023, resulting in inconsistency in the news source's critical perspective towards Meta's policies and practices?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "European consumer groups band together to fight Meta’s self-serving ad-free sub — branding it ‘unfair’ and ‘illegal’",
+          "author": "Natasha Lomas",
+          "url": "https://techcrunch.com/2023/11/29/beuc-cpc-meta-complaint/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-11-30T05:00:57+00:00",
+          "fact": "“The company’s approach also raises concerns regarding the GDPR,” Pachl further noted."
+        },
+        {
+          "title": "Meta has a moderation bias problem, not just a ‘bug,’ that’s suppressing Palestinian voices",
+          "author": "Morgan Sung",
+          "url": "https://techcrunch.com/2023/10/19/meta-instagram-palestine-israel-shadowban-censorship-moderation-bias/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-10-19T23:43:15+00:00",
+          "fact": "Al Saadi said that her frustration with Meta is common among Palestinians, both in occupied territories and across the diaspora."
+        }
+      ]
+    },
+    {
+      "query_id": 468,
+      "question": "Who is the individual that, before the collapse of a cryptocurrency platform as reported by The Verge, recruited a colleague from Jane Street to join him at a trading firm and later a crypto exchange as per Fortune, was informed about a significant financial discrepancy after a judge's intervention according to another article from The Verge, and is accused of intentionally committing fraud for personal gain as alleged by the prosecution in a report by TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 492,
+      "question": "Who is the individual whose legal and financial conduct is under scrutiny, with contrasting narratives presented in court, not-guilty pleas entered against multiple charges, an admission of being informed about significant financial discrepancies, and allegations of committing fraud for personal gain, as reported by sources including Fortune, TechCrunch, and The Verge?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        1,
+        2
+      ],
+      "missing_facts": [
+        {
+          "title": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+          "author": "Ben Weiss",
+          "url": "https://fortune.com/crypto/2023/10/04/sam-bankman-fried-lawyers-opening-statements-witnesses-marc-antoine-julliard-adam-yedidia-ftx-commodities-trader-developer/",
+          "source": "Fortune",
+          "category": "business",
+          "published_at": "2023-10-04T23:32:53+00:00",
+          "fact": "That answer ultimately lies with the jury, which was selected on Wednesday morning before lawyers for the government and then Bankman-Fried swapped two very different stories of the former crypto mogul’s sudden rise and almost instantaneous fall."
+        },
+        {
+          "title": "SBF, riding high on FTX, reportedly offered $5B to Trump to cancel President re-run",
+          "author": "Ingrid Lunden",
+          "url": "https://techcrunch.com/2023/10/02/sbf-60-minutes/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-10-02T13:11:07+00:00",
+          "fact": "SBF, as he’s known, has pleaded not-guilty to some seven charges of fraud and conspiracy."
+        },
+        {
+          "title": "Sam Bankman-Fried didn’t ask where the $8 billion went",
+          "author": "Elizabeth Lopatto",
+          "url": "https://www.theverge.com/2023/10/31/23940814/sam-bankman-fried-ftx-alameda-customer-funds-fraud-trial",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-10-31T19:52:07+00:00",
+          "fact": "It was not until Judge Lewis Kaplan intervened to ask if Bankman-Fried had ever been told by Yedidia about that money, in words or in substance, that Bankman-Fried admitted he’d been told."
+        }
+      ]
+    },
+    {
+      "query_id": 495,
+      "question": "Do the articles from Sporting News discussing sportsbooks' practices indicate that sportsbooks consistently adjust their odds and lines in response to events and information, such as injuries, roster changes, and gathered data on NBA rookies, or do they suggest different practices for these adjustments?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Consistently",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Line Shopping in Sports Betting - How to Find the Best Odds",
+          "author": "Martin Derbyshire",
+          "url": "https://www.sportingnews.com/us/betting/news/line-shopping/0f917db9336b2772ba044571",
+          "source": "Sporting News",
+          "category": "sports",
+          "published_at": "2023-11-06T22:21:05+00:00",
+          "fact": "That allows sportsbooks to earn the profit built into the odds and lines without worrying about which side wins."
+        }
+      ]
+    },
+    {
+      "query_id": 531,
+      "question": "Who is the individual, previously likened to Warren Buffet and dubbed the white horse of crypto by some, but not by TechCrunch, that is now facing allegations of committing fraud for personal gain, as reported by TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 549,
+      "question": "Does the TechCrunch article discussing Google's spending to become the default search engine on various platforms report the same amount of $26.3 billion in 2021 as the claim made in another TechCrunch article covering the US v Google trial, or do they report different amounts?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Same",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 550,
+      "question": "Does the 'Essentially Sports' article claim that the Houston Astros' actions had no significant impact on the values of Major League Baseball, while 'The New York Times' article focuses solely on the Astros' performance after a specific change to their stadium?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 551,
+      "question": "Which company, currently engaged in a legal dispute covered by both TechCrunch and The Verge, is accused of anticompetitive practices that could affect its position in the market depending on the court's definition of the market scope, and has also provided extensive documentation to counter allegations regarding its practices in app distribution and monetization?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "What to know about Fortnite maker Epic Games’ antitrust battle with Google, starting today",
+          "author": "Sarah Perez",
+          "url": "https://techcrunch.com/2023/11/06/what-to-know-about-fortnite-maker-epic-games-antitrust-battle-with-google-starting-today/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-11-06T16:47:11+00:00",
+          "fact": "Epic will also suggest that Google hid items from discovery by allowing execs and employees to have “off the record” chats, but Google will counter this as well, saying it has provided the court with thousands of chat logs and millions of documents."
+        }
+      ]
+    },
+    {
+      "query_id": 557,
+      "question": "Between the article from 'The Independent - Life and Style' published at 13:55 on December 6, 2023, stating Taylor Swift's openness about her relationship with Travis Kelce, and the subsequent article from 'The Independent - Life and Style' published at 14:23 on the same day discussing Taylor Swift's attitude towards paparazzi and her outings, was there consistency in the portrayal of Taylor Swift's approach to personal privacy and media attention?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 561,
+      "question": "Did the 'Sporting News' article mention Kevin Behrens, Chris Fuhrich, and Robert Andrich receiving their first national team call-ups, while 'The Independent - Sports' article indicate that Cole Palmer did not consider an England call-up when moving to Chelsea?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 572,
+      "question": "After The Independent - Life and Style reported on 2023-10-01 that internet sleep tips and tricks are not guaranteed to work, did FOX News - Health suggest on 2023-12-06 that Time-restricted eating, as a specific approach, could improve the quality of sleep, indicating a potential agreement or disagreement with the effectiveness of internet-advised sleep interventions?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Agreement",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 573,
+      "question": "Between the TechCrunch report on Sam Bankman-Fried published on October 7, 2023, and The Verge report on Sam Bankman-Fried published on October 28, 2023, was there a change in the narrative regarding Sam Bankman-Fried's management of his business ventures?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "The jury finally hears from Sam Bankman-Fried",
+          "author": "Elizabeth Lopatto",
+          "url": "https://www.theverge.com/2023/10/27/23935683/sam-bankman-fried-ftx-fraud-direct-testimony-jury",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-10-28T00:12:41+00:00",
+          "fact": "Because FTX had grown so much, he could no longer run both companies, he said."
+        }
+      ]
+    },
+    {
+      "query_id": 582,
+      "question": "Between the Sporting News report on the Michigan sign-stealing scandal involving Jim Harbaugh published on November 6, 2023, and the Sporting News report on Michigan's game against Penn State without Jim Harbaugh on November 11, 2023, was the reporting on Jim Harbaugh's presence with the team consistent?",
+      "question_type": "temporal_query",
+      "prediction": "No",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Michigan didn't need Jim Harbaugh against Penn State, but Ohio State is a different game",
+          "author": "Bill Bender",
+          "url": "https://www.sportingnews.com/us/ncaa-football/news/michigan-jim-harbaugh-penn-state-ohio-state-different-game/91a7f796bb8ff2fdc9c27698",
+          "source": "Sporting News",
+          "category": "sports",
+          "published_at": "2023-11-11T21:32:44+00:00",
+          "fact": "Harbaugh reportedly watched the game from the team hotel, and now the leading piece of drama returns."
+        }
+      ]
+    },
+    {
+      "query_id": 585,
+      "question": "Which company, known for dominating the e-reader space with its Kindle lineup and for offering a two-pack of USB-C-to-USB-C cables for $15.99, has a history of introducing invite-only deals during Prime Day events and is described by sellers as providing a life-changing opportunity, as reported by Polygon, Wired, The Verge, and Cnbc | World Business News Leader?",
+      "question_type": "inference_query",
+      "prediction": "Amazon",
+      "gold_answer": "Amazon",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 588,
+      "question": "Did the 'Sporting News' article report that Derrick Henry returned to the game after a head injury in the same manner that 'The Sydney Morning Herald' article reported Nathan Murphy did not continue playing in the grand final due to a concussion?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 590,
+      "question": "Does the article from 'The Independent - Sports' attribute the scoring of Newcastle's goal to 'Joelinton', while 'The Guardian' reports 'Eintracht Frankfurt' as the team responsible for scoring five goals against Bayern Munich?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 600,
+      "question": "Does the 'Business Line' article claim that 'Leqembi (lecanemab)' is the only approved drug for Alzheimer's as of July 2023, while 'The Guardian' article discusses the time required to realize 'recent scientific developments in tackling dementia' without specifying any particular drug approval?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "New Alzheimer’s drugs bring hope of slowing disease for UK patients",
+          "author": "Robin McKie, Science Editor",
+          "url": "https://www.theguardian.com/society/2023/dec/17/new-alzheimers-drugs-bring-hope-of-slowing-disease-for-uk-patients",
+          "source": "The Guardian",
+          "category": "science",
+          "published_at": "2023-12-17T10:00:23+00:00",
+          "fact": "Such developments will take years to realise, scientists caution, and a great deal needs to be done in the short term to deal with dementia."
+        }
+      ]
+    },
+    {
+      "query_id": 606,
+      "question": "Has the reporting on player actions in sports by Sporting News remained consistent between the article featuring Jones from the USC vs. Notre Dame game published on October 14, 2023, and the article discussing Cristian Romero's tackle in the Tottenham vs Chelsea game published on November 6, 2023?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 633,
+      "question": "Did the Music Business Worldwide report on November 21, 2023, contradict the earlier report regarding the behavior of TikTok users in relation to music streaming services?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "62% of TikTok users in the United States pay for a music streaming service (report)",
+          "author": "Daniel Tencer",
+          "url": "https://www.musicbusinessworldwide.com/62-of-tiktok-users-in-the-united-states-pay-for-a-music-streaming-service-report/",
+          "source": "Music Business Worldwide",
+          "category": "business",
+          "published_at": "2023-11-21T22:03:00+00:00",
+          "fact": "The study also found that the TikTok audience can be an effective marketing tool for artists, as TikTok users, in particular, are considerably more likely to discover and share music than overall social media and short video platform (SFV) users."
+        }
+      ]
+    },
+    {
+      "query_id": 657,
+      "question": "Who is the individual that, before the downfall of a cryptocurrency platform, was considered a credible figure within the industry, and is accused of using his influence to recruit a former colleague from a previous company as well as facing allegations of deliberately engaging in fraudulent activities to gain wealth and status, as reported by Fortune, The Verge, and TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 665,
+      "question": "Who is the individual recognized as a prodigy in Silicon Valley since his early twenties, known for showcasing a vision for AI agents at OpenAI's developer conference, and has been described by 'Fortune' and 'TechCrunch' as both brilliant and impactful in the industry as well as generous and caring, but is also suspected of not being fully truthful with the board?",
+      "question_type": "inference_query",
+      "prediction": "Sam Altman",
+      "gold_answer": "Sam Altman",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 670,
+      "question": "Who is the individual associated with the rise of artificial intelligence as discussed by 'The Age' and is also the subject of speculation regarding truthfulness with the board as per 'TechCrunch'?",
+      "question_type": "inference_query",
+      "prediction": "Sam Altman",
+      "gold_answer": "Sam Altman",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 672,
+      "question": "Who is the individual facing legal scrutiny, as reported by Fortune, CNBC, and TechCrunch, for actions including instructing the misuse of billions in customer funds, presenting contrasting narratives of his role to a jury, and allegedly planning governance structures for a company while simultaneously committing fraud for personal gain?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+          "author": "Ben Weiss",
+          "url": "https://fortune.com/crypto/2023/10/04/sam-bankman-fried-lawyers-opening-statements-witnesses-marc-antoine-julliard-adam-yedidia-ftx-commodities-trader-developer/",
+          "source": "Fortune",
+          "category": "business",
+          "published_at": "2023-10-04T23:32:53+00:00",
+          "fact": "That answer ultimately lies with the jury, which was selected on Wednesday morning before lawyers for the government and then Bankman-Fried swapped two very different stories of the former crypto mogul’s sudden rise and almost instantaneous fall."
+        },
+        {
+          "title": "Sex, Signal messages, and sabotaging FTX's code: SBF execs and Bahamas roommates tell all in court",
+          "author": null,
+          "url": "https://www.cnbc.com/2023/10/06/sex-signal-messages-and-sabotaging-ftxs-code-sbf-criminal-trial.html",
+          "source": "Cnbc | World Business News Leader",
+          "category": "business",
+          "published_at": "2023-10-06T20:17:00+00:00",
+          "fact": "During cross-examination, Huang said Paradigm pressed Bankman-Fried on the board issue and was told he didn't want investors as directors but he did plan on having a board with experts."
+        }
+      ]
+    },
+    {
+      "query_id": 674,
+      "question": "Did 'The Independent - Life and Style' contradict their report later that same day regarding the nature of the relationship between Taylor Swift and Travis Kelce after 'The Age' reported on September 26, 2023, about Taylor Swift and Travis Kelce leaving the stadium separately?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 698,
+      "question": "Did the TechCrunch article fail to report a workforce reduction at Epic Games, while The Verge article discusses Epic Games' portrayal in a legal battle, without mentioning any layoffs?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 703,
+      "question": "What is the name of the service that, according to TechCrunch, has been temporarily made free for users following chaotic events and has successfully reverse-engineered the iMessage protocol to bring blue bubble texts to Android users?",
+      "question_type": "inference_query",
+      "prediction": "Beeper Mini",
+      "gold_answer": "Beeper Mini",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 726,
+      "question": "Between the report from 'The Age' on September 26, 2023, regarding Taylor Swift's interaction with Travis Kelce and the report from 'The Independent - Life and Style' on December 6, 2023, was there no change in the reporting of their relationship status?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 733,
+      "question": "Which company, discussed in articles from both The Verge and TechCrunch, is involved in a legal case where it could prevail if all phones and app stores are considered the relevant market, and is also criticized for claiming superior AI architecture while allegedly harming news publishers' revenues through anticompetitive practices?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 735,
+      "question": "Does the Sporting News article about the Marshall Thundering Herd indicate a starting quarterback change to Cole Pennington, a freshman, while the same source, Sporting News, suggests that Drew Lock would replace Geno Smith for the Seahawks if Smith is unable to play?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "True",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Monday Night Football DraftKings Picks: NFL DFS lineup advice for Week 15 Eagles-Seahawks Showdown tournaments",
+          "author": "Nick Brinkerhoff",
+          "url": "https://www.sportingnews.com/us/nfl/news/monday-night-football-draftkings-picks-eagles-seahawks-dfs/f0776f8dbc7873a98e43c77e",
+          "source": "Sporting News",
+          "category": "sports",
+          "published_at": "2023-12-18T22:47:00+00:00",
+          "fact": "In the event that he doesn't play, however, we will turn to Drew Lock ($9,200) in his place."
+        }
+      ]
+    },
+    {
+      "query_id": 742,
+      "question": "Who is the Silicon Valley prodigy associated with OpenAI, recognized since his early twenties, who has plans for a new venture and was involved in a situation where there was no attempt by Anthropic co-founders to remove him, and who is also central to a prevailing theory suggesting a lack of full truthfulness with the board?",
+      "question_type": "inference_query",
+      "prediction": "Sam Altman",
+      "gold_answer": "Sam Altman",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        3
+      ],
+      "missing_facts": [
+        {
+          "title": "WTF is going on at OpenAI? We have theories",
+          "author": "Devin Coldewey",
+          "url": "https://techcrunch.com/2023/11/17/wtf-is-going-on-at-openai-sam-altman-fired/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-11-18T00:09:53+00:00",
+          "fact": "Based on the board’s language and the way these giant tech companies work, this is the prevailing theory floating around right now."
+        }
+      ]
+    },
+    {
+      "query_id": 744,
+      "question": "Was there inconsistency in the portrayal of Sam Bankman-Fried's actions related to the FTX exchange between the TechCrunch report published on October 1, 2023, and the Fortune report on the opening statements in the same trial published on October 4, 2023?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+          "author": "Ben Weiss",
+          "url": "https://fortune.com/crypto/2023/10/04/sam-bankman-fried-lawyers-opening-statements-witnesses-marc-antoine-julliard-adam-yedidia-ftx-commodities-trader-developer/",
+          "source": "Fortune",
+          "category": "business",
+          "published_at": "2023-10-04T23:32:53+00:00",
+          "fact": "But “all of that, all of it, was built on lies,” Rehn declared to the jury."
+        }
+      ]
+    },
+    {
+      "query_id": 760,
+      "question": "Does the article from The Verge discussing the Microsoft Elite Series 2 “Core” version mention a reduction in features compared to the standard model, and does the article from The Verge on MacBook Pros indicate a reduction in prices for the new models?",
+      "question_type": "comparison_query",
+      "prediction": "Yes, the article from The Verge mentions that the standard Elite Series 2 controller has rear paddles and extra stick toppers and D-pad, but the \"Core\" version does not. \n\nYes, the article from The Verge on MacBook Pros indicates that the base model of the new 14-inch MacBook Pro",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "The best deals on MacBooks right now",
+          "author": "Antonio G. Di Benedetto",
+          "url": "https://www.theverge.com/22399419/apple-macbook-air-pro-mac-mini-imac-deals",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-10-26T18:17:19+00:00",
+          "fact": "While these models are still quite new, versions that actual humans buy have begun receiving discounts."
+        }
+      ]
+    },
+    {
+      "query_id": 769,
+      "question": "Which company is at the center of concerns regarding both its significant spending to remain the default search engine on various platforms, as reported by TechCrunch, and allegations of anticompetitive behavior affecting news publishers' earnings and the public's perception of fairness in search results, as discussed in The Age and TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 773,
+      "question": "Which organization, founded in late 2015 and reported by TechCrunch to be the world's leading AI development company with a top priority project that is a chatbot platform for further advancements, is also planning to launch GPT-4 with vision alongside a Turbo API?",
+      "question_type": "inference_query",
+      "prediction": "OpenAI",
+      "gold_answer": "OpenAI",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 776,
+      "question": "Which company, recently covered by both The Verge and TechCrunch, is not only implicated in altering the internet's appearance and handling Android app distribution issues but also involved in controversies over releasing a \"lite\" AI model and affecting news publishers' revenues through its practices?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 792,
+      "question": "Did the 'Sporting News' article suggest that the Dallas Cowboys' offensive effectiveness against the 49ers came early in the game, while the same source indicates that Joe Mixon's offensive role for the Cincinnati Bengals has decreased due to Joe Burrow's absence?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Cowboys vs. 49ers live score, updates, highlights from NFL 'Sunday Night Football' game",
+          "author": "Dan Treacy",
+          "url": "https://www.sportingnews.com/us/nfl/news/cowboys-49ers-live-score-highlights-sunday-night-football/e46d8e03c6a948aa82f859c3",
+          "source": "Sporting News",
+          "category": "sports",
+          "published_at": "2023-10-08T22:47:03+00:00",
+          "fact": "10:59 p.m. — The Cowboys are moving the ball now, when it's a bit too late."
+        }
+      ]
+    },
+    {
+      "query_id": 808,
+      "question": "Between the TechCrunch report on Sam Bankman-Fried's intentions published on October 2, 2023, and the Verge report about Sam Bankman-Fried published on October 28, 2023, does these reports mention Sam Bankman-Fried's plan to use his wealth to save humanity, as well as his inability to run both companies simultaneously and the defense's argument that he was not a fraudulent actor?",
+      "question_type": "temporal_query",
+      "prediction": "unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "The jury finally hears from Sam Bankman-Fried",
+          "author": "Elizabeth Lopatto",
+          "url": "https://www.theverge.com/2023/10/27/23935683/sam-bankman-fried-ftx-fraud-direct-testimony-jury",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-10-28T00:12:41+00:00",
+          "fact": "Because FTX had grown so much, he could no longer run both companies, he said."
+        }
+      ]
+    },
+    {
+      "query_id": 829,
+      "question": "Considering the allegations in the unredacted lawsuit obtained by the attorneys general of 42 states and the reported experiences of Palestinians, what company is implied to have both potentially violated the Children’s Online Privacy Protection Act and is accused of having a moderation bias that suppresses certain voices, according to articles from TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Meta",
+      "gold_answer": "Meta",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Meta turned a blind eye to kids on its platforms for years, unredacted lawsuit alleges",
+          "author": "Devin Coldewey",
+          "url": "https://techcrunch.com/2023/11/27/meta-turned-a-blind-eye-to-kids-on-its-platforms-for-years-unredacted-lawsuit-alleges/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-11-27T21:20:32+00:00",
+          "fact": "In one respect at least, however, the documentation obtained by the attorneys general of 42 states is quite specific, “and it is damning,” as AG Rob Bonta of California put it."
+        }
+      ]
+    },
+    {
+      "query_id": 836,
+      "question": "Does 'The Guardian' article suggest that the efficiency of the press and command of space are essential measures for the team's functioning in a similar way to how 'Sporting News' advises bettors of team golf events to consider each team's strengths and weaknesses?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 841,
+      "question": "After the Sporting News report on December 12, 2023, stating that Manchester United are out of European competitions, did The Guardian's report on the same day maintain consistency regarding the performance and future outlook of Manchester United?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 861,
+      "question": "Did the article from Music Business Worldwide about \"Iñigo Quintero's Si No Estás\" failing to reach the top of Spotify's Global Top 50 and the article from Music Business Worldwide discussing Capitol Music Group's status as the top-performing label both indicate a leading position in their respective music industry categories?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 864,
+      "question": "Between the TechCrunch report on Sam Bankman-Fried's trial published on October 6, 2023, and the TechCrunch report on the allegations against Sam Bankman-Fried published on October 7, 2023, was there consistency in the portrayal of Sam Bankman-Fried's actions related to the FTX collapse?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 870,
+      "question": "What is the name of the AI-powered chatbot, covered by TechCrunch, that not only reached 100 million weekly active users nearly a year after its launch but also has the ability to perform tasks such as completing and debugging code, composing music, and emulating a Linux environment?",
+      "question_type": "inference_query",
+      "prediction": "ChatGPT",
+      "gold_answer": "ChatGPT",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "ChatGPT: Everything you need to know about the AI-powered chatbot",
+          "author": "Alyssa Stringer",
+          "url": "https://techcrunch.com/2023/09/28/chatgpt-everything-to-know-about-the-ai-chatbot/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-09-28T20:03:39+00:00",
+          "fact": "Since its initial launch nearly a year ago, ChatGPT has hit 100 million weekly active users, and OpenAI is heavily investing in it."
+        }
+      ]
+    },
+    {
+      "query_id": 931,
+      "question": "Between the report from The Verge on September 28, 2023, concerning Sam Bankman-Fried's reputation before the FTX collapse, and the report from Fortune on October 4, 2023, regarding the contrasting stories presented by legal representatives and the government's lawyers about Sam Bankman-Fried's actions, was there consistency in the portrayal of Sam Bankman-Fried's character?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "No",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 947,
+      "question": "Which company, recently involved in an antitrust battle as reported by TechCrunch, was alleged to have spent billions to secure its default search engine status, has the capability to address Android distribution and payment system issues according to The Verge, and is accused of harming news publishers' revenues through anticompetitive practices as per another TechCrunch article?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        2
+      ],
+      "missing_facts": [
+        {
+          "title": "What to know about Fortnite maker Epic Games’ antitrust battle with Google, starting today",
+          "author": "Sarah Perez",
+          "url": "https://techcrunch.com/2023/11/06/what-to-know-about-fortnite-maker-epic-games-antitrust-battle-with-google-starting-today/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-11-06T16:47:11+00:00",
+          "fact": "Epic will also suggest that Google hid items from discovery by allowing execs and employees to have “off the record” chats, but Google will counter this as well, saying it has provided the court with thousands of chat logs and millions of documents."
+        },
+        {
+          "title": "Tim Sweeney on Epic’s victory royale over Google",
+          "author": "Sean Hollister",
+          "url": "https://www.theverge.com/23996474/epic-tim-sweeney-interview-win-google-antitrust-lawsuit-district-court",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-12-12T19:17:14+00:00",
+          "fact": "For all the other benefits they get from Android, Google could solve this problem today if they wanted to."
+        }
+      ]
+    },
+    {
+      "query_id": 952,
+      "question": "After Sporting News reported on Najee Harris being the preferred goal-line back for the Steelers with touchdowns in three recent games on December 7, 2023, did Rivals report any touchdowns by Jonah Coleman for the Wildcats in the game against Utah before that date?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 966,
+      "question": "Between the report by Cnbc | World Business News Leader on Sam Bankman-Fried's intentions for FTX's board composition before and the allegations reported by TechCrunch regarding Sam Bankman-Fried's fraudulent activities, was there a change in the narrative surrounding Sam Bankman-Fried's professional conduct?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "No",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 978,
+      "question": "Which company, recently reported by both TechCrunch and The Verge, is implicated in altering the internet's appearance, not fully releasing its AI model, and facing a class action antitrust suit for harming news publishers' revenue?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Google fakes an AI demo, Grand Theft Auto VI goes viral and Spotify cuts jobs",
+          "author": "Kyle Wiggers",
+          "url": "https://techcrunch.com/2023/12/09/google-fakes-an-ai-demo-grand-theft-auto-vi-goes-viral-and-spotify-cuts-jobs/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-12-09T21:16:17+00:00",
+          "fact": "But it didn’t release the full model, Gemini Ultra — only a “lite” version called Gemini Pro."
+        }
+      ]
+    },
+    {
+      "query_id": 979,
+      "question": "Which team, known for their leaders aiming to end their careers on a positive note and having previously been defeated by Argentina in Sydney and Christchurch, attempted to utilize a numerical advantage on the field by kicking for the corner in a controversial and dramatic final as reported by The Roar | Sports Writers Blog?",
+      "question_type": "inference_query",
+      "prediction": "Unknown",
+      "gold_answer": "All Blacks",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 986,
+      "question": "Did 'The Independent - Travel' report on Tremblant Ski Resort before 'Essentially Sports' mentioned Jeff Shiffrin's skiing habits?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Who Are Mikaela Shiffrin’s Parents? All You Need to Know About Skiing Legend’s Family",
+          "author": "Christaline Meyers",
+          "url": "https://www.essentiallysports.com/us-sports-news-olympics-news-alpine-skiing-news-who-are-mikaela-shiffrins-parents-all-you-need-to-know-about-skiing-legends-family/",
+          "source": "Essentially Sports",
+          "category": "sports",
+          "published_at": "2023-11-03T20:45:11+00:00",
+          "fact": "Jeff himself was an avid skier when he was young and would often visit Vermont on the weekend with his family as a child."
+        }
+      ]
+    },
+    {
+      "query_id": 996,
+      "question": "Does the TechCrunch article suggest that users are turning to Snapchat for information on a specific topic due to distrust in other platforms, while The Guardian article discusses legal actions against Snapchat for a completely different reason related to the platform's use?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1007,
+      "question": "Between the report from The Verge on Apple's defense of its Google Search deal published on September 26, 2023, and the TechCrunch report on the class action antitrust suit against Google published on December 15, 2023, was there no change in the portrayal of Google's market influence and competitive practices?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+          "author": "David Pierce",
+          "url": "https://www.theverge.com/2023/9/26/23891037/apple-eddy-cue-testimony-us-google",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-09-26T17:01:22+00:00",
+          "fact": "“Certainly there wasn’t a valid alternative to Google at the time,” Cue said."
+        }
+      ]
+    },
+    {
+      "query_id": 1009,
+      "question": "Does the TechCrunch article suggest that users are turning to Snapchat for information about a specific region due to distrust in other platforms, while The Guardian article claims that Snapchat's platform has facilitated a different type of activity unrelated to information sharing?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1027,
+      "question": "Did the Sporting News fail to report on FC Cincinnati's achievement before The Roar | Sports Writers Blog mentioned Aston Villa's victory over Fulham?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1041,
+      "question": "Are the approaches of European AI startups towards regulation and compliance as discussed in TechCrunch more proactive from the beginning of their operations compared to Amazon's approach with the European Commission, which is focused on addressing concerns at this stage, as reported by TechCrunch?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1052,
+      "question": "Does the 'Revyuh Media' article claim that the discovery of Daam1's role is a significant advancement in cancer research, while the 'FOX News - Lifestyle' article focuses on the involvement of Bella Scalera and Luca Scalera with the Cancer Couch Foundation from its inception, without attributing such a discovery to their activities?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1056,
+      "question": "Which company, covered by The Verge and TechCrunch, is at the center of discussions regarding its influence over internet navigation, its capability to address issues with Android app distribution and in-app payment systems, and has been accused of harming news publishers' bottom lines through anticompetitive practices?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1074,
+      "question": "Does the article from The Verge claiming that Caroline Ellison confessed the theft of customer funds differ from the Fortune article's claim that Caroline Ellison did not adequately protect her hedge fund from risks, or do they both suggest a form of mismanagement by Caroline Ellison during her tenure at Alameda Research?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1085,
+      "question": "Was the narrative concerning Caroline Ellison's role and actions as the CEO of Alameda Research consistent between the report from Fortune published on October 4, 2023, which discussed Mark Cohen's claims about her, and the subsequent reports from The Verge regarding statements made by her?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1087,
+      "question": "After the report by Fortune on October 13th stating that \"Israel's blockade of Gaza means that a region the size of Philadelphia faces a real risk of starvation, says Peace Studies scholar,\" and the subsequent report by TechCrunch on October 19th claiming that \"Israel's retaliatory airstrikes and total blockade have devastated Gaza by cutting access to electricity, water, and vital supplies,\" is the portrayal of the impact of the blockade on Gaza by the international aid groups as reported by these two news sources consistent or inconsistent?",
+      "question_type": "temporal_query",
+      "prediction": "Inconsistent.",
+      "gold_answer": "Consistent",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1092,
+      "question": "Did the article from 'The Age' about Tyler Mitchell suggest that his career has been unsuccessful due to his early photography experiences, while the article from 'The Roar | Sports Writers Blog' about Graham Arnold indicates that his career choices involved staying with the Australian national team despite offers from Europe?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1093,
+      "question": "Between the report from The Verge on the Epic v. Google case and the subsequent report from TechCrunch on the same case, was there agreement on the nature of Epic Games' arguments against Google?",
+      "question_type": "temporal_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Epic v. Google, explained",
+          "author": "Sean Hollister",
+          "url": "https://www.theverge.com/23944251/epic-google-antitrust-trial-explainer-monopoly",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-11-05T11:00:00+00:00",
+          "fact": "This whole line of argument is called “market definition.” If the court decides the relevant market is phones and app stores, not specifically Android ones, then Google’s on the road to victory."
+        }
+      ]
+    },
+    {
+      "query_id": 1095,
+      "question": "Which cryptocurrency exchange, founded by Sam Bankman-Fried due to his dissatisfaction with other platforms while running Alameda Research and criticized for its risk management practices including the lack of a chief risk officer and reliance on liquidation for managing customer risks, was also impacted by comments made by Changpeng Zhao and is the subject of articles from The Verge and TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "FTX",
+      "gold_answer": "FTX",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Is Sam Bankman-Fried’s defense even trying to win?",
+          "author": "Elizabeth Lopatto",
+          "url": "https://www.theverge.com/2023/10/4/23903986/sam-bankman-fried-opening-statements-trial-fraud",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-10-04T23:02:14+00:00",
+          "fact": "Risk management is a crucial part of the business; risk officers exist to identify business’ potential risks, monitor, and mitigate them."
+        }
+      ]
+    },
+    {
+      "query_id": 1100,
+      "question": "Which company, recently reported by both TechCrunch and The Verge, is involved in controversies over not fully releasing an AI model, influencing local search result rankings, and facing a class action antitrust suit for its impact on news publishers' business?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1145,
+      "question": "What company, according to TechCrunch, claims to have developed a generative AI model with superior architecture while also spending billions to secure its position as the default search engine and is accused of harming news publishers’ revenues through anticompetitive practices?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1172,
+      "question": "Does 'The Age' article claim that Taylor Swift was at Arrowhead Stadium, while 'The Independent - Life and Style' discusses her openness about a personal relationship, and 'FOX News - Lifestyle' mentions her engagement with a viral TikTok video, indicating different aspects of her public presence?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Young Taylor Swift fans go viral for struggling to open the star's CD: 'Making me laugh'",
+          "author": null,
+          "url": "https://www.foxnews.com/lifestyle/young-taylor-swift-fans-go-viral-struggling-open-stars-cd-making-me-laugh",
+          "source": "FOX News - Lifestyle",
+          "category": "entertainment",
+          "published_at": "2023-11-11T10:00:36+00:00",
+          "fact": "Since it was uploaded, the video has garnered over 2.7 million views and 5,952 comments — one written by Taylor Swift herself."
+        }
+      ]
+    },
+    {
+      "query_id": 1178,
+      "question": "Does the TechCrunch article discussing the launch of DeepMind's next-generation chatbot Gemini suggest a different development in AI chatbot technology compared to the TechCrunch article about the general-purpose AI chatbot ChatGPT?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "ChatGPT: Everything you need to know about the AI-powered chatbot",
+          "author": "Alyssa Stringer",
+          "url": "https://techcrunch.com/2023/09/28/chatgpt-everything-to-know-about-the-ai-chatbot/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-09-28T20:03:39+00:00",
+          "fact": "ChatGPT is a general-purpose chatbot that uses artificial intelligence to generate text after a user enters a prompt, developed by tech startup OpenAI."
+        }
+      ]
+    },
+    {
+      "query_id": 1243,
+      "question": "Did the article from The Roar | Sports Writers Blog imply that England's cricket team had no issues with preparation and team selection for the World Cup, while the Zee Business article indicates that Australia's cricket team had key performers in their 2015 World Cup semi-final match?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "ICC World Cup 2023: India at Cricket World Cup semi-finals so far",
+          "author": "zee business",
+          "url": "https://www.zeebiz.com/trending/sports/news-icc-world-cup-2023-india-at-cricket-world-cup-semifinals-so-far-indias-journey-in-world-cup-semifinals-rohit-sharma-sachin-tendulkar-kohli-ind-vs-sa-australia-eden-gardens-wankhede-south-africa-england-sri-lanka-262883",
+          "source": "Zee Business",
+          "category": "business",
+          "published_at": "2023-11-11T19:12:00+00:00",
+          "fact": "Australian Man-of-the-Match Steve Smith (105 runs in 93 balls) and Aaron Finch (81 runs in 116 balls) were the guiding forces in taking Australia to 328 runs for 7 wickets in 50 overs."
+        }
+      ]
+    },
+    {
+      "query_id": 1247,
+      "question": "Who is the individual that, according to reports from The Verge, Fortune, and TechCrunch, faced challenges in managing the growth of his cryptocurrency exchange, was accused of using a colleague as a cover for unauthorized access to customer funds, and is alleged by prosecutors to have committed fraud for personal gain?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1266,
+      "question": "Did Polygon recommend Nintendo Switch games before The Verge suggested a GameStop gift card as a last-minute gift option, which could be used to purchase such games?",
+      "question_type": "temporal_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1269,
+      "question": "Which football club, discussed on both TalkSport and Sporting News, has both set an unwanted record by conceding 14 goals in the Champions League group stages and has been eliminated from European competitions following a defeat at their home ground, known as Old Trafford?",
+      "question_type": "inference_query",
+      "prediction": "Manchester United",
+      "gold_answer": "Manchester United",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1273,
+      "question": "Between the Sporting News article published on September 28, 2023, highlighting bettors' opportunities with Travis Kelce & Taylor Swift-inspired props and the November 1, 2023, article explaining point spread betting, has the Sporting News' portrayal of the influence of news or sentiment on bettors and sportsbooks remained consistent or inconsistent?",
+      "question_type": "temporal_query",
+      "prediction": "Inconsistent.",
+      "gold_answer": "Consistent",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1343,
+      "question": "Which company, recently discussed in articles from The Verge and TechCrunch, is at the center of issues involving Android app distribution and in-app payment systems, has provided extensive evidence to counter claims in an antitrust battle, and is accused of harming news publishers' revenue through anticompetitive practices?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Tim Sweeney on Epic’s victory royale over Google",
+          "author": "Sean Hollister",
+          "url": "https://www.theverge.com/23996474/epic-tim-sweeney-interview-win-google-antitrust-lawsuit-district-court",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-12-12T19:17:14+00:00",
+          "fact": "For all the other benefits they get from Android, Google could solve this problem today if they wanted to."
+        },
+        {
+          "title": "What to know about Fortnite maker Epic Games’ antitrust battle with Google, starting today",
+          "author": "Sarah Perez",
+          "url": "https://techcrunch.com/2023/11/06/what-to-know-about-fortnite-maker-epic-games-antitrust-battle-with-google-starting-today/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-11-06T16:47:11+00:00",
+          "fact": "Epic will also suggest that Google hid items from discovery by allowing execs and employees to have “off the record” chats, but Google will counter this as well, saying it has provided the court with thousands of chat logs and millions of documents."
+        }
+      ]
+    },
+    {
+      "query_id": 1349,
+      "question": "Does the TechCrunch article that discusses the expected debut of DeepMind's next-generation chatbot Gemini by the end of the year align with the TechCrunch article mentioning Google's release of only the \"lite\" version known as Gemini Pro, or do they refer to different stages or versions of the Gemini project?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Different stages or versions",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1352,
+      "question": "Does \"The Sydney Morning Herald\" article suggesting that the Federal Reserve is basing interest rate decisions on economic data align with the sentiment in another article from \"The Sydney Morning Herald\" that Wall Street expects the Federal Reserve to stop increasing interest rates soon?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1357,
+      "question": "What company is at the center of concerns from news publishers about anticompetitive practices that affect their bottom line, is involved in deals to be the default search engine on major tech platforms, and is perceived by the public as potentially engaging in foul play, as reported by The Age, The Verge, and TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1374,
+      "question": "Which company, covered by both The Verge and TechCrunch, is at the center of discussions for using relevance, distance, and prominence to rank local search results and for anticompetitive practices that affect news publishers' content, readers, and ad revenue?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1413,
+      "question": "Was the reporting on Valve's improvements to the Steam Deck hardware inconsistent between the Polygon report on the updates to the Steam Deck hardware published after November 16, 2023, and the Engadget review of the Steam Deck OLED?",
+      "question_type": "temporal_query",
+      "prediction": "Yes",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "The Steam Deck OLED arrives November 16 with an improved screen and longer battery life",
+          "author": "Jessica Conditt,Aaron Souppouris",
+          "url": "https://www.engadget.com/the-steam-deck-oled-arrives-november-16-with-an-improved-screen-and-longer-battery-life-180032945.html?src=rss",
+          "source": "Engadget",
+          "category": "technology",
+          "published_at": "2023-11-09T18:00:32+00:00",
+          "fact": "For now, Griffais explained, it's important to Valve that developers don't need to \"split their attention\" between different performance targets."
+        }
+      ]
+    },
+    {
+      "query_id": 1461,
+      "question": "Does the article from The Verge claim that Sam Bankman-Fried used FTX customer funds for a specific transaction, while the TechCrunch articles focus on his plea to charges and the prosecution's allegations without mentioning the use of customer funds?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1466,
+      "question": "Did the consistency of Google's stance on antitrust issues change according to a later report by TechCrunch on December 15, 2023, regarding a class action lawsuit filed by a news publisher against Google?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+          "author": "David Pierce",
+          "url": "https://www.theverge.com/2023/9/26/23891037/apple-eddy-cue-testimony-us-google",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-09-26T17:01:22+00:00",
+          "fact": "“Certainly there wasn’t a valid alternative to Google at the time,” Cue said."
+        }
+      ]
+    },
+    {
+      "query_id": 1473,
+      "question": "Has the reporting on the involvement of individuals in their respective football teams by Sporting News remained consistent between the article discussing Cameron Carter-Vickers' debut for Celtic after a hamstring injury (published at '2023-10-04T22:42:00+00:00') and the article detailing Daniel Garnero's debut as the new permanent manager of the Paraguay national football team 30 minutes before kickoff (published at '2023-10-12T23:22:00+00:00')?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1481,
+      "question": "Does the article from Fortune suggest that Generation Z experiences distress primarily due to high employment rates, while the article from Eos: Earth And Space Science News calls for a deeper understanding of sea surface temperature patterns as a significant climate driver?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1501,
+      "question": "Who is the free agent that is anticipated to choose a baseball team within the next week and before the conclusion of the upcoming weekend, as reported by Sporting News, and may not benefit from an agreement during the MLB winter meetings as much as the league does?",
+      "question_type": "inference_query",
+      "prediction": "Shohei Ohtani",
+      "gold_answer": "Shohei Ohtani",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1508,
+      "question": "Who is the individual that, despite having been likened to a prominent investor and being labeled as the white knight of cryptocurrency by some (but explicitly not by TechCrunch), is facing allegations of fraudulent success and power accumulation in the cryptocurrency exchange industry, with these accusations being discussed in both TechCrunch and Fortune articles?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+          "author": "Ben Weiss",
+          "url": "https://fortune.com/crypto/2023/10/04/sam-bankman-fried-lawyers-opening-statements-witnesses-marc-antoine-julliard-adam-yedidia-ftx-commodities-trader-developer/",
+          "source": "Fortune",
+          "category": "business",
+          "published_at": "2023-10-04T23:32:53+00:00",
+          "fact": "But “all of that, all of it, was built on lies,” Rehn declared to the jury."
+        }
+      ]
+    },
+    {
+      "query_id": 1510,
+      "question": "Does the 'Revyuh Media' article claim that the discovery of Daam1's role is an insignificant advancement in cancer research, while the 'FOX News - Lifestyle' article focuses on the involvement of Bella Scalera and Luca Scalera with the Cancer Couch Foundation from its inception, without attributing such a discovery to their activities?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1512,
+      "question": "Who is the individual alleged to have built a successful crypto exchange on falsehoods, convinced a former Jane Street colleague to join his ventures, and is accused by the prosecution of committing fraud for personal gain, as reported by both Fortune and TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+          "author": "Ben Weiss",
+          "url": "https://fortune.com/crypto/2023/10/04/sam-bankman-fried-lawyers-opening-statements-witnesses-marc-antoine-julliard-adam-yedidia-ftx-commodities-trader-developer/",
+          "source": "Fortune",
+          "category": "business",
+          "published_at": "2023-10-04T23:32:53+00:00",
+          "fact": "But “all of that, all of it, was built on lies,” Rehn declared to the jury."
+        }
+      ]
+    },
+    {
+      "query_id": 1516,
+      "question": "Between the TechCrunch report on Uber's safety measures published on October 13, 2023, and the TechCrunch report on Uber's financial performance in the third quarter published on November 7, 2023, was there a change in the focus of reporting on Uber from safety concerns to financial outcomes?",
+      "question_type": "temporal_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1522,
+      "question": "Who is the individual associated with the companies FTX and Alameda, who, according to sources from both Fortune and TechCrunch, built a business on deceit, influenced a colleague to leave Jane Street for his ventures, and is accused of directing a multi-billion dollar misappropriation of customer funds to cover debts, all for personal gain in wealth and influence?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1586,
+      "question": "Was there inconsistency in the portrayal of Sam Bankman-Fried's actions related to the fraud allegations between the report by Fortune on Sam Bankman-Fried's involvement with Adam Yedidia and Caroline Ellison published on October 4, 2023, and the report by TechCrunch on the allegations against Sam Bankman-Fried published after?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1587,
+      "question": "Did 'The Guardian' fail to report on Eintracht Frankfurt's historic Bundesliga achievement against Bayern Munich before 'The Independent - Sports' mentioned Joelinton's powerful goal for Newcastle?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "European football: Eintracht Frankfurt hit Bayern for five in famous thrashing",
+          "author": "Reuters",
+          "url": "https://www.theguardian.com/football/2023/dec/09/european-football-eintracht-frankfurt-hit-bayern-for-five-in-famous-thrashing",
+          "source": "The Guardian",
+          "category": "sports",
+          "published_at": "2023-12-09T20:46:25+00:00",
+          "fact": "Ansgar Knauff then slotted in to make it 5-1 on the hour as Frankfurt became the first team in 48 years to score five goals in one hour against Bayern in the Bundesliga since their own 6-0 win in 1975."
+        }
+      ]
+    },
+    {
+      "query_id": 1591,
+      "question": "Does the TechCrunch article on Spill's new social media platform suggest a different approach to social networking from what TechCrunch reports consumers desire according to Mozilla's perspective, with Spill focusing on a unique platform and Mozilla emphasizing trust and decentralization?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "No",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1598,
+      "question": "Who is the individual associated with generative AI technology that was reportedly removed from OpenAI's board, is known for supporting a teen's AI startup, and is suspected of not being fully truthful with the board, as discussed in articles by both Fortune and TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Sam Altman",
+      "gold_answer": "Sam Altman",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1611,
+      "question": "Which company, recently discussed by Engadget for focusing on Macs and new chipsets at an upcoming event, is also mentioned by The Verge for defending its search engine deal in court, planning to appeal an ITC decision regarding its watch, and for enforcing uniform terms on developers, OEMs, and carriers through its store and payment system?",
+      "question_type": "inference_query",
+      "prediction": "Apple",
+      "gold_answer": "Apple",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        3
+      ],
+      "missing_facts": [
+        {
+          "title": "Tim Sweeney on Epic’s victory royale over Google",
+          "author": "Sean Hollister",
+          "url": "https://www.theverge.com/23996474/epic-tim-sweeney-interview-win-google-antitrust-lawsuit-district-court",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-12-12T19:17:14+00:00",
+          "fact": "They use their store, their payments, they force developers to all have the same terms, they force OEMs and carriers to all have the same terms."
+        }
+      ]
+    },
+    {
+      "query_id": 1620,
+      "question": "Who is the individual reported by TechCrunch to have pleaded not-guilty to charges of fraud and conspiracy, and is also alleged by the prosecution to have committed these acts to achieve wealth, power, and influence?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1621,
+      "question": "After the TechCrunch report on Google's antitrust case published on October 31, 2023, and the TechCrunch report on the class action antitrust suit against Google published on December 15, 2023, was there consistency in the portrayal of Google's competitive practices?",
+      "question_type": "temporal_query",
+      "prediction": "unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "5 things we learned so far about the Google antitrust case",
+          "author": "Rebecca Bellan",
+          "url": "https://techcrunch.com/2023/10/30/5-things-we-learned-so-far-about-the-google-antitrust-case/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-10-31T02:30:32+00:00",
+          "fact": "When Google’s search head Prabhakar Raghavan testified in court on October 28, he revealed that the tech giant had paid $26.3 billion in 2021 to multiple browsers, phones and platforms, from companies including Apple, Samsung and Mozilla, The Verge reports."
+        }
+      ]
+    },
+    {
+      "query_id": 1628,
+      "question": "After the Sporting News report on December 12, 2023, detailing Manchester United's exit from European competitions, and The Roar | Sports Writers Blog report on December 23, 2023, discussing Manchester United's performance in the English Premier League, was the news regarding Manchester United's performance consistent?",
+      "question_type": "temporal_query",
+      "prediction": "No",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Manchester divided as ten Hag pressure mounts after United Hammered, Ange-ball pays off again as Spurs sink Everton",
+          "author": "The Roar",
+          "url": "https://www.theroar.com.au/2023/12/24/manchester-divided-as-ten-hag-pressure-mounts-after-united-hammered-ange-ball-pays-off-again-as-spurs-sink-everton/",
+          "source": "The Roar | Sports Writers Blog",
+          "category": "sports",
+          "published_at": "2023-12-23T21:19:19+00:00",
+          "fact": "Goals from West Ham’s Jarrod Bowen and Mohammed Kudus extended Manchester United’s miserable run in the English Premier League."
+        },
+        {
+          "title": "Champions League permutations, scenarios: What teams need to qualify from groups for 2023/24 Round of 16 stage",
+          "author": "Dominic Booth",
+          "url": "https://www.sportingnews.com/us/soccer/news/champions-league-permutations-scenarios-teams-groups-round-16/6a97ebef38a68bc175d441c5",
+          "source": "Sporting News",
+          "category": "sports",
+          "published_at": "2023-12-12T21:28:00+00:00",
+          "fact": "Manchester United are out of Europe altogether after a limp display against Bayern at Old Trafford, where Kingsley Coman sealed a 1-0 win for Thomas Tuchel's side."
+        }
+      ]
+    },
+    {
+      "query_id": 1632,
+      "question": "Which company is at the center of antitrust allegations involving monopolistic behavior in the search engine, app distribution, and news publishing markets, as reported by both The Verge and TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+          "author": "David Pierce",
+          "url": "https://www.theverge.com/2023/9/26/23891037/apple-eddy-cue-testimony-us-google",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-09-26T17:01:22+00:00",
+          "fact": "“Certainly there wasn’t a valid alternative to Google at the time,” Cue said."
+        }
+      ]
+    },
+    {
+      "query_id": 1646,
+      "question": "Who is the individual associated with FTX that is claimed to have deceived Paradigm about board plans, is accused of building a successful crypto exchange on falsehoods, and is alleged by the prosecution to have committed fraud for personal gain, as reported by Cnbc | World Business News Leader, Fortune, and TechCrunch respectively?",
+      "question_type": "inference_query",
+      "prediction": "Gary Wang",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Sex, Signal messages, and sabotaging FTX's code: SBF execs and Bahamas roommates tell all in court",
+          "author": null,
+          "url": "https://www.cnbc.com/2023/10/06/sex-signal-messages-and-sabotaging-ftxs-code-sbf-criminal-trial.html",
+          "source": "Cnbc | World Business News Leader",
+          "category": "business",
+          "published_at": "2023-10-06T20:17:00+00:00",
+          "fact": "During cross-examination, Huang said Paradigm pressed Bankman-Fried on the board issue and was told he didn't want investors as directors but he did plan on having a board with experts."
+        }
+      ]
+    },
+    {
+      "query_id": 1651,
+      "question": "Does 'The Verge' article suggest that Sam Bankman-Fried's inability to manage FTX and Alameda Research was due to the companies' growth, while 'Fortune' focuses on his successful persuasion of Adam Yedidia to join his ventures, and 'TechCrunch' alleges that Sam Bankman-Fried committed fraud for personal gain, indicating different aspects of his leadership and actions?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "The jury finally hears from Sam Bankman-Fried",
+          "author": "Elizabeth Lopatto",
+          "url": "https://www.theverge.com/2023/10/27/23935683/sam-bankman-fried-ftx-fraud-direct-testimony-jury",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-10-28T00:12:41+00:00",
+          "fact": "Because FTX had grown so much, he could no longer run both companies, he said."
+        }
+      ]
+    },
+    {
+      "query_id": 1653,
+      "question": "Who is the individual whose legal and financial actions, including using a colleague as a front for accessing customer funds at Alameda Research and deciding to use $1 billion of FTX customer funds to buy out Binance, are being scrutinized by a jury to ascertain the truth, as reported by Fortune, The Verge, and TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1666,
+      "question": "Who is the individual who admitted to misappropriating customer funds in a conversation with Changpeng Zhao, faced criticism for prioritizing appearances during her tenure at Alameda Research, and was accused by Mark Cohen of failing to shield her hedge fund from the volatile crypto markets, as reported by The Verge and Fortune?",
+      "question_type": "inference_query",
+      "prediction": "Caroline Ellison",
+      "gold_answer": "Caroline Ellison",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1670,
+      "question": "After The Verge reported on September 26, 2023, that Apple defended its Google Search deal due to a lack of valid alternatives, did TechCrunch's December 15, 2023, report on a class action antitrust suit against Google show a consistent or inconsistent portrayal of Google's market dominance and competitive practices?",
+      "question_type": "temporal_query",
+      "prediction": "Inconsistent.",
+      "gold_answer": "Consistent",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+          "author": "David Pierce",
+          "url": "https://www.theverge.com/2023/9/26/23891037/apple-eddy-cue-testimony-us-google",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-09-26T17:01:22+00:00",
+          "fact": "“Certainly there wasn’t a valid alternative to Google at the time,” Cue said."
+        }
+      ]
+    },
+    {
+      "query_id": 1675,
+      "question": "Do both articles from Sporting News suggest that bettors have specific types of betting opportunities, with one discussing prop bets on player and event outcomes and the other on team performance metrics?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1691,
+      "question": "Does the article from The Roar | Sports Writers Blog suggest that England's cricket team had issues with preparation and team selection for the World Cup, while the Zee Business article indicates that Australia's cricket team had key performers in their 2015 World Cup semi-final match?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "ICC World Cup 2023: India at Cricket World Cup semi-finals so far",
+          "author": "zee business",
+          "url": "https://www.zeebiz.com/trending/sports/news-icc-world-cup-2023-india-at-cricket-world-cup-semifinals-so-far-indias-journey-in-world-cup-semifinals-rohit-sharma-sachin-tendulkar-kohli-ind-vs-sa-australia-eden-gardens-wankhede-south-africa-england-sri-lanka-262883",
+          "source": "Zee Business",
+          "category": "business",
+          "published_at": "2023-11-11T19:12:00+00:00",
+          "fact": "Australian Man-of-the-Match Steve Smith (105 runs in 93 balls) and Aaron Finch (81 runs in 116 balls) were the guiding forces in taking Australia to 328 runs for 7 wickets in 50 overs."
+        }
+      ]
+    },
+    {
+      "query_id": 1720,
+      "question": "Who is the individual implicated in the courtroom drama covered by TechCrunch for instructing Caroline Ellison to take billions from customers to cover debts, is accused by the prosecution of committing fraud for personal gain, and was discussed in The Verge for informing a trader about permissible withdrawals from an account, which should not exceed the company's total trading revenue?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1722,
+      "question": "Does the article from 'The Age' about Tyler Mitchell suggest that his career has been successful due to his early photography experiences, while the article from 'The Roar | Sports Writers Blog' about Graham Arnold indicates that his career choices involved staying with the Australian national team despite offers from Europe?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1735,
+      "question": "Does the article from 'The Independent - Life and Style' regarding Kevin Federline's actions imply a lack of consent for sharing videos, in contrast to the 'TechCrunch' article where Paul Denino is claimed to have obtained consent for filming for an additional fee?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1740,
+      "question": "Which platform is at the center of discussions in articles from Music Business Worldwide, Polygon, and FOX News - Health, concerning the policing of AI-driven voice replication, the debate over \"reaction\" content, and being the most used app overnight by young people?",
+      "question_type": "inference_query",
+      "prediction": "Flipboard",
+      "gold_answer": "YouTube",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1741,
+      "question": "Are the concerns expressed by 'College football coaches' about the alleged sign-stealing as reported by 'The New York Times' aligned with the implications for the 'Wolverines (Michigan's football team)' as discussed in 'Sporting News' regarding the difficulty of erasing the scandal from the Big Ten record?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1749,
+      "question": "After The Independent - Life and Style's report on Jada Pinkett Smith's views on self-acceptance published at 13:41:30, and The Independent - Life and Style's subsequent report on the same topic published at 15:48:10 on the same day, was there consistency in Jada Pinkett Smith's statements regarding what she learned from her children?",
+      "question_type": "temporal_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1756,
+      "question": "Who is the individual that presented themselves as a trustworthy figure in the cryptocurrency industry, as reported by The Verge, but is also alleged by the prosecution in a TechCrunch article to have committed fraud, and according to The Verge, informed another trader about permissible withdrawals from an account tied to a now-collapsed company and also admitted to being aware of a financial discrepancy after a judge's intervention?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1812,
+      "question": "Does the TechCrunch article suggest that the emergence of multi-purpose robots in the industrial automation world is a current trend, while the Fortune article indicates that the inspiration for engineers to build human-like and useful robots has been ongoing for decades?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Robotics Q&A with Boston Dynamics’ Aaron Saunders",
+          "author": "Brian Heater",
+          "url": "https://techcrunch.com/2023/12/09/qa-with-boston-dynamics-aaron-saunders/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-12-09T16:05:51+00:00",
+          "fact": "Purpose-built robots have become a commodity in the industrial automation world, but we are just now seeing the emergence of multi-purpose robots."
+        },
+        {
+          "title": "Robot startups see huge market in replacing human workers: 'We can sell millions of humanoids, billions maybe'",
+          "author": "Matt O'Brien, The Associated Press",
+          "url": "https://fortune.com/2023/11/05/when-will-robots-replace-humans-startups-elon-musk-humanoids-optimus/",
+          "source": "Fortune",
+          "category": "business",
+          "published_at": "2023-11-05T17:31:33+00:00",
+          "fact": "Building a robot that’s both human-like and useful is a decades-old engineering dream inspired by popular science fiction."
+        }
+      ]
+    },
+    {
+      "query_id": 1820,
+      "question": "Does the TechCrunch article suggest that there is a legislative remedy for AI risks and abuses, while the Engadget article indicates that President Biden and Congress are actively working on drafting legislation related to AI?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1848,
+      "question": "Does the article from Fortune discussing the attack by Hamas on Israel suggest a different scale of conflict compared to what is historically usual, as opposed to the article from Globes English | Israel Business Arena which focuses on Eylon Levy's awareness of Israel's historical role?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1853,
+      "question": "Do both TechCrunch articles suggest that 'Automakers and technology companies' as well as 'Car companies' are moving in the same direction regarding the integration of advanced digital platforms and technologies like software, robotics, and artificial intelligence into vehicles?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1875,
+      "question": "Was the news regarding YouTube's involvement with artists in AI experiments inconsistent between the report from Music Business Worldwide on YouTube's collaboration with non-UMG-affiliated artists and the subsequent report from the same source on YouTube's launch of 'Dream Track'?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1882,
+      "question": "Was the reporting on the operating hours of Starbucks stores on Thanksgiving by 'The Independent - Life and Style' after November 6, 2023, inconsistent with the information provided about the date of Thanksgiving in 2023 in a later article by the same source?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "From a Turkey trot to a movie marathon, Friendsgiving celebrations that aren’t a sit-down dinner",
+          "author": "Amber Raiken",
+          "url": "https://www.independent.co.uk/life-style/friendsgiving-thanksgiving-activity-ideas-b2445536.html",
+          "source": "The Independent - Life and Style",
+          "category": "entertainment",
+          "published_at": "2023-11-17T16:20:48+00:00",
+          "fact": "Every year, Thanksgiving is celebrated on the fourth Thursday of the month, with the holiday falling on 23 November this year."
+        }
+      ]
+    },
+    {
+      "query_id": 1900,
+      "question": "Does the article from 'The Independent - Life and Style' suggest that 'ASOS' is facing challenges that are affecting its consumer engagement differently than the 'TechCrunch' article suggests 'Scalable Capital' is enhancing its business capabilities through fundraising?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Fast fashion retailer ASOS struggles to engage consumers as company losses balloon",
+          "author": "Ellie Muir",
+          "url": "https://www.independent.co.uk/life-style/fashion/fashion-retailer-asos-struggles-to-engage-consumers-as-company-losses-balloon-b2439673.html",
+          "source": "The Independent - Life and Style",
+          "category": "entertainment",
+          "published_at": "2023-11-01T15:36:20+00:00",
+          "fact": "Despite its huge popularity, the once undisputed queen of online retailers now faces stiff competition from abroad, challenging economic headwinds, and a maturing clientele potentially seeking a more tailored experience."
+        },
+        {
+          "title": "European neobroker Scalable Capital raises $65M on a flat $1.4B valuation",
+          "author": "Ingrid Lunden",
+          "url": "https://techcrunch.com/2023/12/06/european-neobroker-scalable-capital-raises-65m-on-a-flat-1-4b-valuation/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-12-07T07:29:44+00:00",
+          "fact": "“We can do a bit more marketing, we can hire the top people but we also have a much bigger equity cushion,” he said."
+        }
+      ]
+    },
+    {
+      "query_id": 1901,
+      "question": "Which filmmaker, known for following his own varied interests in filmmaking rather than moving from compromise to compromise according to a Polygon article, has also appeared in TikTok videos as reported by The Independent - Life and Style?",
+      "question_type": "inference_query",
+      "prediction": "Martin Scorsese",
+      "gold_answer": "Martin Scorsese",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1903,
+      "question": "Who is the individual that, according to TechCrunch, is both considered one of the most brilliant and caring figures in the industry and is also speculated to have not been fully truthful with the board, and is recognized by Fortune as a prodigy in Silicon Valley since his early twenties?",
+      "question_type": "inference_query",
+      "prediction": "Duane Forrester",
+      "gold_answer": "Sam Altman",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1918,
+      "question": "Does the Sporting News article anticipate a disappointing performance in the upcoming home game for Jordan Love, while the CBSSports.com article reports on Derrick Henry's performance in a recent game, specifically mentioning his two touchdowns and 76 rushing yards?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1920,
+      "question": "Do the 'Eos: Earth And Space Science News' researchers and 'Music Business Worldwide' regarding \"AfroFuture's attendees\" both indicate a trend in the diversity of their respective subjects, with the former discussing the stability of income and race over time in 177 cities and the latter discussing the demographics and geographic diversity of the event's audience?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "‘AfroFuture’s vision is to bring African art, cuisine, fashion, and music to a global audience.’",
+          "author": "Murray Stassen",
+          "url": "https://www.musicbusinessworldwide.com/afrofutures-vision-is-to-bring-african-art-cuisine-fashion-and-music-to-a-global-audience/",
+          "source": "Music Business Worldwide",
+          "category": "business",
+          "published_at": "2023-10-30T20:29:31+00:00",
+          "fact": "Our attendees are largely upwardly mobile, tech-forward Gen Z and millennial consumers who are committed to the culture and represent over 40 countries across the globe."
+        }
+      ]
+    },
+    {
+      "query_id": 1961,
+      "question": "Who is the individual implicated in the FTX collapse, accused of building a successful crypto exchange through deceit, acknowledged being informed about financial discrepancies after a judge's intervention, and is alleged by the prosecution to have directed the misappropriation of $14 billion from customers for debt repayment and committed fraud for personal gain, as reported by Fortune, The Verge, and TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Gary Wang",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 1999,
+      "question": "Do the Polygon article discussing Jess and Bill Walker and the FOX News - Lifestyle article about the holidays both suggest that their respective subjects emphasize the importance of maintaining family connections?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2007,
+      "question": "Between the report from The Verge on Apple's defense of its Google Search deal published before September 26, 2023, and the TechCrunch article discussing Google's expenditures to be the default search engine published before November 13, 2023, was there agreement on Google's strategy to secure its position as the default search engine on various platforms?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2008,
+      "question": "Was TechCrunch's perspective on the role of technologists in product design, published on December 21, 2023, at odds with the notion of interconnections between technologies as suggested by the U2 project's collaborative effort, which was not reported by The Sydney Morning Herald on October 19, 2023?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2013,
+      "question": "Between the TechCrunch report on Uber's measures to prevent sexual assaults published on October 13, 2023, and the TechCrunch report on Uber's financial performance in Q3 published on November 7, 2023, was there a change in the type of issues being reported about Uber?",
+      "question_type": "temporal_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Uber’s Q3 numbers include impressive profitability gains, slower-than-expected growth",
+          "author": "Kirsten Korosec",
+          "url": "https://techcrunch.com/2023/11/07/ubers-q3-numbers-profitability-gains/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-11-07T17:03:41+00:00",
+          "fact": "In the third quarter, Uber generated $394 million in operating income and $219 million worth of net income."
+        }
+      ]
+    },
+    {
+      "query_id": 2014,
+      "question": "Does the Fortune article claim that Sam Bankman-Fried used Caroline Ellison as a front for secret access to customer funds at Alameda Research, while the TechCrunch article alleges that Caroline Ellison took $14 billion from customers to repay debts without Sam Bankman-Fried's knowledge, or do both articles assert different levels of involvement of Sam Bankman-Fried in the misuse of customer funds?",
+      "question_type": "comparison_query",
+      "prediction": "Both articles assert different levels of involvement of Sam Bankman-Fried in the misuse of customer funds.",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2020,
+      "question": "Does the 'Iot Business News' article suggest that 'Digital twins' contribute to the efficiency of monitoring and predicting issues with complex systems, while the 'Essentially Sports' article implies that 'Racing tracks' suffer from neglect over time, indicating a difference in the impact of maintenance on these two types of assets?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2071,
+      "question": "Does the article from The Age suggest that the economic conditions of people have improved, impacting the middle class and their shopping habits, in contrast to Engadget's focus on providing Engadget readers with updates on Black Friday deals without discussing the economic conditions?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "The 53 best Black Friday deals we could find at Amazon, Walmart, Target and more",
+          "author": "Jeff Dunn,Valentina Palladino,Amy Skorheim",
+          "url": "https://www.engadget.com/the-53-best-black-friday-deals-we-could-find-at-amazon-walmart-target-and-more-151323236.html?src=rss",
+          "source": "Engadget",
+          "category": "technology",
+          "published_at": "2023-11-19T15:13:23+00:00",
+          "fact": "We'll be updating our list regularly in the lead-up to Black Friday, so check back to catch all of the latest Black Friday deals."
+        }
+      ]
+    },
+    {
+      "query_id": 2126,
+      "question": "Did the approach to presenting prop bets to bettors by Sporting News change between the report on NBA prop bets published on October 2, 2023, and the report on NCAAF bowl season prop bets published later?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "NBA Prop Bets - Best Team and Player Props 2023/24 Season",
+          "author": "Sam Eggleston",
+          "url": "https://www.sportingnews.com/us/betting/news/nba-prop-bets/1ced83b63a5656fa1b3daffb",
+          "source": "Sporting News",
+          "category": "sports",
+          "published_at": "2023-10-02T23:49:35+00:00",
+          "fact": "You can find value in player and team props by gathering information from multiple sources and tracking how players and their teammates perform."
+        }
+      ]
+    },
+    {
+      "query_id": 2143,
+      "question": "Does the article from Fortune claim that Sam Bankman-Fried's persuasive abilities led to Adam Yedidia joining Alameda and FTX, while the TechCrunch articles focus on different aspects of Sam Bankman-Fried's reputation and alleged actions, without mentioning his persuasive influence on specific individuals?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2160,
+      "question": "Who is the individual that was once likened to a reputable investor and portrayed as a reliable figure in the cryptocurrency sector by 'The Verge', but was not endorsed by 'TechCrunch', and is now facing charges as alleged by 'TechCrunch', with the prosecution claiming fraudulent actions for personal gain?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        2
+      ],
+      "missing_facts": [
+        {
+          "title": "SBF, riding high on FTX, reportedly offered $5B to Trump to cancel President re-run",
+          "author": "Ingrid Lunden",
+          "url": "https://techcrunch.com/2023/10/02/sbf-60-minutes/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-10-02T13:11:07+00:00",
+          "fact": "SBF, as he’s known, has pleaded not-guilty to some seven charges of fraud and conspiracy."
+        }
+      ]
+    },
+    {
+      "query_id": 2167,
+      "question": "Between the Sporting News report on the Minnesota Vikings' offensive performance published on November 13, 2023, and the Sporting News report on the Minnesota Vikings' strategic options during the 'Monday Night Football' game published on November 27, 2023, was there a change in the reporting on the team's ability to influence the game's outcome?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Bears vs. Vikings live score, updates, highlights from NFL 'Monday Night Football' game",
+          "author": "Dan Treacy",
+          "url": "https://www.sportingnews.com/us/nfl/news/bears-vikings-live-score-highlights-monday-night-football/9e0ddaf702f99e7aec9645db",
+          "source": "Sporting News",
+          "category": "sports",
+          "published_at": "2023-11-27T23:32:04+00:00",
+          "fact": "11:03 p.m. — The Vikings are using their two timeouts, but there isn't much they'll be able to do once this hits fourth down."
+        }
+      ]
+    },
+    {
+      "query_id": 2205,
+      "question": "Does the article from 'The Independent - Life and Style' about Taylor Swift being Time’s Person of the Year claim that she is open about her relationship with the same individual that 'The Independent - Life and Style' reports Travis Kelce invited to one of his games at Arrowhead Stadium?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2210,
+      "question": "Does 'The New York Times' article suggest that Chelsea Football Club's expansion in the U.S. market is a result of random chance under Todd Boehly's co-ownership, while 'The Guardian' and 'Sky Sports' articles focus on Chelsea Football Club's recent match outcomes and player fitness concerns, respectively, without discussing strategic market expansion?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2212,
+      "question": "Between the report from 'The Age' on Taylor Swift's NFL takeover published on September 26, 2023, and the report from 'The Independent - Life and Style' on Taylor Swift's relationship with Travis Kelce published on December 6, 2023, was there a change in the reporting of Taylor Swift's interactions with Travis Kelce?",
+      "question_type": "temporal_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Travis Kelce says he tried to delete his ‘nonsense’ tweets before they went viral",
+          "author": "Amber Raiken",
+          "url": "https://www.independent.co.uk/life-style/taylor-swift-travis-kelce-tweets-b2453410.html",
+          "source": "The Independent - Life and Style",
+          "category": "entertainment",
+          "published_at": "2023-11-25T14:50:53+00:00",
+          "fact": "On his podcast, he later invited the “Anti-Hero” singer to one of his games at Arrowhead Stadium - an invitation she famously accepted on 24 September."
+        }
+      ]
+    },
+    {
+      "query_id": 2228,
+      "question": "After CBSSports.com reported on the Dallas Cowboys' offensive strategy involving deeper passes on October 12th, did Sporting News indicate a similar issue with Williams and Rice's attempt at a deep shot in the USC vs. Notre Dame game on October 14th?",
+      "question_type": "temporal_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2232,
+      "question": "Between the TechCrunch report on Sam Bankman-Fried's intentions with his wealth published on October 2, 2023, and the TechCrunch report on the allegations against Sam Bankman-Fried published on October 7, 2023, was there a change in the portrayal of Sam Bankman-Fried's actions and intentions?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2249,
+      "question": "What is the name of the organization, founded in late 2015, known for creating the AI-powered chatbot ChatGPT and is discussed in articles by TechCrunch and The Age for its financial instability and its role as the generative AI poster child?",
+      "question_type": "inference_query",
+      "prediction": "OpenAI",
+      "gold_answer": "OpenAI",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2265,
+      "question": "Between the report from Fortune published on October 4, 2023, and the report from TechCrunch, was there consistency in the portrayal of Sam Bankman-Fried's actions related to the allegations of fraud?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+          "author": "Ben Weiss",
+          "url": "https://fortune.com/crypto/2023/10/04/sam-bankman-fried-lawyers-opening-statements-witnesses-marc-antoine-julliard-adam-yedidia-ftx-commodities-trader-developer/",
+          "source": "Fortune",
+          "category": "business",
+          "published_at": "2023-10-04T23:32:53+00:00",
+          "fact": "But “all of that, all of it, was built on lies,” Rehn declared to the jury."
+        }
+      ]
+    },
+    {
+      "query_id": 2270,
+      "question": "Does the TechCrunch article suggest that the European Commission's concerns are specifically related to the spread of illegal content and disinformation during the Israel-Hamas war, while the Music Business Worldwide article indicates that the European Commission's concerns are about the impact of the CJEU ruling on European artists and labels?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2290,
+      "question": "Did Polygon recommend Nintendo Switch games after The Verge suggested a GameStop gift card as a last-minute gift option, which could be used to purchase such games?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2296,
+      "question": "Did the TechCrunch article imply that Sam Bankman-Fried offered a financial incentive to influence political decisions, while The Verge article concentrates on his lack of awareness of financial discrepancies, and does the second TechCrunch article assert that his actions were not motivated by personal gain?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2347,
+      "question": "Did the Fortune article published later on the same day contradict the TechCrunch article from November 18, 2023, regarding the circumstances surrounding Sam Altman's departure from OpenAI?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1,
+        2
+      ],
+      "missing_facts": [
+        {
+          "title": "OpenAI's ex-chairman accuses board of going rogue in firing Altman: 'Sam and I are shocked and saddened by what the board did'",
+          "author": "Matt O'Brien, The Associated Press",
+          "url": "https://fortune.com/2023/11/18/how-did-openai-fire-sam-altman-greg-brockman-rogue-board/",
+          "source": "Fortune",
+          "category": "business",
+          "published_at": "2023-11-18T15:33:09+00:00",
+          "fact": "Altman’s exit “is indeed shocking as he has been the face of” generative AI technology, said Gartner analyst Arun Chandrasekaran."
+        },
+        {
+          "title": "WTF is going on at OpenAI? We have theories",
+          "author": "Devin Coldewey",
+          "url": "https://techcrunch.com/2023/11/17/wtf-is-going-on-at-openai-sam-altman-fired/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-11-18T00:09:53+00:00",
+          "fact": "Based on the board’s language and the way these giant tech companies work, this is the prevailing theory floating around right now."
+        }
+      ]
+    },
+    {
+      "query_id": 2357,
+      "question": "Does 'The Verge' article suggest that Google's deals with companies like Apple are a necessity due to a lack of alternatives, while 'The Age' and 'TechCrunch' articles imply Google's actions are primarily driven by profit maximization and anticompetitive behavior, respectively?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2382,
+      "question": "Did 'TechCrunch' report a situation involving Paul Denino not obtaining consent for filming after 'The Independent - Life and Style' reported on Kevin Federline posting videos without consent?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2411,
+      "question": "Does the TechCrunch article on Meta's moderation bias suggest a different kind of issue affecting Palestinians than the TechCrunch article on Norway's push to extend the ban on Meta's tracking ads, with the former discussing suppression of voices and the latter addressing unlawful user tracking?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0,
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Meta has a moderation bias problem, not just a ‘bug,’ that’s suppressing Palestinian voices",
+          "author": "Morgan Sung",
+          "url": "https://techcrunch.com/2023/10/19/meta-instagram-palestine-israel-shadowban-censorship-moderation-bias/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-10-19T23:43:15+00:00",
+          "fact": "Al Saadi said that her frustration with Meta is common among Palestinians, both in occupied territories and across the diaspora."
+        },
+        {
+          "title": "Norway seeks to extend ban on Meta’s consentless tracking ads across the EU",
+          "author": "Natasha Lomas",
+          "url": "https://techcrunch.com/2023/09/28/norway-meta-ads-edpb-referral/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-09-28T15:52:16+00:00",
+          "fact": "Asked when Meta will be moving to a lawful basis for tracking and profiling users in the region Pollard declined to specify a timeframe."
+        }
+      ]
+    },
+    {
+      "query_id": 2424,
+      "question": "Does the CBSSports.com article suggest that Demetrius Andrade has the skills necessary to potentially defeat David Benavidez, while the Sporting News article indicates that Baker Mayfield had a particularly notable performance against Green Bay, and are both claims discussing the athletes' capabilities in their respective sports?",
+      "question_type": "comparison_query",
+      "prediction": "Yes",
+      "gold_answer": "Yes",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2429,
+      "question": "What entity is central to the dialogue and assessment of unfair practices reported by TechCrunch, is also involved in addressing formal competition concerns regarding Amazon's iRobot purchase, and has previously taken actions related to illegal content and disinformation as highlighted by TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Unknown",
+      "gold_answer": "The European Commission",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        1
+      ],
+      "missing_facts": [
+        {
+          "title": "Amazon’s iRobot purchase sucks up formal competition concerns in EU",
+          "author": "Natasha Lomas",
+          "url": "https://techcrunch.com/2023/11/27/eu-amazon-irobot-statement-of-objections/",
+          "source": "TechCrunch",
+          "category": "technology",
+          "published_at": "2023-11-27T23:29:10+00:00",
+          "fact": "We continue to work through the process with the European Commission and are focused on addressing its questions and any identified concerns at this stage."
+        }
+      ]
+    },
+    {
+      "query_id": 2434,
+      "question": "Who is the individual associated with FTX and Alameda, who allegedly used deceit to build a thriving crypto exchange, convinced a former Jane Street colleague to join his ventures, and is accused of misappropriating $1 billion of customer funds as well as committing fraud for personal gain, and has been discussed in articles by Fortune, The Verge, and TechCrunch?",
+      "question_type": "inference_query",
+      "prediction": "Sam Bankman-Fried",
+      "gold_answer": "Sam Bankman-Fried",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Is Sam Bankman-Fried a bad ‘man’ or a good ‘boy’? Lawyers swap opening statements before first witnesses take the stand",
+          "author": "Ben Weiss",
+          "url": "https://fortune.com/crypto/2023/10/04/sam-bankman-fried-lawyers-opening-statements-witnesses-marc-antoine-julliard-adam-yedidia-ftx-commodities-trader-developer/",
+          "source": "Fortune",
+          "category": "business",
+          "published_at": "2023-10-04T23:32:53+00:00",
+          "fact": "But “all of that, all of it, was built on lies,” Rehn declared to the jury."
+        }
+      ]
+    },
+    {
+      "query_id": 2441,
+      "question": "Between the report by The Age on October 22, 2023, claiming that Google manipulates Search to maximize ad revenue, and the TechCrunch report on December 15, 2023, alleging that Google \"siphons off\" news publishers' content, readers, and ad revenue through anticompetitive means, was there consistency in the portrayal of Google's business practices by these news sources?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2443,
+      "question": "Does the article from 'The Independent - Life and Style' suggest that 'Every woman' has a shared experience related to appearance in the same way 'The Verge' claims 'Google' has altered the shared experience of internet navigation?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2451,
+      "question": "After the report by The Age on October 22, 2023, suggesting people suspect Google of foul play, did TechCrunch's reporting on October 31, 2023, and December 15, 2023, regarding Google's antitrust issues and the impact on news publishers show a consistent perspective on Google's market behavior?",
+      "question_type": "temporal_query",
+      "prediction": "unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2454,
+      "question": "Does the 'FOX News - Lifestyle' article featuring Pastor Jesse Bradley suggest that faith in God holds a different value for America's future compared to the value of God depicted in the 'Polygon' article discussing 'Preacher (comic book and TV adaptation)'?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2460,
+      "question": "Does \"The Independent - Life and Style\" article discussing Will Smith and Jada Pinkett Smith's marriage indicate the same stance on the option of divorce as expressed in another \"The Independent - Life and Style\" article on their relationship, or do the articles present differing views on this aspect of their marriage?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Same",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2464,
+      "question": "Does the CBSSports.com article suggest that the Tampa Bay Buccaneers could not have success with a Michigan quarterback unlike past achievements, while the Sporting News article indicates that The Big Ten is currently engaged in a review process concerning Michigan and Jim Harbaugh, without implying any success with a quarterback?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2482,
+      "question": "Does the TechCrunch article suggest a different type of investigation involving Influenceable compared to the Sporting News article's mention of the University of Michigan's involvement in an investigation related to document provision?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "No",
+      "em": 0.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2488,
+      "question": "Does the TechCrunch article claim that Google's anticompetitive behavior affects the app distribution and payment processing markets for Android, while The Verge article focuses on the market definition in an antitrust case involving Google, and another TechCrunch article alleges Google's anticompetitive actions impact news publishers' content, readers, and ad revenue?",
+      "question_type": "comparison_query",
+      "prediction": "Unknown",
+      "gold_answer": "Yes",
+      "em": 0.0,
+      "stage": "selection_missing",
+      "top40_all": 1,
+      "selected_all": 0,
+      "lost_after_selection": [
+        0
+      ],
+      "missing_facts": [
+        {
+          "title": "Epic v. Google, explained",
+          "author": "Sean Hollister",
+          "url": "https://www.theverge.com/23944251/epic-google-antitrust-trial-explainer-monopoly",
+          "source": "The Verge",
+          "category": "technology",
+          "published_at": "2023-11-05T11:00:00+00:00",
+          "fact": "This whole line of argument is called “market definition.” If the court decides the relevant market is phones and app stores, not specifically Android ones, then Google’s on the road to victory."
+        }
+      ]
+    },
+    {
+      "query_id": 2520,
+      "question": "Which pop star, recently named Time's Person of the Year by 'The Independent - Life and Style', has been the subject of rumors involving a friendship bracelet from a Chiefs TE, as reported by both 'The Age' and 'CBSSports.com', and has openly discussed her approach to dealing with paparazzi attention?",
+      "question_type": "inference_query",
+      "prediction": "Taylor Swift",
+      "gold_answer": "Taylor Swift",
+      "em": 1.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2526,
+      "question": "What company, recently covered by TechCrunch, is involved in an antitrust battle where it provided extensive evidence to the court, held an annual hardware event to showcase new developments, compared the performance of its project Gemini Pro to OpenAI's GPT-3.5, and is accused of harming news publishers' revenues through anticompetitive practices?",
+      "question_type": "inference_query",
+      "prediction": "Google",
+      "gold_answer": "Google",
+      "em": 1.0,
+      "stage": "retrieval_missing",
+      "top40_all": 0,
+      "selected_all": 0,
+      "lost_after_selection": [],
+      "missing_facts": []
+    },
+    {
+      "query_id": 2537,
+      "question": "Has the stance of the Federal Reserve on interest rates as reported by The Sydney Morning Herald remained the same between the article published on October 1, 2023, suggesting smaller future rate cuts, and the one from November 5, 2023, indicating a continuation of rate increases?",
+      "question_type": "temporal_query",
+      "prediction": "Unknown",
+      "gold_answer": "no",
+      "em": 0.0,
+      "stage": "all_gold_retained",
+      "top40_all": 1,
+      "selected_all": 1,
+      "lost_after_selection": [],
+      "missing_facts": []
+    }
+  ],
+  "interpretation": "Exact gold retention is a diagnostic proxy. Categories are not proven causes of wrong answers; retrieved-missing questions may also lose facts during selection."
+}

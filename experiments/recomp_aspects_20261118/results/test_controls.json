@@ -1,0 +1,22 @@
+{
+  "fixed_k": [
+    5,
+    10,
+    19,
+    20,
+    40
+  ],
+  "comparators": {
+    "A": {
+      "actual_mean_tokens": 5769.98,
+      "lower_k": 19,
+      "upper_k": 20
+    },
+    "C": {
+      "actual_mean_tokens": 5744.76,
+      "lower_k": 19,
+      "upper_k": 20
+    }
+  },
+  "unit": "Sentence counts are not chunk counts; fixed-k controls bracket actual Llama tokens."
+}

@@ -1,0 +1,473 @@
+{
+  "dev": {
+    "methods": {
+      "A": {
+        "n": 30,
+        "correct": 12.0,
+        "em": 0.4,
+        "f1": 0.4,
+        "tokens": 5788.9,
+        "all_gold": 0.3,
+        "fact_recall": 0.5305555555555556,
+        "underfill": 0.0,
+        "preprocess_mean": 0.05739877626377468,
+        "preprocess_p95": 0.07100342105841263,
+        "selector_mean": 0.01178599299164489,
+        "selector_p95": 0.013293799856910482,
+        "sum_mean": 21.647274755531303,
+        "sum_p95": 27.03417828893289,
+        "truncated": 0
+      },
+      "B": {
+        "n": 30,
+        "correct": 12.0,
+        "em": 0.4,
+        "f1": 0.4,
+        "tokens": 5764.133333333333,
+        "all_gold": 0.36666666666666664,
+        "fact_recall": 0.5722222222222222,
+        "underfill": 24.766666666666666,
+        "preprocess_mean": 5.122793548325232,
+        "preprocess_p95": 7.079064747609661,
+        "selector_mean": 0.012816227696991216,
+        "selector_p95": 0.014127129467669874,
+        "sum_mean": 26.547079977451357,
+        "sum_p95": 30.229703887453066,
+        "truncated": 0
+      },
+      "C": {
+        "n": 30,
+        "correct": 13.0,
+        "em": 0.43333333333333335,
+        "f1": 0.43333333333333335,
+        "tokens": 5764.3,
+        "all_gold": 0.3,
+        "fact_recall": 0.5305555555555556,
+        "underfill": 24.6,
+        "preprocess_mean": 5.128107835845245,
+        "preprocess_p95": 7.084859993518327,
+        "selector_mean": 0.018127984658349305,
+        "selector_p95": 0.02145480808103457,
+        "sum_mean": 26.078123151084096,
+        "sum_p95": 32.02780747180223,
+        "truncated": 0
+      }
+    },
+    "paired": {
+      "B": {
+        "diff_pp": 0.0,
+        "ci95_pp": [
+          -10.0,
+          10.0
+        ],
+        "wins": [
+          2101
+        ],
+        "losses": [
+          2141
+        ],
+        "prediction_changes": 4,
+        "same_prompt": 0
+      },
+      "C": {
+        "diff_pp": 3.3333333333333335,
+        "ci95_pp": [
+          -6.666666666666667,
+          13.333333333333334
+        ],
+        "wins": [
+          1130,
+          2101
+        ],
+        "losses": [
+          2141
+        ],
+        "prediction_changes": 5,
+        "same_prompt": 0
+      }
+    },
+    "examples": [
+      {
+        "query_id": 2101,
+        "method": "B",
+        "question": "Does the article from 'The Independent - Life and Style' suggest that 'Taylor Swift' is open about her relationship with a specific individual, while the article from 'The Age' only confirms her presence at a sporting event without mentioning her openness about personal relationships?",
+        "gold": "Yes",
+        "before": "Unknown",
+        "after": "Yes",
+        "requirements": [
+          "Find the date of the article from 'The Independent - Life and Style' that discusses Taylor Swift's openness about her relationship with a specific individual.",
+          "Find the date of the article from 'The Age' that mentions Taylor Swift's presence at a sporting event without discussing her openness about personal relationships."
+        ],
+        "added_sids": [
+          4403,
+          4424,
+          4428,
+          4439,
+          4445,
+          4501,
+          4509,
+          4539,
+          15078,
+          28758,
+          28792
+        ],
+        "removed_sids": [
+          4416,
+          4442,
+          4516,
+          4523,
+          4542,
+          15073,
+          28686,
+          28696,
+          28700,
+          28750,
+          28753,
+          32191
+        ]
+      },
+      {
+        "query_id": 2141,
+        "method": "B",
+        "question": "Does the TechCrunch article on Vivek Ramaswamy's approach to TikTok suggest a different strategy compared to the TechCrunch article on audiences' reactions to artists like Nicki Minaj trying to trend their songs on TikTok?",
+        "gold": "Yes",
+        "before": "Yes",
+        "after": "Unknown",
+        "requirements": [
+          "Find the title and publication date of the TechCrunch article on Vivek Ramaswamy's approach to TikTok.",
+          "Find the title and publication date of the TechCrunch article on audiences' reactions to artists like Nicki Minaj trying to trend their songs on TikTok.",
+          "Find the text or quotes from the TechCrunch article on Vivek Ramaswamy's approach to TikTok that compare it to the strategy in the article on audiences' reactions to artists like Nicki Minaj trying to trend their songs on TikTok.",
+          "Find the text or quotes from the TechCrunch article on audiences' reactions to artists like Nicki Minaj trying to trend their songs on TikTok that compare it to the strategy in the article on Vivek Ramaswamy's approach to TikTok."
+        ],
+        "added_sids": [
+          1188,
+          21211,
+          29839,
+          30452,
+          35583,
+          37756,
+          37803,
+          46384
+        ],
+        "removed_sids": [
+          15058,
+          29850,
+          37763,
+          46244,
+          46251,
+          46390,
+          50524,
+          50525,
+          50526
+        ]
+      },
+      {
+        "query_id": 1130,
+        "method": "C",
+        "question": "Does the Polygon article claim that 'Monster Hunter Now' is hosting its first themed event for Halloween, while the Engadget article suggests that ChatGPT is celebrating its first anniversary since release, indicating a similarity in the context of 'firsts' for both subjects?",
+        "gold": "Yes",
+        "before": "Unknown",
+        "after": "Yes",
+        "requirements": [
+          "Find the date of 'Monster Hunter Now's' first themed event for Halloween according to the Polygon article.",
+          "Find the date of ChatGPT's release according to the Engadget article.",
+          "Find the context in which 'firsts' are mentioned for both 'Monster Hunter Now' and ChatGPT in the Engadget article."
+        ],
+        "added_sids": [
+          5082,
+          11807,
+          49303,
+          49313
+        ],
+        "removed_sids": [
+          4623,
+          4624,
+          4710,
+          11887
+        ]
+      },
+      {
+        "query_id": 2101,
+        "method": "C",
+        "question": "Does the article from 'The Independent - Life and Style' suggest that 'Taylor Swift' is open about her relationship with a specific individual, while the article from 'The Age' only confirms her presence at a sporting event without mentioning her openness about personal relationships?",
+        "gold": "Yes",
+        "before": "Unknown",
+        "after": "Yes",
+        "requirements": [
+          "Find the date of the article from 'The Independent - Life and Style' that discusses Taylor Swift's openness about her relationship with a specific individual.",
+          "Find the date of the article from 'The Age' that mentions Taylor Swift's presence at a sporting event without discussing her openness about personal relationships."
+        ],
+        "added_sids": [
+          4501
+        ],
+        "removed_sids": [
+          4442,
+          4516
+        ]
+      },
+      {
+        "query_id": 2141,
+        "method": "C",
+        "question": "Does the TechCrunch article on Vivek Ramaswamy's approach to TikTok suggest a different strategy compared to the TechCrunch article on audiences' reactions to artists like Nicki Minaj trying to trend their songs on TikTok?",
+        "gold": "Yes",
+        "before": "Yes",
+        "after": "Unknown",
+        "requirements": [
+          "Find the title and publication date of the TechCrunch article on Vivek Ramaswamy's approach to TikTok.",
+          "Find the title and publication date of the TechCrunch article on audiences' reactions to artists like Nicki Minaj trying to trend their songs on TikTok.",
+          "Find the text or quotes from the TechCrunch article on Vivek Ramaswamy's approach to TikTok that compare it to the strategy in the article on audiences' reactions to artists like Nicki Minaj trying to trend their songs on TikTok.",
+          "Find the text or quotes from the TechCrunch article on audiences' reactions to artists like Nicki Minaj trying to trend their songs on TikTok that compare it to the strategy in the article on Vivek Ramaswamy's approach to TikTok."
+        ],
+        "added_sids": [
+          1188,
+          21211,
+          29839,
+          37803
+        ],
+        "removed_sids": [
+          46251,
+          46390,
+          50524,
+          50525,
+          50526
+        ]
+      }
+    ]
+  },
+  "test": {
+    "methods": {
+      "A": {
+        "n": 100,
+        "correct": 37.0,
+        "em": 0.37,
+        "f1": 0.375,
+        "tokens": 5769.98,
+        "all_gold": 0.19,
+        "fact_recall": 0.49,
+        "underfill": 0.0,
+        "preprocess_mean": 0.05831113842781633,
+        "preprocess_p95": 0.07301595742464997,
+        "selector_mean": 0.012621239658910781,
+        "selector_p95": 0.014736798510421067,
+        "sum_mean": 21.552970676711993,
+        "sum_p95": 23.890520148992074,
+        "truncated": 0
+      },
+      "C": {
+        "n": 100,
+        "correct": 36.0,
+        "em": 0.36,
+        "f1": 0.36,
+        "tokens": 5744.76,
+        "all_gold": 0.19,
+        "fact_recall": 0.48999999999999994,
+        "underfill": 25.22,
+        "preprocess_mean": 5.484532674606889,
+        "preprocess_p95": 7.196687471703626,
+        "selector_mean": 0.02087512452621013,
+        "selector_p95": 0.025523964024614543,
+        "sum_mean": 26.969158812045354,
+        "sum_p95": 29.9270031312597,
+        "truncated": 0
+      },
+      "top10": {
+        "n": 100,
+        "correct": 37.0,
+        "em": 0.37,
+        "f1": 0.375,
+        "tokens": 2903.57,
+        "all_gold": 0.11,
+        "fact_recall": 0.4000000000000001,
+        "underfill": 0.0,
+        "preprocess_mean": 0.0005348029686138033,
+        "preprocess_p95": 0.0005858961550984532,
+        "selector_mean": 5.921465344727039e-07,
+        "selector_p95": 7.110240403562783e-07,
+        "sum_mean": 10.669052459131926,
+        "sum_p95": 13.054176428518257,
+        "truncated": 0
+      },
+      "top19": {
+        "n": 100,
+        "correct": 36.0,
+        "em": 0.36,
+        "f1": 0.36557142857142855,
+        "tokens": 5481.5,
+        "all_gold": 0.22,
+        "fact_recall": 0.5375,
+        "underfill": 0.0,
+        "preprocess_mean": 0.0009827840817160905,
+        "preprocess_p95": 0.0010725836618803442,
+        "selector_mean": 8.491636253893376e-07,
+        "selector_p95": 1.0419229511171579e-06,
+        "sum_mean": 20.135251711605815,
+        "sum_p95": 24.072208964219318,
+        "truncated": 0
+      },
+      "top20": {
+        "n": 100,
+        "correct": 41.0,
+        "em": 0.41,
+        "f1": 0.415,
+        "tokens": 5770.12,
+        "all_gold": 0.23,
+        "fact_recall": 0.5425,
+        "underfill": 0.0,
+        "preprocess_mean": 0.0010287724097725005,
+        "preprocess_p95": 0.0011341104109305888,
+        "selector_mean": 8.729088585823774e-07,
+        "selector_p95": 1.0461779311299322e-06,
+        "sum_mean": 21.483282255309167,
+        "sum_p95": 25.506680382846387,
+        "truncated": 0
+      },
+      "top40": {
+        "n": 100,
+        "correct": 36.0,
+        "em": 0.36,
+        "f1": 0.3655,
+        "tokens": 11513.42,
+        "all_gold": 0.36,
+        "fact_recall": 0.6383333333333333,
+        "underfill": 0.0,
+        "preprocess_mean": 0.0020379357517231254,
+        "preprocess_p95": 0.002200194325996563,
+        "selector_mean": 1.4974852092564105e-06,
+        "selector_p95": 1.875101588666439e-06,
+        "sum_mean": 49.26510206914391,
+        "sum_p95": 57.41856156913563,
+        "truncated": 3
+      },
+      "top5": {
+        "n": 100,
+        "correct": 36.0,
+        "em": 0.36,
+        "f1": 0.365,
+        "tokens": 1497.77,
+        "all_gold": 0.08,
+        "fact_recall": 0.30749999999999994,
+        "underfill": 0.0,
+        "preprocess_mean": 0.0002927903982345015,
+        "preprocess_p95": 0.0003261937294155359,
+        "selector_mean": 4.437880124896765e-07,
+        "selector_p95": 5.419133231043816e-07,
+        "sum_mean": 6.198815247066086,
+        "sum_p95": 7.695253225951455,
+        "truncated": 0
+      }
+    },
+    "paired": {
+      "C": {
+        "diff_pp": -1.0,
+        "ci95_pp": [
+          -5.0,
+          3.0
+        ],
+        "wins": [
+          1883,
+          2439
+        ],
+        "losses": [
+          1913,
+          1937,
+          2094
+        ],
+        "prediction_changes": 13,
+        "same_prompt": 1
+      }
+    },
+    "examples": [
+      {
+        "query_id": 1883,
+        "method": "C",
+        "question": "Between the report from 'Sky Sports' published at '2023-10-20T21:30:00+00:00' stating that \"Mikel Arteta was on loan at Paris Saint-Germain from Barcelona's B side in 2001,\" and the article from 'The Guardian' published at '2023-10-20T21:30:28+00:00' mentioning \"Mauricio Pochettino and Mikel Arteta joined Paris Saint-Germain at the same time in early 2001,\" is the information provided about the time when Mauricio Pochettino and Mikel Arteta were involved with Paris Saint-Germain consistent or inconsistent?",
+        "gold": "Consistent",
+        "before": "Inconsistent.",
+        "after": "consistent",
+        "requirements": [
+          "Find the date when Mikel Arteta joined Paris Saint-Germain.",
+          "Find the date when Mauricio Pochettino joined Paris Saint-Germain.",
+          "Find the consistency of the information provided by Sky Sports and The Guardian regarding the time when Mikel Arteta and Mauricio Pochettino were involved with Paris Saint-Germain."
+        ],
+        "added_sids": [
+          10803,
+          21062,
+          46899
+        ],
+        "removed_sids": [
+          10840,
+          35293,
+          44149
+        ]
+      },
+      {
+        "query_id": 2439,
+        "method": "C",
+        "question": "Who is the individual under 30, once compared to Warren Buffet and facing a criminal trial on charges of fraud and conspiracy, who was also reported by TechCrunch to have planned to use his wealth to prevent humanity's extinction and is now alleged by the prosecution to have committed fraud to gain wealth, power, and influence?",
+        "gold": "Sam Bankman-Fried",
+        "before": "Unknown",
+        "after": "Sam Bankman-Fried",
+        "requirements": [
+          "Find the name of the individual under 30 who was once compared to Warren Buffet.",
+          "Find the name of the individual under 30 who is facing a criminal trial on charges of fraud and conspiracy.",
+          "Find the name of the individual under 30 who was reported by TechCrunch to have planned to use his wealth to prevent humanity's extinction.",
+          "Find the name of the individual under 30 who is alleged by the prosecution to have committed fraud to gain wealth, power, and influence."
+        ],
+        "added_sids": [
+          1147,
+          14506
+        ],
+        "removed_sids": [
+          1143,
+          35589
+        ]
+      },
+      {
+        "query_id": 1913,
+        "method": "C",
+        "question": "Does the 'Music Business Worldwide' article suggest that \"YouTube's Content ID system\" ensures payment to copyright owners for uploaded content, while the 'TechCrunch' article implies that 'Online creators' often do not make money on platforms like YouTube?",
+        "gold": "Yes",
+        "before": "Yes",
+        "after": "Unknown",
+        "requirements": [
+          "Find the date of publication of the 'Music Business Worldwide' article.",
+          "Find the specific statement made by 'Music Business Worldwide' regarding YouTube's Content ID system and payment to copyright owners.",
+          "Find the date of publication of the 'TechCrunch' article.",
+          "Find the specific statement made by 'TechCrunch' regarding online creators' earnings on platforms like YouTube."
+        ],
+        "added_sids": [
+          39305
+        ],
+        "removed_sids": [
+          29797,
+          29860,
+          37630
+        ]
+      },
+      {
+        "query_id": 1937,
+        "method": "C",
+        "question": "After The Age reported on October 22, 2023, that Google manipulates Search to maximize ad revenue, and TechCrunch reported on December 15, 2023, that Google \"siphons off\" news publishers' content and ad revenue through anticompetitive means, was the reporting on Google's alleged anticompetitive behavior consistent between these two news sources?",
+        "gold": "Yes",
+        "before": "Yes",
+        "after": "Unknown",
+        "requirements": [
+          "Find the date of The Age's report alleging Google manipulates Search to maximize ad revenue.",
+          "Find the date of TechCrunch's report alleging Google siphons off news publishers' content and ad revenue through anticompetitive means.",
+          "Find the specific claims made by The Age and TechCrunch about Google's alleged anticompetitive behavior.",
+          "Find whether The Age and TechCrunch reported on the same or different aspects of Google's alleged anticompetitive behavior."
+        ],
+        "added_sids": [
+          1434,
+          13541,
+          26034
+        ],
+        "removed_sids": [
+          1423,
+          13607,
+          25969
+        ]
+      }
+    ]
+  }
+}
