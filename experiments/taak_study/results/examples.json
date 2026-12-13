@@ -1,0 +1,2497 @@
+[
+  {
+    "label": "new_window_recovers_evidence",
+    "query_id": 6,
+    "question": "Does the TechCrunch article on Twitch's subscription revenue split policy indicate a different monetization strategy compared to the TechCrunch article on Beeper's plans for Beeper Mini subscriptions?",
+    "answer": "Yes",
+    "question_type": "comparison_query",
+    "top40": [
+      {
+        "rank": 1,
+        "chunk_id": 4366,
+        "doc_id": 401,
+        "title": "Twitch’s money guy talks about the revenue split controversy and its monetization long game",
+        "score": 0.5963890552520752
+      },
+      {
+        "rank": 2,
+        "chunk_id": 4368,
+        "doc_id": 401,
+        "title": "Twitch’s money guy talks about the revenue split controversy and its monetization long game",
+        "score": 0.5943757891654968
+      },
+      {
+        "rank": 3,
+        "chunk_id": 4374,
+        "doc_id": 401,
+        "title": "Twitch’s money guy talks about the revenue split controversy and its monetization long game",
+        "score": 0.5881270170211792
+      },
+      {
+        "rank": 4,
+        "chunk_id": 4367,
+        "doc_id": 401,
+        "title": "Twitch’s money guy talks about the revenue split controversy and its monetization long game",
+        "score": 0.5871115326881409
+      },
+      {
+        "rank": 5,
+        "chunk_id": 4373,
+        "doc_id": 401,
+        "title": "Twitch’s money guy talks about the revenue split controversy and its monetization long game",
+        "score": 0.5736836194992065
+      },
+      {
+        "rank": 6,
+        "chunk_id": 4369,
+        "doc_id": 401,
+        "title": "Twitch’s money guy talks about the revenue split controversy and its monetization long game",
+        "score": 0.5692472457885742
+      },
+      {
+        "rank": 7,
+        "chunk_id": 4421,
+        "doc_id": 405,
+        "title": "Kick streamers consider leaving over CEO’s comments in a sex worker ‘prank’ stream",
+        "score": 0.5564097166061401
+      },
+      {
+        "rank": 8,
+        "chunk_id": 5741,
+        "doc_id": 540,
+        "title": "Beeper reversed engineered iMessage to bring blue bubble texts to Android users",
+        "score": 0.5501638650894165
+      },
+      {
+        "rank": 9,
+        "chunk_id": 4370,
+        "doc_id": 401,
+        "title": "Twitch’s money guy talks about the revenue split controversy and its monetization long game",
+        "score": 0.5418739914894104
+      },
+      {
+        "rank": 10,
+        "chunk_id": 4420,
+        "doc_id": 405,
+        "title": "Kick streamers consider leaving over CEO’s comments in a sex worker ‘prank’ stream",
+        "score": 0.5405925512313843
+      },
+      {
+        "rank": 11,
+        "chunk_id": 4372,
+        "doc_id": 401,
+        "title": "Twitch’s money guy talks about the revenue split controversy and its monetization long game",
+        "score": 0.5405125617980957
+      },
+      {
+        "rank": 12,
+        "chunk_id": 5740,
+        "doc_id": 540,
+        "title": "Beeper reversed engineered iMessage to bring blue bubble texts to Android users",
+        "score": 0.5152660608291626
+      },
+      {
+        "rank": 13,
+        "chunk_id": 4371,
+        "doc_id": 401,
+        "title": "Twitch’s money guy talks about the revenue split controversy and its monetization long game",
+        "score": 0.5109257698059082
+      },
+      {
+        "rank": 14,
+        "chunk_id": 4422,
+        "doc_id": 405,
+        "title": "Kick streamers consider leaving over CEO’s comments in a sex worker ‘prank’ stream",
+        "score": 0.4991183280944824
+      },
+      {
+        "rank": 15,
+        "chunk_id": 4902,
+        "doc_id": 456,
+        "title": "French soccer players back African mobile video network StarNews Mobile in $3M round",
+        "score": 0.4779679477214813
+      },
+      {
+        "rank": 16,
+        "chunk_id": 4375,
+        "doc_id": 402,
+        "title": "Beeper Mini is back in operation after Apple’s attempt to shut it down",
+        "score": 0.4706921875476837
+      },
+      {
+        "rank": 17,
+        "chunk_id": 4417,
+        "doc_id": 405,
+        "title": "Kick streamers consider leaving over CEO’s comments in a sex worker ‘prank’ stream",
+        "score": 0.46502214670181274
+      },
+      {
+        "rank": 18,
+        "chunk_id": 4899,
+        "doc_id": 456,
+        "title": "French soccer players back African mobile video network StarNews Mobile in $3M round",
+        "score": 0.4601525664329529
+      },
+      {
+        "rank": 19,
+        "chunk_id": 1673,
+        "doc_id": 140,
+        "title": "European consumer groups band together to fight Meta’s self-serving ad-free sub — branding it ‘unfair’ and ‘illegal’",
+        "score": 0.45877110958099365
+      },
+      {
+        "rank": 20,
+        "chunk_id": 892,
+        "doc_id": 75,
+        "title": "Here’s how Rainforest, a budding Stripe rival, aims to win over software companies",
+        "score": 0.4576050043106079
+      },
+      {
+        "rank": 21,
+        "chunk_id": 3788,
+        "doc_id": 334,
+        "title": "Google fakes an AI demo, Grand Theft Auto VI goes viral and Spotify cuts jobs",
+        "score": 0.4524758458137512
+      },
+      {
+        "rank": 22,
+        "chunk_id": 891,
+        "doc_id": 75,
+        "title": "Here’s how Rainforest, a budding Stripe rival, aims to win over software companies",
+        "score": 0.44826266169548035
+      },
+      {
+        "rank": 23,
+        "chunk_id": 4018,
+        "doc_id": 363,
+        "title": "62% of TikTok users in the United States pay for a music streaming service (report)",
+        "score": 0.44824281334877014
+      },
+      {
+        "rank": 24,
+        "chunk_id": 5738,
+        "doc_id": 540,
+        "title": "Beeper reversed engineered iMessage to bring blue bubble texts to Android users",
+        "score": 0.4459734559059143
+      },
+      {
+        "rank": 25,
+        "chunk_id": 4900,
+        "doc_id": 456,
+        "title": "French soccer players back African mobile video network StarNews Mobile in $3M round",
+        "score": 0.4458344578742981
+      },
+      {
+        "rank": 26,
+        "chunk_id": 3789,
+        "doc_id": 334,
+        "title": "Google fakes an AI demo, Grand Theft Auto VI goes viral and Spotify cuts jobs",
+        "score": 0.43792134523391724
+      },
+      {
+        "rank": 27,
+        "chunk_id": 885,
+        "doc_id": 75,
+        "title": "Here’s how Rainforest, a budding Stripe rival, aims to win over software companies",
+        "score": 0.4379114806652069
+      },
+      {
+        "rank": 28,
+        "chunk_id": 3790,
+        "doc_id": 334,
+        "title": "Google fakes an AI demo, Grand Theft Auto VI goes viral and Spotify cuts jobs",
+        "score": 0.437846302986145
+      },
+      {
+        "rank": 29,
+        "chunk_id": 4019,
+        "doc_id": 363,
+        "title": "62% of TikTok users in the United States pay for a music streaming service (report)",
+        "score": 0.4353194236755371
+      },
+      {
+        "rank": 30,
+        "chunk_id": 4210,
+        "doc_id": 381,
+        "title": "Sony Music’s artists aren’t involved in YouTube’s new voice-cloning AI experiment. Not unrelated: Google’s recent filing with the US Copyright Office.",
+        "score": 0.43380144238471985
+      },
+      {
+        "rank": 31,
+        "chunk_id": 4921,
+        "doc_id": 458,
+        "title": "10 Minute School aims to democratize education for Bangladeshi students",
+        "score": 0.43247711658477783
+      },
+      {
+        "rank": 32,
+        "chunk_id": 4377,
+        "doc_id": 402,
+        "title": "Beeper Mini is back in operation after Apple’s attempt to shut it down",
+        "score": 0.4296552836894989
+      },
+      {
+        "rank": 33,
+        "chunk_id": 4020,
+        "doc_id": 363,
+        "title": "62% of TikTok users in the United States pay for a music streaming service (report)",
+        "score": 0.4296439588069916
+      },
+      {
+        "rank": 34,
+        "chunk_id": 5737,
+        "doc_id": 540,
+        "title": "Beeper reversed engineered iMessage to bring blue bubble texts to Android users",
+        "score": 0.4287717044353485
+      },
+      {
+        "rank": 35,
+        "chunk_id": 4944,
+        "doc_id": 461,
+        "title": "The new, ‘efficient’ Spotify has a very different approach to podcasting",
+        "score": 0.42782407999038696
+      },
+      {
+        "rank": 36,
+        "chunk_id": 882,
+        "doc_id": 75,
+        "title": "Here’s how Rainforest, a budding Stripe rival, aims to win over software companies",
+        "score": 0.4272938370704651
+      },
+      {
+        "rank": 37,
+        "chunk_id": 4423,
+        "doc_id": 405,
+        "title": "Kick streamers consider leaving over CEO’s comments in a sex worker ‘prank’ stream",
+        "score": 0.42693811655044556
+      },
+      {
+        "rank": 38,
+        "chunk_id": 4897,
+        "doc_id": 456,
+        "title": "French soccer players back African mobile video network StarNews Mobile in $3M round",
+        "score": 0.4257454574108124
+      },
+      {
+        "rank": 39,
+        "chunk_id": 493,
+        "doc_id": 49,
+        "title": "A comprehensive list of 2023 tech layoffs",
+        "score": 0.4238230288028717
+      },
+      {
+        "rank": 40,
+        "chunk_id": 889,
+        "doc_id": 75,
+        "title": "Here’s how Rainforest, a budding Stripe rival, aims to win over software companies",
+        "score": 0.42344802618026733
+      }
+    ],
+    "gold_fact_ranks": [
+      [
+        1
+      ],
+      [
+        32
+      ]
+    ],
+    "original_cutoff": 4,
+    "wide_cutoff": 34,
+    "original_window": {
+      "knee": 4,
+      "window_radius": 8,
+      "window_min": 0,
+      "window_max": 12
+    },
+    "required_cutoff": 32,
+    "trace": [
+      {
+        "k": 1,
+        "params": [
+          -2.0484660527327554,
+          -0.006252338293985211,
+          0.36294742269022284
+        ],
+        "statistic": 0.113403426747252
+      },
+      {
+        "k": 2,
+        "params": [
+          -1.5040482367964447,
+          -0.01709682195679474,
+          0.27339959073063125
+        ],
+        "statistic": 0.7610444288954069
+      },
+      {
+        "k": 3,
+        "params": [
+          -1.6787057740311933,
+          -0.020540849967182712,
+          0.3092249168163772
+        ],
+        "statistic": 0.6120588052849062
+      },
+      {
+        "k": 4,
+        "params": [
+          -2.2312594902233123,
+          -0.00763419896048116,
+          0.3522484722430397
+        ],
+        "statistic": 0.10083591616122067
+      },
+      {
+        "k": 5,
+        "params": [
+          -2.15894047782417,
+          -0.01214524834399374,
+          0.34099270511062424
+        ],
+        "statistic": 0.1572928581593742
+      },
+      {
+        "k": 6,
+        "params": [
+          -1.5425932607686494,
+          -0.0017959769963443572,
+          0.20787626960241518
+        ],
+        "statistic": 0.6099642889430713
+      },
+      {
+        "k": 7,
+        "params": [
+          -1.9270753492619543,
+          -0.006324859009531943,
+          0.2563794494076966
+        ],
+        "statistic": 0.26209186020589703
+      },
+      {
+        "k": 8,
+        "params": [
+          -2.2452750389934355,
+          -0.00022771352235647187,
+          0.2664101433651097
+        ],
+        "statistic": 0.118136298266745
+      },
+      {
+        "k": 9,
+        "params": [
+          -2.1356543677580846,
+          -0.007756583514332617,
+          0.2667455980456291
+        ],
+        "statistic": 0.228750279084411
+      },
+      {
+        "k": 10,
+        "params": [
+          -2.119736190112823,
+          -0.0009181370985494446,
+          0.2500921411631428
+        ],
+        "statistic": 0.26440210518442525
+      },
+      {
+        "k": 11,
+        "params": [
+          -2.029850697228227,
+          -0.00019053845877669033,
+          0.1867636662735822
+        ],
+        "statistic": 0.16131040254301163
+      },
+      {
+        "k": 12,
+        "params": [
+          -2.0375797934111675,
+          -0.00015258058850813847,
+          0.17855377790881938
+        ],
+        "statistic": 0.1878870275437323
+      },
+      {
+        "k": 13,
+        "params": [
+          -2.5081488494374145,
+          -0.0004588998664406635,
+          0.19094336985474053
+        ],
+        "statistic": 0.16452451925317702
+      },
+      {
+        "k": 14,
+        "params": [
+          -1.6007694837313338,
+          -0.0010231906227060757,
+          0.0889117189834699
+        ],
+        "statistic": 0.10027153721298543
+      },
+      {
+        "k": 15,
+        "params": [
+          -1.1876756369246313,
+          -2.282031764379115e-06,
+          0.05611344975654556
+        ],
+        "statistic": 0.3131965994523511
+      },
+      {
+        "k": 16,
+        "params": [
+          -1.9017091882800947,
+          -0.0003404496811015179,
+          0.07970932327718475
+        ],
+        "statistic": 0.07472935708117219
+      },
+      {
+        "k": 17,
+        "params": [
+          -1.7099786161757842,
+          -0.00036006276316244174,
+          0.06337967857414455
+        ],
+        "statistic": 0.049208669901236395
+      },
+      {
+        "k": 18,
+        "params": [
+          -1.308459353246013,
+          -1.0877711269898112e-05,
+          0.04623305190422235
+        ],
+        "statistic": 0.10560509405066262
+      },
+      {
+        "k": 19,
+        "params": [
+          1.1852138186559475,
+          -1.1549911235512742e-08,
+          0.018357469260512908
+        ],
+        "statistic": 0.6208761059968677
+      },
+      {
+        "k": 20,
+        "params": [
+          0.6349294815349917,
+          -1.6383034485291367e-09,
+          0.015199680210119318
+        ],
+        "statistic": 0.4259584338022119
+      },
+      {
+        "k": 21,
+        "params": [
+          -1.490826106274194,
+          -0.0007762936311618469,
+          0.038151625255228826
+        ],
+        "statistic": 0.045609192785412485
+      },
+      {
+        "k": 22,
+        "params": [
+          -2.0112419444327103,
+          -2.4504720803621266e-05,
+          0.04991760087889166
+        ],
+        "statistic": 0.1516374304402436
+      },
+      {
+        "k": 23,
+        "params": [
+          0.5165067919333721,
+          -1.5586740048148326e-09,
+          0.01247811488825908
+        ],
+        "statistic": 0.41390119943808523
+      },
+      {
+        "k": 24,
+        "params": [
+          -1.3107221920795062,
+          -3.836867302850525e-05,
+          0.029392683494057242
+        ],
+        "statistic": 0.1395573194059237
+      },
+      {
+        "k": 25,
+        "params": [
+          0.27176736325453854,
+          -1.5772366722205908e-09,
+          0.006558753855016407
+        ],
+        "statistic": 0.22777749961246183
+      },
+      {
+        "k": 26,
+        "params": [
+          -3.0996984915721617,
+          -8.507018978458957e-05,
+          0.04509603998884287
+        ],
+        "statistic": 0.7403034450672432
+      },
+      {
+        "k": 27,
+        "params": [
+          -0.04044565663258695,
+          -2.412698067168115e-10,
+          0.008207705542674602
+        ],
+        "statistic": 0.3252937484459175
+      },
+      {
+        "k": 28,
+        "params": [
+          0.34758534828164345,
+          -9.957635487340276e-09,
+          0.006034034655469827
+        ],
+        "statistic": 0.22423954217987552
+      },
+      {
+        "k": 29,
+        "params": [
+          0.60901353196918,
+          -1.1805138333219635e-08,
+          0.004878521407579498
+        ],
+        "statistic": 0.22323123926495017
+      },
+      {
+        "k": 30,
+        "params": [
+          0.4797253306158814,
+          -2.3790307523992903e-10,
+          0.004400705984543073
+        ],
+        "statistic": 0.21506319327726908
+      },
+      {
+        "k": 31,
+        "params": [
+          0.47820273434306765,
+          -1.1341728357042958e-09,
+          0.001983111394452593
+        ],
+        "statistic": 0.08558443764131485
+      },
+      {
+        "k": 32,
+        "params": [
+          0.48887449418736595,
+          -4.826998483679006e-08,
+          0.002413360158633545
+        ],
+        "statistic": 0.07916973102997524
+      },
+      {
+        "k": 33,
+        "params": [
+          0.4784986228969199,
+          -1.2856056194490104e-09,
+          0.0020240441396396887
+        ],
+        "statistic": 0.06017630034148783
+      },
+      {
+        "k": 34,
+        "params": [
+          0.4821911789556233,
+          -4.97273645529119e-09,
+          0.001451448601413627
+        ],
+        "statistic": 0.03962799064630436
+      },
+      {
+        "k": 35,
+        "params": [
+          0.48186977562212147,
+          -1.6040388254305583e-08,
+          0.0013048899965994348
+        ],
+        "statistic": 0.06182110005139815
+      }
+    ]
+  },
+  {
+    "label": "original_only_success",
+    "query_id": 360,
+    "question": "After The Independent - Life and Style reported on Britney Spears' forced lithium intake on October 18, 2023, did The Guardian's report on October 24, 2023, regarding Britney Spears' experiences at the age of 16 maintain consistency in the narrative of her struggles with autonomy and public scrutiny?",
+    "answer": "Yes",
+    "question_type": "temporal_query",
+    "top40": [
+      {
+        "rank": 1,
+        "chunk_id": 552,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.6309571862220764
+      },
+      {
+        "rank": 2,
+        "chunk_id": 565,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.618665337562561
+      },
+      {
+        "rank": 3,
+        "chunk_id": 561,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.5813515782356262
+      },
+      {
+        "rank": 4,
+        "chunk_id": 559,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.5667440891265869
+      },
+      {
+        "rank": 5,
+        "chunk_id": 3987,
+        "doc_id": 358,
+        "title": "Britney Spears and Kevin Federline: A complete timeline of their relationship",
+        "score": 0.5604564547538757
+      },
+      {
+        "rank": 6,
+        "chunk_id": 563,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.5559576153755188
+      },
+      {
+        "rank": 7,
+        "chunk_id": 542,
+        "doc_id": 51,
+        "title": "From Justin Timberlake to Sam Asghari: A timeline of Britney Spears’ relationships",
+        "score": 0.5512272119522095
+      },
+      {
+        "rank": 8,
+        "chunk_id": 3980,
+        "doc_id": 358,
+        "title": "Britney Spears and Kevin Federline: A complete timeline of their relationship",
+        "score": 0.546898603439331
+      },
+      {
+        "rank": 9,
+        "chunk_id": 558,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.544313371181488
+      },
+      {
+        "rank": 10,
+        "chunk_id": 566,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.5442652106285095
+      },
+      {
+        "rank": 11,
+        "chunk_id": 555,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.5391596555709839
+      },
+      {
+        "rank": 12,
+        "chunk_id": 549,
+        "doc_id": 51,
+        "title": "From Justin Timberlake to Sam Asghari: A timeline of Britney Spears’ relationships",
+        "score": 0.5365411043167114
+      },
+      {
+        "rank": 13,
+        "chunk_id": 539,
+        "doc_id": 51,
+        "title": "From Justin Timberlake to Sam Asghari: A timeline of Britney Spears’ relationships",
+        "score": 0.5361752510070801
+      },
+      {
+        "rank": 14,
+        "chunk_id": 554,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.530637264251709
+      },
+      {
+        "rank": 15,
+        "chunk_id": 550,
+        "doc_id": 51,
+        "title": "From Justin Timberlake to Sam Asghari: A timeline of Britney Spears’ relationships",
+        "score": 0.5299972891807556
+      },
+      {
+        "rank": 16,
+        "chunk_id": 557,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.5284395217895508
+      },
+      {
+        "rank": 17,
+        "chunk_id": 551,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.5247440338134766
+      },
+      {
+        "rank": 18,
+        "chunk_id": 562,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.5243660807609558
+      },
+      {
+        "rank": 19,
+        "chunk_id": 541,
+        "doc_id": 51,
+        "title": "From Justin Timberlake to Sam Asghari: A timeline of Britney Spears’ relationships",
+        "score": 0.5234862565994263
+      },
+      {
+        "rank": 20,
+        "chunk_id": 3984,
+        "doc_id": 358,
+        "title": "Britney Spears and Kevin Federline: A complete timeline of their relationship",
+        "score": 0.5151991844177246
+      },
+      {
+        "rank": 21,
+        "chunk_id": 3985,
+        "doc_id": 358,
+        "title": "Britney Spears and Kevin Federline: A complete timeline of their relationship",
+        "score": 0.5136463642120361
+      },
+      {
+        "rank": 22,
+        "chunk_id": 540,
+        "doc_id": 51,
+        "title": "From Justin Timberlake to Sam Asghari: A timeline of Britney Spears’ relationships",
+        "score": 0.5062186121940613
+      },
+      {
+        "rank": 23,
+        "chunk_id": 545,
+        "doc_id": 51,
+        "title": "From Justin Timberlake to Sam Asghari: A timeline of Britney Spears’ relationships",
+        "score": 0.5016511678695679
+      },
+      {
+        "rank": 24,
+        "chunk_id": 3986,
+        "doc_id": 358,
+        "title": "Britney Spears and Kevin Federline: A complete timeline of their relationship",
+        "score": 0.4988248348236084
+      },
+      {
+        "rank": 25,
+        "chunk_id": 3983,
+        "doc_id": 358,
+        "title": "Britney Spears and Kevin Federline: A complete timeline of their relationship",
+        "score": 0.49851924180984497
+      },
+      {
+        "rank": 26,
+        "chunk_id": 556,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.49754855036735535
+      },
+      {
+        "rank": 27,
+        "chunk_id": 553,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.4941510856151581
+      },
+      {
+        "rank": 28,
+        "chunk_id": 3981,
+        "doc_id": 358,
+        "title": "Britney Spears and Kevin Federline: A complete timeline of their relationship",
+        "score": 0.48059582710266113
+      },
+      {
+        "rank": 29,
+        "chunk_id": 560,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.47950366139411926
+      },
+      {
+        "rank": 30,
+        "chunk_id": 567,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.4736121594905853
+      },
+      {
+        "rank": 31,
+        "chunk_id": 3982,
+        "doc_id": 358,
+        "title": "Britney Spears and Kevin Federline: A complete timeline of their relationship",
+        "score": 0.4653158485889435
+      },
+      {
+        "rank": 32,
+        "chunk_id": 547,
+        "doc_id": 51,
+        "title": "From Justin Timberlake to Sam Asghari: A timeline of Britney Spears’ relationships",
+        "score": 0.4286808967590332
+      },
+      {
+        "rank": 33,
+        "chunk_id": 3044,
+        "doc_id": 255,
+        "title": "Charlie Sheen is 'single dad' to twins, follows John Travolta, Liam Neeson raising kids solo",
+        "score": 0.4178471863269806
+      },
+      {
+        "rank": 34,
+        "chunk_id": 429,
+        "doc_id": 46,
+        "title": "Taylor Swift is Time’s Person of the Year",
+        "score": 0.40747636556625366
+      },
+      {
+        "rank": 35,
+        "chunk_id": 805,
+        "doc_id": 67,
+        "title": "Woman switched at birth spends holidays with birth mom after decades-long search: 'Feel at peace'",
+        "score": 0.40119507908821106
+      },
+      {
+        "rank": 36,
+        "chunk_id": 3478,
+        "doc_id": 304,
+        "title": "Meta turned a blind eye to kids on its platforms for years, unredacted lawsuit alleges",
+        "score": 0.3929104804992676
+      },
+      {
+        "rank": 37,
+        "chunk_id": 434,
+        "doc_id": 46,
+        "title": "Taylor Swift is Time’s Person of the Year",
+        "score": 0.39174753427505493
+      },
+      {
+        "rank": 38,
+        "chunk_id": 1522,
+        "doc_id": 128,
+        "title": "Young Taylor Swift fans go viral for struggling to open the star's CD: 'Making me laugh'",
+        "score": 0.3914538323879242
+      },
+      {
+        "rank": 39,
+        "chunk_id": 564,
+        "doc_id": 52,
+        "title": "‘I was being ritually tortured’: the most shocking moments in Britney Spears’ memoir",
+        "score": 0.39089545607566833
+      },
+      {
+        "rank": 40,
+        "chunk_id": 435,
+        "doc_id": 46,
+        "title": "Taylor Swift is Time’s Person of the Year",
+        "score": 0.3899538516998291
+      }
+    ],
+    "gold_fact_ranks": [
+      [
+        17
+      ],
+      [
+        7
+      ]
+    ],
+    "original_cutoff": 35,
+    "wide_cutoff": 13,
+    "original_window": {
+      "knee": 27,
+      "window_radius": 8,
+      "window_min": 19,
+      "window_max": 35
+    },
+    "required_cutoff": 17,
+    "trace": [
+      {
+        "k": 1,
+        "params": [
+          -1.0460235357402576,
+          -0.019106050569608866,
+          0.25922297567739727
+        ],
+        "statistic": 0.4461771366078796
+      },
+      {
+        "k": 2,
+        "params": [
+          -1.312965350631666,
+          -0.003325181767793289,
+          0.2556644315768414
+        ],
+        "statistic": 0.7579735084045937
+      },
+      {
+        "k": 3,
+        "params": [
+          -1.2020433017317198,
+          -0.0006453925029731082,
+          0.21328531044558133
+        ],
+        "statistic": 0.8738343071373258
+      },
+      {
+        "k": 4,
+        "params": [
+          0.7336235597929484,
+          -3.3834536663671856e-09,
+          0.0540244968123305
+        ],
+        "statistic": 0.21584611971813894
+      },
+      {
+        "k": 5,
+        "params": [
+          1.0642160420041522,
+          -7.735115464143009e-10,
+          0.04675162800927761
+        ],
+        "statistic": 0.26149453470262485
+      },
+      {
+        "k": 6,
+        "params": [
+          -1.211947437434104,
+          -0.00032602839878680665,
+          0.19584996496669993
+        ],
+        "statistic": 1.003090628783295
+      },
+      {
+        "k": 7,
+        "params": [
+          -1.311736111216176,
+          -0.00041453296164783754,
+          0.20641385617764535
+        ],
+        "statistic": 1.145511907005523
+      },
+      {
+        "k": 8,
+        "params": [
+          -1.1634947476617428,
+          -0.0005550621595821369,
+          0.18024230207580028
+        ],
+        "statistic": 0.8912225893733356
+      },
+      {
+        "k": 9,
+        "params": [
+          -1.128946595808059,
+          -0.00042037757689512563,
+          0.17468386719143908
+        ],
+        "statistic": 0.7270848050988531
+      },
+      {
+        "k": 10,
+        "params": [
+          -1.3390511007240677,
+          -0.0033088114886091887,
+          0.20422486357399977
+        ],
+        "statistic": 0.8971912449961785
+      },
+      {
+        "k": 11,
+        "params": [
+          -1.2977029966926228,
+          -0.00012611507879069927,
+          0.19039037691354155
+        ],
+        "statistic": 0.8890939321841825
+      },
+      {
+        "k": 12,
+        "params": [
+          -1.5240571682227886,
+          -0.00040030923129275096,
+          0.22345986591524003
+        ],
+        "statistic": 0.948577740177623
+      },
+      {
+        "k": 13,
+        "params": [
+          0.524188689396409,
+          -9.968893960849418e-10,
+          0.042701577337967214
+        ],
+        "statistic": 0.09562397105883073
+      },
+      {
+        "k": 14,
+        "params": [
+          -1.514884342592132,
+          -0.0006428322276028548,
+          0.2131234271991449
+        ],
+        "statistic": 0.8000152913038057
+      },
+      {
+        "k": 15,
+        "params": [
+          -1.355318743228867,
+          -0.00016520437806146116,
+          0.1879161289312593
+        ],
+        "statistic": 0.6103566208037424
+      },
+      {
+        "k": 16,
+        "params": [
+          -1.5192965518598496,
+          -0.00017698818002171506,
+          0.20505515644145272
+        ],
+        "statistic": 0.6550794665636129
+      },
+      {
+        "k": 17,
+        "params": [
+          -1.56403791713734,
+          -6.962558577132367e-05,
+          0.21033471983470092
+        ],
+        "statistic": 0.5554820419226341
+      },
+      {
+        "k": 18,
+        "params": [
+          -1.3862468578995453,
+          -0.0006930036201246894,
+          0.1860695508107473
+        ],
+        "statistic": 0.38258740933140784
+      },
+      {
+        "k": 19,
+        "params": [
+          1.2463418035699132,
+          -3.996670584513535e-09,
+          0.036174329059859706
+        ],
+        "statistic": 0.1700799652608852
+      },
+      {
+        "k": 20,
+        "params": [
+          -1.738495449851694,
+          -0.0016284278276845103,
+          0.2178698845520371
+        ],
+        "statistic": 0.40862685996126386
+      },
+      {
+        "k": 21,
+        "params": [
+          -1.960546234475333,
+          -7.079167100678836e-05,
+          0.22808122873316797
+        ],
+        "statistic": 0.4705514762114659
+      },
+      {
+        "k": 22,
+        "params": [
+          -1.6254959928907788,
+          -0.00506361533200861,
+          0.1897944262822851
+        ],
+        "statistic": 0.299580572163344
+      },
+      {
+        "k": 23,
+        "params": [
+          0.629557238613718,
+          -2.214320041500616e-09,
+          0.03945205018258474
+        ],
+        "statistic": 0.1928855839247429
+      },
+      {
+        "k": 24,
+        "params": [
+          -1.41860615629724,
+          -7.337373623013604e-06,
+          0.15402193961427268
+        ],
+        "statistic": 0.2568464845712161
+      },
+      {
+        "k": 25,
+        "params": [
+          1.3737328176169046,
+          -6.7801314174712364e-09,
+          0.04187321474045995
+        ],
+        "statistic": 0.24781606375536083
+      },
+      {
+        "k": 26,
+        "params": [
+          -1.6157827140002388,
+          -0.0007684747922100132,
+          0.16960177769242585
+        ],
+        "statistic": 0.18791322034143865
+      },
+      {
+        "k": 27,
+        "params": [
+          -2.162582169411234,
+          -0.00015883777084503293,
+          0.19636421953743471
+        ],
+        "statistic": 0.11638235161418757
+      },
+      {
+        "k": 28,
+        "params": [
+          1.1596712712551585,
+          -1.0461404657540414e-08,
+          0.044055149817172526
+        ],
+        "statistic": 0.29841067150692907
+      },
+      {
+        "k": 29,
+        "params": [
+          1.1012456877561252,
+          -1.124745566061385e-09,
+          0.048402525566273266
+        ],
+        "statistic": 0.3463866863631338
+      },
+      {
+        "k": 30,
+        "params": [
+          -1.921771631536327,
+          -0.00017693810747769424,
+          0.1451685823529173
+        ],
+        "statistic": 0.2527495101744367
+      },
+      {
+        "k": 31,
+        "params": [
+          0.30669551361450464,
+          -1.4759205557794909e-09,
+          0.025545920702258577
+        ],
+        "statistic": 0.2593867477314082
+      },
+      {
+        "k": 32,
+        "params": [
+          -1.9152942470170338,
+          -0.00023323689387422667,
+          0.05387066062253369
+        ],
+        "statistic": 0.1373467853257746
+      },
+      {
+        "k": 33,
+        "params": [
+          0.5014860199356741,
+          -5.607311231118718e-09,
+          0.010894916057560284
+        ],
+        "statistic": 0.22532546111323248
+      },
+      {
+        "k": 34,
+        "params": [
+          0.5208517987062786,
+          -2.007722897682093e-08,
+          0.007314951650021123
+        ],
+        "statistic": 0.2505189909798241
+      },
+      {
+        "k": 35,
+        "params": [
+          0.48215109359314756,
+          -7.069705622975804e-09,
+          0.001294391694466934
+        ],
+        "statistic": 0.09962457494071963
+      }
+    ]
+  },
+  {
+    "label": "more_tokens_still_missing_gold",
+    "query_id": 2,
+    "question": "Who is the figure associated with generative AI technology whose departure from OpenAI was considered shocking according to Fortune, and is also the subject of a prevailing theory suggesting a lack of full truthfulness with the board as reported by TechCrunch?",
+    "answer": "Sam Altman",
+    "question_type": "inference_query",
+    "top40": [
+      {
+        "rank": 1,
+        "chunk_id": 584,
+        "doc_id": 54,
+        "title": "How the OpenAI fiasco could bolster Meta and the ‘open AI’ movement",
+        "score": 0.7162015438079834
+      },
+      {
+        "rank": 2,
+        "chunk_id": 578,
+        "doc_id": 54,
+        "title": "How the OpenAI fiasco could bolster Meta and the ‘open AI’ movement",
+        "score": 0.7057945728302002
+      },
+      {
+        "rank": 3,
+        "chunk_id": 250,
+        "doc_id": 27,
+        "title": "How ego and fear fuelled the rise of artificial intelligence",
+        "score": 0.6896489858627319
+      },
+      {
+        "rank": 4,
+        "chunk_id": 3769,
+        "doc_id": 332,
+        "title": "OpenAI's ex-chairman accuses board of going rogue in firing Altman: 'Sam and I are shocked and saddened by what the board did'",
+        "score": 0.6697580218315125
+      },
+      {
+        "rank": 5,
+        "chunk_id": 582,
+        "doc_id": 54,
+        "title": "How the OpenAI fiasco could bolster Meta and the ‘open AI’ movement",
+        "score": 0.65345698595047
+      },
+      {
+        "rank": 6,
+        "chunk_id": 579,
+        "doc_id": 54,
+        "title": "How the OpenAI fiasco could bolster Meta and the ‘open AI’ movement",
+        "score": 0.6532880067825317
+      },
+      {
+        "rank": 7,
+        "chunk_id": 3779,
+        "doc_id": 333,
+        "title": "WTF is going on at OpenAI? We have theories",
+        "score": 0.6514462828636169
+      },
+      {
+        "rank": 8,
+        "chunk_id": 3767,
+        "doc_id": 332,
+        "title": "OpenAI's ex-chairman accuses board of going rogue in firing Altman: 'Sam and I are shocked and saddened by what the board did'",
+        "score": 0.6396030783653259
+      },
+      {
+        "rank": 9,
+        "chunk_id": 234,
+        "doc_id": 27,
+        "title": "How ego and fear fuelled the rise of artificial intelligence",
+        "score": 0.6354529857635498
+      },
+      {
+        "rank": 10,
+        "chunk_id": 235,
+        "doc_id": 27,
+        "title": "How ego and fear fuelled the rise of artificial intelligence",
+        "score": 0.6328566074371338
+      },
+      {
+        "rank": 11,
+        "chunk_id": 445,
+        "doc_id": 48,
+        "title": "ChatGPT: Everything you need to know about the AI-powered chatbot",
+        "score": 0.6196486949920654
+      },
+      {
+        "rank": 12,
+        "chunk_id": 580,
+        "doc_id": 54,
+        "title": "How the OpenAI fiasco could bolster Meta and the ‘open AI’ movement",
+        "score": 0.61753910779953
+      },
+      {
+        "rank": 13,
+        "chunk_id": 3772,
+        "doc_id": 332,
+        "title": "OpenAI's ex-chairman accuses board of going rogue in firing Altman: 'Sam and I are shocked and saddened by what the board did'",
+        "score": 0.6172653436660767
+      },
+      {
+        "rank": 14,
+        "chunk_id": 5429,
+        "doc_id": 516,
+        "title": "Sam Altman ousted as OpenAI’s CEO",
+        "score": 0.6115937829017639
+      },
+      {
+        "rank": 15,
+        "chunk_id": 3770,
+        "doc_id": 332,
+        "title": "OpenAI's ex-chairman accuses board of going rogue in firing Altman: 'Sam and I are shocked and saddened by what the board did'",
+        "score": 0.6107727289199829
+      },
+      {
+        "rank": 16,
+        "chunk_id": 3771,
+        "doc_id": 332,
+        "title": "OpenAI's ex-chairman accuses board of going rogue in firing Altman: 'Sam and I are shocked and saddened by what the board did'",
+        "score": 0.6051502227783203
+      },
+      {
+        "rank": 17,
+        "chunk_id": 3774,
+        "doc_id": 333,
+        "title": "WTF is going on at OpenAI? We have theories",
+        "score": 0.6040313839912415
+      },
+      {
+        "rank": 18,
+        "chunk_id": 5427,
+        "doc_id": 516,
+        "title": "Sam Altman ousted as OpenAI’s CEO",
+        "score": 0.6016570329666138
+      },
+      {
+        "rank": 19,
+        "chunk_id": 251,
+        "doc_id": 27,
+        "title": "How ego and fear fuelled the rise of artificial intelligence",
+        "score": 0.6005478501319885
+      },
+      {
+        "rank": 20,
+        "chunk_id": 5425,
+        "doc_id": 516,
+        "title": "Sam Altman ousted as OpenAI’s CEO",
+        "score": 0.5982802510261536
+      },
+      {
+        "rank": 21,
+        "chunk_id": 1190,
+        "doc_id": 99,
+        "title": "How OpenAI's ChatGPT has changed the world in just a year",
+        "score": 0.5968762636184692
+      },
+      {
+        "rank": 22,
+        "chunk_id": 5424,
+        "doc_id": 516,
+        "title": "Sam Altman ousted as OpenAI’s CEO",
+        "score": 0.5947549939155579
+      },
+      {
+        "rank": 23,
+        "chunk_id": 4050,
+        "doc_id": 365,
+        "title": "8 predictions for AI in 2024",
+        "score": 0.5919584035873413
+      },
+      {
+        "rank": 24,
+        "chunk_id": 248,
+        "doc_id": 27,
+        "title": "How ego and fear fuelled the rise of artificial intelligence",
+        "score": 0.589795708656311
+      },
+      {
+        "rank": 25,
+        "chunk_id": 1184,
+        "doc_id": 99,
+        "title": "How OpenAI's ChatGPT has changed the world in just a year",
+        "score": 0.5895333290100098
+      },
+      {
+        "rank": 26,
+        "chunk_id": 4527,
+        "doc_id": 415,
+        "title": "A timeline of Sam Altman’s firing from OpenAI — and the fallout",
+        "score": 0.5884860157966614
+      },
+      {
+        "rank": 27,
+        "chunk_id": 1180,
+        "doc_id": 99,
+        "title": "How OpenAI's ChatGPT has changed the world in just a year",
+        "score": 0.5873040556907654
+      },
+      {
+        "rank": 28,
+        "chunk_id": 454,
+        "doc_id": 48,
+        "title": "ChatGPT: Everything you need to know about the AI-powered chatbot",
+        "score": 0.5868739485740662
+      },
+      {
+        "rank": 29,
+        "chunk_id": 5423,
+        "doc_id": 516,
+        "title": "Sam Altman ousted as OpenAI’s CEO",
+        "score": 0.5839276909828186
+      },
+      {
+        "rank": 30,
+        "chunk_id": 412,
+        "doc_id": 43,
+        "title": "Founders, are events useful?",
+        "score": 0.5793878436088562
+      },
+      {
+        "rank": 31,
+        "chunk_id": 4520,
+        "doc_id": 415,
+        "title": "A timeline of Sam Altman’s firing from OpenAI — and the fallout",
+        "score": 0.5788569450378418
+      },
+      {
+        "rank": 32,
+        "chunk_id": 583,
+        "doc_id": 54,
+        "title": "How the OpenAI fiasco could bolster Meta and the ‘open AI’ movement",
+        "score": 0.5775550007820129
+      },
+      {
+        "rank": 33,
+        "chunk_id": 1182,
+        "doc_id": 99,
+        "title": "How OpenAI's ChatGPT has changed the world in just a year",
+        "score": 0.5765560269355774
+      },
+      {
+        "rank": 34,
+        "chunk_id": 1181,
+        "doc_id": 99,
+        "title": "How OpenAI's ChatGPT has changed the world in just a year",
+        "score": 0.5750330686569214
+      },
+      {
+        "rank": 35,
+        "chunk_id": 3155,
+        "doc_id": 268,
+        "title": "Meta and IBM form an AI Alliance, but to what end?",
+        "score": 0.5715203881263733
+      },
+      {
+        "rank": 36,
+        "chunk_id": 3777,
+        "doc_id": 333,
+        "title": "WTF is going on at OpenAI? We have theories",
+        "score": 0.5700242519378662
+      },
+      {
+        "rank": 37,
+        "chunk_id": 233,
+        "doc_id": 27,
+        "title": "How ego and fear fuelled the rise of artificial intelligence",
+        "score": 0.5690069198608398
+      },
+      {
+        "rank": 38,
+        "chunk_id": 6152,
+        "doc_id": 580,
+        "title": "Meltwater, the media monitoring startup, gets a $65M investment from Verdane",
+        "score": 0.5681709051132202
+      },
+      {
+        "rank": 39,
+        "chunk_id": 1384,
+        "doc_id": 116,
+        "title": "OpenAI hosts a dev day, TechCrunch reviews the M3 iMac and MacBook Pro, and Bumble gets a new CEO",
+        "score": 0.5654157400131226
+      },
+      {
+        "rank": 40,
+        "chunk_id": 436,
+        "doc_id": 47,
+        "title": "One year later, ChatGPT is still alive and kicking",
+        "score": 0.5653722286224365
+      }
+    ],
+    "gold_fact_ranks": [
+      [
+        13
+      ],
+      [
+        17
+      ]
+    ],
+    "original_cutoff": 8,
+    "wide_cutoff": 16,
+    "original_window": {
+      "knee": 1,
+      "window_radius": 8,
+      "window_min": 0,
+      "window_max": 9
+    },
+    "required_cutoff": 17,
+    "trace": [
+      {
+        "k": 1,
+        "params": [
+          -1.260572196473405,
+          -0.01023950587535802,
+          0.18992013928402757
+        ],
+        "statistic": 1.4484296965870989
+      },
+      {
+        "k": 2,
+        "params": [
+          -1.7524756006074824,
+          -0.0008812365264929766,
+          0.21933633029728006
+        ],
+        "statistic": 0.233978086965576
+      },
+      {
+        "k": 3,
+        "params": [
+          -1.6289983886847232,
+          -7.052138185673635e-05,
+          0.17015916815657411
+        ],
+        "statistic": 0.13902132109777082
+      },
+      {
+        "k": 4,
+        "params": [
+          -2.9085118547723945,
+          -0.0011864595758725007,
+          0.25964639265496825
+        ],
+        "statistic": 1.0871302562446166
+      },
+      {
+        "k": 5,
+        "params": [
+          1.0102011010652883,
+          -5.674070876777164e-10,
+          0.04502964556328799
+        ],
+        "statistic": 1.0975842624471424
+      },
+      {
+        "k": 6,
+        "params": [
+          -1.5140016368405966,
+          -0.0015273500167272988,
+          0.13262866943600712
+        ],
+        "statistic": 0.16004527266686083
+      },
+      {
+        "k": 7,
+        "params": [
+          -1.3150720147999593,
+          -0.0003349838553998053,
+          0.0980594410253407
+        ],
+        "statistic": 0.12901203532529248
+      },
+      {
+        "k": 8,
+        "params": [
+          -1.5966126746731206,
+          -1.2421344168296703e-05,
+          0.11191165717772589
+        ],
+        "statistic": 0.08045909598972575
+      },
+      {
+        "k": 9,
+        "params": [
+          -1.6590730245876413,
+          -0.00010519088843357252,
+          0.11213603183795048
+        ],
+        "statistic": 0.10325625488658553
+      },
+      {
+        "k": 10,
+        "params": [
+          -1.3873096432133813,
+          -2.6549881732381464e-05,
+          0.07533509810108649
+        ],
+        "statistic": 0.05611510530541081
+      },
+      {
+        "k": 11,
+        "params": [
+          -0.007727196090973207,
+          -3.7025409673257796e-10,
+          0.028079822327727474
+        ],
+        "statistic": 0.5273460213332966
+      },
+      {
+        "k": 12,
+        "params": [
+          -0.7360656776537767,
+          -2.648531677787986e-10,
+          0.040227916204686624
+        ],
+        "statistic": 0.5119890311571184
+      },
+      {
+        "k": 13,
+        "params": [
+          0.12332958631317092,
+          -1.027132789797093e-10,
+          0.02031049369540234
+        ],
+        "statistic": 0.6595663481964493
+      },
+      {
+        "k": 14,
+        "params": [
+          -1.4895331614944736,
+          -0.00017022916798762662,
+          0.06787911273240642
+        ],
+        "statistic": 0.10078747541204197
+      },
+      {
+        "k": 15,
+        "params": [
+          0.5949159829012007,
+          -5.4877095842974e-10,
+          0.018024081427382467
+        ],
+        "statistic": 0.28993844426474435
+      },
+      {
+        "k": 16,
+        "params": [
+          -1.1297056828342982,
+          -1.639999526204855e-08,
+          0.04367348604088085
+        ],
+        "statistic": 0.024943983763175727
+      },
+      {
+        "k": 17,
+        "params": [
+          0.6338419890793601,
+          -5.836370592297753e-09,
+          0.01568955744276937
+        ],
+        "statistic": 0.2837532714772629
+      },
+      {
+        "k": 18,
+        "params": [
+          0.6352071029283641,
+          -3.3153261225404797e-09,
+          0.01545254442275603
+        ],
+        "statistic": 0.299336195195698
+      },
+      {
+        "k": 19,
+        "params": [
+          -1.5778063587098003,
+          -6.883694817087256e-05,
+          0.0520310983756875
+        ],
+        "statistic": 0.20759510548363191
+      },
+      {
+        "k": 20,
+        "params": [
+          -1.3988222082675308,
+          -0.000520042360649828,
+          0.04479599060580491
+        ],
+        "statistic": 0.08566588247619204
+      },
+      {
+        "k": 21,
+        "params": [
+          -1.2230028676708935,
+          -0.00011135637474005859,
+          0.036071395379228724
+        ],
+        "statistic": 0.05017272665974647
+      },
+      {
+        "k": 22,
+        "params": [
+          -1.4658051337094629,
+          -5.201511771837854e-05,
+          0.03904639577583754
+        ],
+        "statistic": 0.17425643305641844
+      },
+      {
+        "k": 23,
+        "params": [
+          0.6799710663580605,
+          -1.0928971455617572e-08,
+          0.00904036387151176
+        ],
+        "statistic": 0.16226034740272507
+      },
+      {
+        "k": 24,
+        "params": [
+          0.34143696904231713,
+          -7.106808550130982e-09,
+          0.011090413099509349
+        ],
+        "statistic": 0.162398088413681
+      },
+      {
+        "k": 25,
+        "params": [
+          -1.2769346251731373,
+          -0.0012200639729457142,
+          0.03107273709363117
+        ],
+        "statistic": 0.03227757827396882
+      },
+      {
+        "k": 26,
+        "params": [
+          0.34485950593981224,
+          -1.6657243102098171e-09,
+          0.010855313634479242
+        ],
+        "statistic": 0.20072473066179405
+      },
+      {
+        "k": 27,
+        "params": [
+          -1.4968004853381718,
+          -1.8429188231490537e-05,
+          0.03221136967709398
+        ],
+        "statistic": 0.041461322988251365
+      },
+      {
+        "k": 28,
+        "params": [
+          -1.7700088017841535,
+          -0.0001528906804585346,
+          0.033113949549173224
+        ],
+        "statistic": 0.10413644939976255
+      },
+      {
+        "k": 29,
+        "params": [
+          0.5122229138359757,
+          -1.1846679243099052e-08,
+          0.005476178398140444
+        ],
+        "statistic": 0.08957808672484732
+      },
+      {
+        "k": 30,
+        "params": [
+          0.25073345683841985,
+          -7.649676022086525e-09,
+          0.00643995899823605
+        ],
+        "statistic": 0.09816875691347944
+      },
+      {
+        "k": 31,
+        "params": [
+          0.5120580233527211,
+          -1.0698850504104347e-08,
+          0.005413847465862703
+        ],
+        "statistic": 0.11518282326601827
+      },
+      {
+        "k": 32,
+        "params": [
+          0.5121854819028677,
+          -9.064754774500368e-10,
+          0.005501013945868924
+        ],
+        "statistic": 0.13575791290932193
+      },
+      {
+        "k": 33,
+        "params": [
+          0.597263840659734,
+          -4.691666913786402e-09,
+          0.004934699760700353
+        ],
+        "statistic": 0.16223801184869485
+      },
+      {
+        "k": 34,
+        "params": [
+          0.4903737042469817,
+          -4.6028503499304236e-09,
+          0.0026517774908613855
+        ],
+        "statistic": 0.07629886836980335
+      },
+      {
+        "k": 35,
+        "params": [
+          0.4840915778759879,
+          -1.746064464236462e-08,
+          0.001863235971441618
+        ],
+        "statistic": 0.05648233480540986
+      }
+    ]
+  },
+  {
+    "label": "both_success_fewer_chunks",
+    "query_id": 65,
+    "question": "Which company, according to articles from TechCrunch and The Age, not only invested billions to secure its position as the default search engine but is also accused of manipulating search results for ad revenue maximization and harming news publishers' revenues through anticompetitive practices?",
+    "answer": "Google",
+    "question_type": "inference_query",
+    "top40": [
+      {
+        "rank": 1,
+        "chunk_id": 2811,
+        "doc_id": 237,
+        "title": "5 things we learned so far about the Google antitrust case",
+        "score": 0.6598334312438965
+      },
+      {
+        "rank": 2,
+        "chunk_id": 285,
+        "doc_id": 32,
+        "title": "Is Google Search better than the rest? And is that fair?",
+        "score": 0.6558623909950256
+      },
+      {
+        "rank": 3,
+        "chunk_id": 289,
+        "doc_id": 33,
+        "title": "News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line",
+        "score": 0.6470665335655212
+      },
+      {
+        "rank": 4,
+        "chunk_id": 290,
+        "doc_id": 33,
+        "title": "News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line",
+        "score": 0.6398089528083801
+      },
+      {
+        "rank": 5,
+        "chunk_id": 2813,
+        "doc_id": 237,
+        "title": "5 things we learned so far about the Google antitrust case",
+        "score": 0.6156963109970093
+      },
+      {
+        "rank": 6,
+        "chunk_id": 291,
+        "doc_id": 33,
+        "title": "News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line",
+        "score": 0.6152397990226746
+      },
+      {
+        "rank": 7,
+        "chunk_id": 127,
+        "doc_id": 15,
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "score": 0.6084086894989014
+      },
+      {
+        "rank": 8,
+        "chunk_id": 2812,
+        "doc_id": 237,
+        "title": "5 things we learned so far about the Google antitrust case",
+        "score": 0.6073362827301025
+      },
+      {
+        "rank": 9,
+        "chunk_id": 1378,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.6037782430648804
+      },
+      {
+        "rank": 10,
+        "chunk_id": 1349,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.6026024222373962
+      },
+      {
+        "rank": 11,
+        "chunk_id": 129,
+        "doc_id": 15,
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "score": 0.6014364361763
+      },
+      {
+        "rank": 12,
+        "chunk_id": 294,
+        "doc_id": 33,
+        "title": "News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line",
+        "score": 0.6011789441108704
+      },
+      {
+        "rank": 13,
+        "chunk_id": 1377,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5975053310394287
+      },
+      {
+        "rank": 14,
+        "chunk_id": 293,
+        "doc_id": 33,
+        "title": "News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line",
+        "score": 0.596721351146698
+      },
+      {
+        "rank": 15,
+        "chunk_id": 292,
+        "doc_id": 33,
+        "title": "News publisher files class action antitrust suit against Google, citing AI’s harms to their bottom line",
+        "score": 0.5953613519668579
+      },
+      {
+        "rank": 16,
+        "chunk_id": 2817,
+        "doc_id": 237,
+        "title": "5 things we learned so far about the Google antitrust case",
+        "score": 0.5943822860717773
+      },
+      {
+        "rank": 17,
+        "chunk_id": 132,
+        "doc_id": 15,
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "score": 0.5935137271881104
+      },
+      {
+        "rank": 18,
+        "chunk_id": 1336,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5921024084091187
+      },
+      {
+        "rank": 19,
+        "chunk_id": 2816,
+        "doc_id": 237,
+        "title": "5 things we learned so far about the Google antitrust case",
+        "score": 0.5879493355751038
+      },
+      {
+        "rank": 20,
+        "chunk_id": 133,
+        "doc_id": 15,
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "score": 0.5851399898529053
+      },
+      {
+        "rank": 21,
+        "chunk_id": 128,
+        "doc_id": 15,
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "score": 0.581917941570282
+      },
+      {
+        "rank": 22,
+        "chunk_id": 134,
+        "doc_id": 15,
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "score": 0.5763179659843445
+      },
+      {
+        "rank": 23,
+        "chunk_id": 283,
+        "doc_id": 32,
+        "title": "Is Google Search better than the rest? And is that fair?",
+        "score": 0.571363091468811
+      },
+      {
+        "rank": 24,
+        "chunk_id": 1347,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5685775279998779
+      },
+      {
+        "rank": 25,
+        "chunk_id": 1372,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5649287700653076
+      },
+      {
+        "rank": 26,
+        "chunk_id": 1348,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5592365860939026
+      },
+      {
+        "rank": 27,
+        "chunk_id": 121,
+        "doc_id": 14,
+        "title": "Apple defends Google Search deal in court: ‘There wasn’t a valid alternative’",
+        "score": 0.5506223440170288
+      },
+      {
+        "rank": 28,
+        "chunk_id": 1344,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5486484169960022
+      },
+      {
+        "rank": 29,
+        "chunk_id": 1364,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5441412329673767
+      },
+      {
+        "rank": 30,
+        "chunk_id": 1373,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.543641984462738
+      },
+      {
+        "rank": 31,
+        "chunk_id": 1351,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5421777963638306
+      },
+      {
+        "rank": 32,
+        "chunk_id": 1353,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5409125685691833
+      },
+      {
+        "rank": 33,
+        "chunk_id": 131,
+        "doc_id": 15,
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "score": 0.535738468170166
+      },
+      {
+        "rank": 34,
+        "chunk_id": 1376,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5315326452255249
+      },
+      {
+        "rank": 35,
+        "chunk_id": 284,
+        "doc_id": 32,
+        "title": "Is Google Search better than the rest? And is that fair?",
+        "score": 0.5307215452194214
+      },
+      {
+        "rank": 36,
+        "chunk_id": 1355,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5285767316818237
+      },
+      {
+        "rank": 37,
+        "chunk_id": 130,
+        "doc_id": 15,
+        "title": "More from the US v Google trial: vertical search, pre-installs and the case of Firefox/Yahoo",
+        "score": 0.5282244086265564
+      },
+      {
+        "rank": 38,
+        "chunk_id": 1352,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5230706334114075
+      },
+      {
+        "rank": 39,
+        "chunk_id": 1368,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5222325325012207
+      },
+      {
+        "rank": 40,
+        "chunk_id": 1357,
+        "doc_id": 115,
+        "title": "The people who ruined the internet",
+        "score": 0.5161054730415344
+      }
+    ],
+    "gold_fact_ranks": [
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "original_cutoff": 33,
+    "wide_cutoff": 19,
+    "original_window": {
+      "knee": 39,
+      "window_radius": 8,
+      "window_min": 31,
+      "window_max": 40
+    },
+    "required_cutoff": 3,
+    "trace": [
+      {
+        "k": 1,
+        "params": [
+          -1.2764530174269892,
+          -8.927819179184608e-05,
+          0.17850709904533318
+        ],
+        "statistic": 0.1345135896681938
+      },
+      {
+        "k": 2,
+        "params": [
+          -1.0904676843048862,
+          -0.008808172369107997,
+          0.15241383173000345
+        ],
+        "statistic": 0.30398802053787105
+      },
+      {
+        "k": 3,
+        "params": [
+          -1.1001530796690362,
+          -0.0010850374375898017,
+          0.13728647150979226
+        ],
+        "statistic": 0.1367235159665253
+      },
+      {
+        "k": 4,
+        "params": [
+          -1.0273777370811263,
+          -0.0031266063119184317,
+          0.10552961545019124
+        ],
+        "statistic": 0.10620942022633648
+      },
+      {
+        "k": 5,
+        "params": [
+          -1.0626181270651989,
+          -0.00016228297260292393,
+          0.10551437663035192
+        ],
+        "statistic": 0.13935150127727655
+      },
+      {
+        "k": 6,
+        "params": [
+          0.8609910068881924,
+          -2.4926516291402046e-11,
+          0.033747936224158365
+        ],
+        "statistic": 0.2477217888804774
+      },
+      {
+        "k": 7,
+        "params": [
+          -1.0981663365550756,
+          -0.0005027798829517781,
+          0.1007387399988029
+        ],
+        "statistic": 0.21815016440846716
+      },
+      {
+        "k": 8,
+        "params": [
+          0.14421097719342935,
+          -2.756502182273041e-10,
+          0.035176211430599305
+        ],
+        "statistic": 0.20970000611729392
+      },
+      {
+        "k": 9,
+        "params": [
+          -1.3938885362242166,
+          -9.66166421980635e-06,
+          0.12058057318547712
+        ],
+        "statistic": 0.48988119234270017
+      },
+      {
+        "k": 10,
+        "params": [
+          -1.0533115495259597,
+          -2.5458227566189507e-05,
+          0.08990690444714847
+        ],
+        "statistic": 0.1549927727254241
+      },
+      {
+        "k": 11,
+        "params": [
+          -1.113531165221386,
+          -1.4627974164100129e-08,
+          0.09473197765797065
+        ],
+        "statistic": 0.12431221590585596
+      },
+      {
+        "k": 12,
+        "params": [
+          -1.219830228437516,
+          -3.7957773673094613e-05,
+          0.09934030941608338
+        ],
+        "statistic": 0.19665609979376636
+      },
+      {
+        "k": 13,
+        "params": [
+          0.06265534700608208,
+          -1.9046886986838956e-11,
+          0.033631713377071326
+        ],
+        "statistic": 0.3893695844957225
+      },
+      {
+        "k": 14,
+        "params": [
+          0.8654578930307621,
+          -1.1665505056863014e-08,
+          0.029177384745466668
+        ],
+        "statistic": 0.30717570114222087
+      },
+      {
+        "k": 15,
+        "params": [
+          0.7667949821124714,
+          -2.1398345084578223e-10,
+          0.03016424400721563
+        ],
+        "statistic": 0.3303488744762189
+      },
+      {
+        "k": 16,
+        "params": [
+          0.9448085758972186,
+          -3.7931918694947036e-09,
+          0.03144802820896897
+        ],
+        "statistic": 0.3762356367435623
+      },
+      {
+        "k": 17,
+        "params": [
+          -2.1699687874078153,
+          -3.192552598502405e-05,
+          0.16498025508121594
+        ],
+        "statistic": 0.6391137057084657
+      },
+      {
+        "k": 18,
+        "params": [
+          0.6169081502526852,
+          -6.386800328369409e-10,
+          0.03166727340404156
+        ],
+        "statistic": 0.37425017324095683
+      },
+      {
+        "k": 19,
+        "params": [
+          -1.2744156407335967,
+          -0.0004881066139060871,
+          0.08860071867800487
+        ],
+        "statistic": 0.03704198126292399
+      },
+      {
+        "k": 20,
+        "params": [
+          -0.1034223996947357,
+          -4.657553556521334e-10,
+          0.03434892520011169
+        ],
+        "statistic": 0.5163798956655589
+      },
+      {
+        "k": 21,
+        "params": [
+          0.8697211536701772,
+          -6.755964687750505e-09,
+          0.027731580904949517
+        ],
+        "statistic": 0.3781456857020864
+      },
+      {
+        "k": 22,
+        "params": [
+          0.004089458048110768,
+          -2.254543937088735e-09,
+          0.028740729794444798
+        ],
+        "statistic": 0.3643604895490258
+      },
+      {
+        "k": 23,
+        "params": [
+          -0.009961273762345069,
+          -4.49283481078484e-11,
+          0.027738622977497393
+        ],
+        "statistic": 0.3906800980507962
+      },
+      {
+        "k": 24,
+        "params": [
+          0.6331063022106995,
+          -5.257950476493167e-09,
+          0.02298619122382762
+        ],
+        "statistic": 0.37494546401393497
+      },
+      {
+        "k": 25,
+        "params": [
+          -1.3418921135901938,
+          -0.00010744898252018262,
+          0.058021485397597036
+        ],
+        "statistic": 0.09390350302216671
+      },
+      {
+        "k": 26,
+        "params": [
+          -1.1091798139928937,
+          -9.760795557432607e-06,
+          0.03829624300561639
+        ],
+        "statistic": 0.09233094000770875
+      },
+      {
+        "k": 27,
+        "params": [
+          0.49304929339928594,
+          -1.325769552252019e-09,
+          0.012620948480173245
+        ],
+        "statistic": 0.1525915431937541
+      },
+      {
+        "k": 28,
+        "params": [
+          0.44665271604360113,
+          -4.201817884169715e-09,
+          0.009489915806173567
+        ],
+        "statistic": 0.11487449568347106
+      },
+      {
+        "k": 29,
+        "params": [
+          -1.271381574571601,
+          -7.400193532744955e-05,
+          0.035103497945956685
+        ],
+        "statistic": 0.1605419601402808
+      },
+      {
+        "k": 30,
+        "params": [
+          0.34380920778226864,
+          -7.218533168620894e-11,
+          0.010944655548367927
+        ],
+        "statistic": 0.14057301364375904
+      },
+      {
+        "k": 31,
+        "params": [
+          -1.201352445222489,
+          -0.00020141507996941546,
+          0.030044035369834854
+        ],
+        "statistic": 0.07242890548332946
+      },
+      {
+        "k": 32,
+        "params": [
+          0.5208958819167608,
+          -1.4390008769068595e-08,
+          0.00731385020520635
+        ],
+        "statistic": 0.1100120849942484
+      },
+      {
+        "k": 33,
+        "params": [
+          0.48419639455034463,
+          -3.222837657775943e-08,
+          0.004155268775300977
+        ],
+        "statistic": 0.04458905140376651
+      },
+      {
+        "k": 34,
+        "params": [
+          0.4116127548509724,
+          -1.0019734596668134e-09,
+          0.004583674423189124
+        ],
+        "statistic": 0.05198941399429905
+      },
+      {
+        "k": 35,
+        "params": [
+          0.4787995601752322,
+          -6.332383264330706e-10,
+          0.003297817964227172
+        ],
+        "statistic": 0.11205993654521651
+      }
+    ]
+  }
+]

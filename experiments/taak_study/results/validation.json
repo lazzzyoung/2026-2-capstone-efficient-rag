@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "queries": 2189,
+  "paired_rows": 4378,
+  "independently_recomputed_CvM_statistics": 76615,
+  "checks": [
+    "frozen input/protocol/selector hashes",
+    "all original-window decisions reconstructed and matched",
+    "all widened-window minima independently selected",
+    "every valid CvM statistic recomputed from saved params",
+    "every source-specific gold evidence result recomputed",
+    "token lookup checked against exact shared prompt cache",
+    "aggregate metrics checked"
+  ],
+  "source_hashes": {
+    "run_study.py": "ce9458e8f47fb115399becf95f2f86b1b7d9949dcb3144c1020a7b1b106c8204",
+    "protocol.py": "b2f3706f83776e1f20e27c8b843b2d2f9692551d6ebad4c027d8d2167e7f0552",
+    "validate.py": "38bad2821c01c93cc9a5db49476365b59c66e58cbba9ceca28e23765f8eb691f",
+    "plots.py": "76d3c117cf3a1d509f1d8d0f957a770f9caa2bc1362b0fc3658472c928cde0f2",
+    "test_variant.py": "ba528cbb46ad241cb153f17c62ea1a260ed3a1b398602358c476e81c04acb476",
+    "variant.py": "6d1176f4978911598d88e7afc48ab4c493fe53b71c23f214b88496016cf53812",
+    "analyze.py": "3957b6f30ff2eaa0e192bc170ea9aea7bcc018c355c564651a62f28bd3fcfa7b"
+  }
+}

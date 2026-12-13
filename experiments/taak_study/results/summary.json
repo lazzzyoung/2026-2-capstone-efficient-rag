@@ -1,0 +1,222 @@
+{
+  "n": 2189,
+  "methods": {
+    "taak_official": {
+      "chunks": 9.966651439013248,
+      "prompt_tokens": 2904.666971219735,
+      "all_evidence": 0.11740520785746916,
+      "fact_recall": 0.3573930257347343,
+      "top40_all_evidence": 0.3969849246231156,
+      "all_evidence_count": 257,
+      "all_evidence_given_top40": 0.2957422324510932,
+      "selection_failures": 612,
+      "cutoff_histogram": {
+        "1": 106,
+        "2": 157,
+        "3": 161,
+        "4": 190,
+        "5": 213,
+        "6": 221,
+        "7": 224,
+        "8": 241,
+        "9": 259,
+        "10": 42,
+        "11": 7,
+        "12": 4,
+        "13": 3,
+        "14": 3,
+        "15": 1,
+        "16": 2,
+        "18": 3,
+        "19": 3,
+        "20": 1,
+        "21": 2,
+        "22": 3,
+        "23": 4,
+        "25": 3,
+        "26": 9,
+        "27": 12,
+        "28": 13,
+        "29": 16,
+        "30": 21,
+        "31": 37,
+        "32": 42,
+        "33": 49,
+        "34": 62,
+        "35": 75
+      },
+      "cutoff_le9_count": 1772,
+      "timing_mean_ms": 157.31610672082752,
+      "timing_median_ms": 176.1630829423666,
+      "timing_p95_ms": 221.90522265154868
+    },
+    "taak_wide": {
+      "chunks": 20.079488350845136,
+      "prompt_tokens": 5769.213796253997,
+      "all_evidence": 0.24120603015075376,
+      "fact_recall": 0.5031216689508147,
+      "top40_all_evidence": 0.3969849246231156,
+      "all_evidence_count": 528,
+      "all_evidence_given_top40": 0.6075949367088608,
+      "selection_failures": 341,
+      "cutoff_histogram": {
+        "1": 35,
+        "2": 43,
+        "3": 49,
+        "4": 43,
+        "5": 62,
+        "6": 67,
+        "7": 65,
+        "8": 60,
+        "9": 52,
+        "10": 60,
+        "11": 57,
+        "12": 45,
+        "13": 65,
+        "14": 64,
+        "15": 54,
+        "16": 64,
+        "17": 47,
+        "18": 43,
+        "19": 52,
+        "20": 59,
+        "21": 53,
+        "22": 50,
+        "23": 54,
+        "24": 53,
+        "25": 52,
+        "26": 56,
+        "27": 60,
+        "28": 78,
+        "29": 70,
+        "30": 74,
+        "31": 73,
+        "32": 85,
+        "33": 86,
+        "34": 107,
+        "35": 152
+      },
+      "cutoff_le9_count": 476,
+      "timing_mean_ms": 554.5089075603755,
+      "timing_median_ms": 560.1539795752615,
+      "timing_p95_ms": 638.4920541197062
+    }
+  },
+  "paired_ci95": {
+    "all_evidence": [
+      0.10872544540886249,
+      0.13933302878026496
+    ],
+    "fact_recall": [
+      0.13362265874828688,
+      0.1581772498857926
+    ],
+    "prompt_tokens": [
+      2706.6423252626773,
+      3025.2041685701233
+    ],
+    "conditional_all_evidence": [
+      0.2766655446756426,
+      0.34807256235827666
+    ],
+    "wide_minus_cheaper_fixed": [
+      -0.0109639104613979,
+      0.01507537688442211
+    ],
+    "wide_minus_interpolated_fixed": [
+      -0.011488286001620333,
+      0.014551001344199677
+    ]
+  },
+  "prompt_token_change_relative": 0.9861876949808723,
+  "latency_ratio": 3.524806957906762,
+  "pair_counts": {
+    "wide_only_success": 300,
+    "original_only_success": 29,
+    "both_success": 228,
+    "both_failure": 1632
+  },
+  "mechanism": {
+    "original_window_can_retain_all": 377,
+    "expanded_window_can_retain_all": 793,
+    "top40_can_retain_all": 869,
+    "newly_reachable_questions": 416,
+    "newly_reachable_recovered": 213,
+    "newly_reachable_not_recovered": 203,
+    "wide_outside_original_window": 1574,
+    "knee1_questions": 1531,
+    "knee1_wide_cutoff_gt9": 1170,
+    "invalid_fit_candidates": 0,
+    "full_fit_candidates": 76615,
+    "original_mean_fit_candidates": 9.08588396528095,
+    "wide_mean_fit_candidates": 35
+  },
+  "fixed_reference": {
+    "lower": {
+      "k": 20,
+      "prompt_tokens": 5745.843764275925,
+      "all_evidence": 0.23892188213796253,
+      "all_evidence_count": 523,
+      "fact_recall": 0.5308359981726816
+    },
+    "upper": {
+      "k": 21,
+      "prompt_tokens": 6030.879396984925,
+      "all_evidence": 0.24714481498401097,
+      "all_evidence_count": 541,
+      "fact_recall": 0.5395538297548349
+    },
+    "weight": 0.0819898612533507,
+    "interpolated_all_evidence": 0.23959607926110565,
+    "wide_minus_cheaper": 0.002284148012791226
+  },
+  "decisions": {
+    "recovery_observed": true,
+    "retention_gain_clear_in_sample": true,
+    "efficiency_advantage_over_cheaper_fixed": false
+  },
+  "by_question_type": {
+    "comparison_query": {
+      "taak_official": {
+        "n": 811,
+        "all_evidence": 0.16029593094944514,
+        "prompt_tokens": 2747.3057953144266,
+        "chunks": 9.393341553637484
+      },
+      "taak_wide": {
+        "n": 811,
+        "all_evidence": 0.35018495684340323,
+        "prompt_tokens": 5863.583230579531,
+        "chunks": 20.38964241676942
+      }
+    },
+    "inference_query": {
+      "taak_official": {
+        "n": 804,
+        "all_evidence": 0.048507462686567165,
+        "prompt_tokens": 2840.8271144278606,
+        "chunks": 9.689054726368159
+      },
+      "taak_wide": {
+        "n": 804,
+        "all_evidence": 0.08955223880597014,
+        "prompt_tokens": 5683.43407960199,
+        "chunks": 19.665422885572138
+      }
+    },
+    "temporal_query": {
+      "taak_official": {
+        "n": 574,
+        "all_evidence": 0.15331010452961671,
+        "prompt_tokens": 3216.4216027874563,
+        "chunks": 11.165505226480835
+      },
+      "taak_wide": {
+        "n": 574,
+        "all_evidence": 0.29965156794425085,
+        "prompt_tokens": 5756.031358885018,
+        "chunks": 20.221254355400696
+      }
+    }
+  }
+}
