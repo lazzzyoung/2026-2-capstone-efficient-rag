@@ -1,0 +1,10 @@
+{
+  "historical_parity_rows": 12,
+  "checks": [
+    "dedup",
+    "penalty",
+    "token cap",
+    "input not mutated"
+  ],
+  "status": "passed"
+}

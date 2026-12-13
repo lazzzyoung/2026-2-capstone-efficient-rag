@@ -1,0 +1,18 @@
+{
+  "counts": [
+    2,
+    4,
+    8,
+    16,
+    32,
+    53,
+    64,
+    108,
+    128
+  ],
+  "token_cap": null,
+  "change": "exact doc_id + text duplicate removal only; refill to the same sentence count",
+  "dataset": "same frozen MultiHop-RAG 2189 Top-40",
+  "metrics": "same prompt tokens and source-specific contiguous gold-fact matching",
+  "representative_rule": "Among tested configurations within ±5% of Top-20 mean tokens, highest all-evidence retention; ties lower tokens. Descriptive selection on analyzed data, not held-out model selection."
+}
