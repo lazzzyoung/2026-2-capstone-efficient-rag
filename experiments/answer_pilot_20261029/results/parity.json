@@ -1,0 +1,14 @@
+[
+  {
+    "query_id": 0,
+    "ranking_parity": true,
+    "selection_parity": true,
+    "candidate_sentences": 417
+  },
+  {
+    "query_id": 922,
+    "ranking_parity": true,
+    "selection_parity": true,
+    "candidate_sentences": 421
+  }
+]

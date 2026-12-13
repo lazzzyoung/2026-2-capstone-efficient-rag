@@ -1,0 +1,15 @@
+{
+  "completed_requests": 14,
+  "distinct_questions": 2,
+  "generation_evaluation_split_overlap": false,
+  "all_input_token_counts_match": true,
+  "all_requests_uncached": true,
+  "all_outputs_complete": true,
+  "metric_tests": "exact match, yes/no mismatch, unknown, partial token overlap passed",
+  "code_sha256": {
+    "experiments/answer_pilot_20261029/run.py": "8ea0535ae7058e367199fe2dba7cc6f672759dd97a8c528d0dfdf2aa1434df64",
+    "experiments/answer_pilot_20261029/tokenizer_local.py": "04d47833083ff657a9788a0b00b14b9574e9ef9680333c40a0261c40540f9464",
+    "experiments/answer_pilot_20261029/prepare.py": "bc0c43f8d52df2662d4b298769a574f2d6907924fbc86f6549430557e741b0e9",
+    "experiments/answer_pilot_20261029/analyze.py": "a29eed3a57adacd44d833540520dd305ae90ac7b226e79141967b793eced9af9"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "version": {
+    "version": "0.33.3"
+  },
+  "model_tag": {
+    "name": "llama3.2:latest",
+    "model": "llama3.2:latest",
+    "modified_at": "2026-09-06T19:22:48.873722666+09:00",
+    "size": 2019393189,
+    "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "llama",
+      "families": [
+        "llama"
+      ],
+      "parameter_size": "3.2B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 131072,
+      "embedding_length": 3072
+    },
+    "capabilities": [
+      "completion",
+      "tools"
+    ]
+  },
+  "started_at": "2026-10-29T11:08:16.169631+09:00",
+  "context": 16384,
+  "options": {
+    "num_ctx": 16384,
+    "num_predict": 64,
+    "temperature": 0,
+    "seed": 20261029
+  },
+  "protocol_sha256": "6c25dd59171b39b4fe0fb33a384c4b6784ebe35cc8cffa25c4f3c724a00617c2",
+  "requests_sha256": "efbd2c809f9df1fef4bfb5ac7604d989a274cdd2ef591a46c98ce64ba2287ee1"
+}

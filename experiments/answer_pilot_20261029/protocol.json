@@ -1,0 +1,107 @@
+{
+  "study": "Two development questions: execution smoke test, not comparative efficacy study",
+  "query_ids": [
+    0,
+    922
+  ],
+  "evaluation_ids_reserved": [
+    57,
+    93,
+    190,
+    271,
+    328,
+    582,
+    606,
+    670,
+    735,
+    861,
+    952,
+    1087,
+    1178,
+    1343,
+    1461,
+    1516,
+    1522,
+    1598,
+    1646,
+    1722,
+    1901,
+    2451,
+    2488,
+    2537
+  ],
+  "model": "llama3.2:latest",
+  "model_blob_digest": "sha256:dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff",
+  "model_details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+      "llama"
+    ],
+    "parameter_size": "3.2B",
+    "quantization_level": "Q4_K_M"
+  },
+  "automatic_bos_tokens": 1,
+  "num_ctx": 16384,
+  "num_predict": 64,
+  "temperature": 0,
+  "seed": 20261029,
+  "threads_preprocessing": 4,
+  "preprocessing_repeats": 3,
+  "generation_repeats": 1,
+  "generation_policy": "fresh Ollama model load per request to avoid prefix cache; report load separately; no paid APIs",
+  "instruction_source": "experiments/car/run.py prompt(); fixed explicit Llama3 user/assistant template",
+  "fixed_controls": [
+    5,
+    10,
+    20,
+    40
+  ],
+  "recomp_methods": [
+    "recomp_budget5746",
+    "dedup_budget5746"
+  ],
+  "budget_unit": "historical o200k_base full prompt tokens; NOT Llama token budget",
+  "adaptive_count_control": "Sentence outputs cannot be treated as chunk counts. Use actual Llama-input-token fixed-prefix brackets and retain Top1..40 trend.",
+  "data_load_seconds": 1.0213559159892611,
+  "platform": "macOS-15.3.1-arm64-arm-64bit-Mach-O",
+  "timing_scope": "cache-enabled online candidate assembly, RECOMP query encoding, sentence scoring/sorting, selection with trial prompt tokenization, final prompt formatting; excludes frozen retrieval, offline sentence splitting and sentence vectors; measured independently of generation",
+  "offline_cost_source": "experiments/recomp/cache/manifest.json; historical time not current-run time",
+  "answer_scoring": "normalized exact match and token overlap F1 from car/generate.py; yes/no/noanswer mismatch receives F1=0; unknown preserved as unknown",
+  "limitations": [
+    "Only 2 development questions, not population quality estimates.",
+    "Runtime components are measured separately; their sum is not live retrieval-to-answer latency.",
+    "Actual LLM tokens differ from prior o200k estimates.",
+    "No new deduplication rule or article-diversity rule tested."
+  ],
+  "recomp_model_load_seconds": 0.24942999999620952,
+  "fixed_controls_actual": [
+    5,
+    10,
+    19,
+    20,
+    40
+  ],
+  "token_brackets": {
+    "recomp_budget5746": {
+      "mean_llama_input_tokens": 5757,
+      "lower_k": 19,
+      "upper_k": 20
+    },
+    "dedup_budget5746": {
+      "mean_llama_input_tokens": 5791,
+      "lower_k": 19,
+      "upper_k": 20
+    }
+  },
+  "requests": 14,
+  "max_prompt_tokens": 11698,
+  "provenance": {
+    "experiments/car/results/multihop_top40/retrievals.jsonl": "95f350d1c8615215d19d4dc124ac2245d15c7074f9b98d961cd6ef019cf1bc6c",
+    "experiments/recomp/results/rankings.jsonl": "109b803831fdf086232e282a677798a0b623028cbabf4260cbf2ac2276199d20",
+    "experiments/recomp_study/results/details.jsonl": "bdb14434fa2a26b5242f7a1b64cb583067e646be7c97bed986bd45242c6ecc82",
+    "experiments/answer_pilot_20261029/prepare.py": "bc0c43f8d52df2662d4b298769a574f2d6907924fbc86f6549430557e741b0e9",
+    "experiments/answer_pilot_20261029/tokenizer_local.py": "04d47833083ff657a9788a0b00b14b9574e9ef9680333c40a0261c40540f9464"
+  }
+}

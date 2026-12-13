@@ -1,0 +1,1 @@
+{"model":"llama3.2:latest","created_at":"2026-10-29T02:09:11.247186Z","response":"OK","done":true,"done_reason":"length","total_duration":119028292,"load_duration":8569167,"prompt_eval_count":15,"prompt_eval_cached_count":14,"prompt_eval_duration":102614000,"eval_count":1,"eval_duration":1000}
