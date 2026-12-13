@@ -1,0 +1,7 @@
+{
+  "model_load_seconds": 0.4002896249294281,
+  "threads": 4,
+  "blas_threads": 1,
+  "retrieval_seconds": null,
+  "offline_sentence_embedding_seconds": null
+}

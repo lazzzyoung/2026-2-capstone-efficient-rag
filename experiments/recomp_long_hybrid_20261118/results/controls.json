@@ -1,0 +1,28 @@
+{
+  "fixed_k": [
+    5,
+    10,
+    17,
+    18,
+    19,
+    20,
+    40
+  ],
+  "comparators": {
+    "A": {
+      "mean_tokens": 5788.9,
+      "lower_k": 19,
+      "upper_k": 20
+    },
+    "L": {
+      "mean_tokens": 5220.966666666666,
+      "lower_k": 17,
+      "upper_k": 18
+    },
+    "H": {
+      "mean_tokens": 5284.633333333333,
+      "lower_k": 18,
+      "upper_k": 19
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "model_load_seconds": 0.8042914579855278,
+  "device": "cpu",
+  "threads": 4,
+  "blas_threads": 1,
+  "native_timing": true,
+  "tracing": "A second output-matched run reconstructs source masks; excluded from online serving time.",
+  "compressor": "GPT-2 substitute, not original paper model"
+}

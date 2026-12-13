@@ -1,0 +1,21 @@
+{
+  "experiments/recomp_long_hybrid_20261118/test_support.py": "8ce344966a8bbc38d55889fe3c79296dca172be3c83ee485261bcc1a70db23d3",
+  "experiments/recomp_long_hybrid_20261118/support.py": "8a16ff3ca99aab28b31adb85237ac75c421bf4fe4f3fba572fbee58629d3e9be",
+  "experiments/recomp_long_hybrid_20261118/protocol.py": "618de595b0fc57e31bde416a2eabf0bf8e0af533b5fe1596ee37441de5c40124",
+  "experiments/recomp_long_hybrid_20261118/assemble.py": "8c4a4e971338637472b8e6026cc7057b1e6efa4dc9bdb45e37c23eb4612136d4",
+  "experiments/recomp_long_hybrid_20261118/answers.py": "e6ceb5f8c971c629fc256d735ea002127c52b1c93bd619346e8135e9a1b2e9b9",
+  "experiments/recomp_long_hybrid_20261118/launch.py": "08934221ab70ab189c26ade55e03f78ff645e2fc068219d5a48a676b1ad59da1",
+  "experiments/recomp_long_hybrid_20261118/pipeline.py": "f5dd4f9bed5aeeb60f26ae43f5d0c6de72edf2c1fbb14fa68afa06cb48fa6dd2",
+  "experiments/recomp_long_hybrid_20261118/compress.py": "c5c5dc14bd4fa6e9f37f6f69d9d917294ead2ba52ff3a5f39ec667155ea20d4f",
+  "experiments/recomp_long_hybrid_20261118/hc.py": "a44db2eeb29ab8c990fdae83c6d6b51d8313f87103ed07c4a844bb7a55a07a7a",
+  "experiments/recomp_long_hybrid_20261118/report.py": "6640fff325dc0b619e1fedee8770ec96462d019ec0fa15f59e8e2f9c32a5044d",
+  "experiments/recomp_long_hybrid_20261118/prepare.py": "d5a6a9e4d0e1817bca98e36ade3f797cab5ec077b9e7fa4010f5bed24ba784b3",
+  "experiments/recomp_long_hybrid_20261118/protocol.json": "53f523b91fb88a90e3da6bd7493f17df6aeb69cdae1dfdf51e880224f3cccc71",
+  "experiments/recomp_aspects_20261118/common.py": "be4a1226f6a5f75ba59fe68fd831fdbacd668ed47a3a0f3e22b787ea0574c6f8",
+  "experiments/recomp_aspects_20261118/study.py": "ce2611905efe5445a3ca059dd232d92ab00e35950ca3c23679266e27e1be72ac",
+  "experiments/recomp_aspects_20261118/report.py": "0ac56bab08eebf7a69e6d5a8605af3a20516e8f6b1e65ac526e511e075a2a089",
+  "experiments/recomp_aspects_20261118/protocol.json": "23aec680baa9be224064c680ea98c43fe8e957356ef4f3190619009450fe92a2",
+  "experiments/longllmlingua_study/common.py": "6117bb8806d215a760b0233145dc3fa0c2d30ebab72e18f111c52ee6e8be65f6",
+  "experiments/longllmlingua_study/traced.py": "1675f468f5050e95368359296480af1739547eb30e6fbac6398a52d6549cef2c",
+  "experiments/answer_pilot_20261029/tokenizer_local.py": "04d47833083ff657a9788a0b00b14b9574e9ef9680333c40a0261c40540f9464"
+}
