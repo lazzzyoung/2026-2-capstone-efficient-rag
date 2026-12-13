@@ -1,0 +1,277 @@
+[
+  {
+    "query_id": 2508,
+    "question": "Do both articles from Sporting News agree that Sportsbooks adjust the NBA Rookie of the Year betting lines and other sports betting lines in response to gathered information and legitimate events like injuries or roster changes?",
+    "answer": "Yes",
+    "top40_kept": [
+      true,
+      true
+    ],
+    "gold_evidence": [
+      {
+        "title": "NBA Rookie of the Year Odds - Wembanyama the early favorite",
+        "author": "Sam Eggleston",
+        "url": "https://www.sportingnews.com/us/betting/news/nba-roty-odds/7af3a635d324b28ff4c554fd",
+        "source": "Sporting News",
+        "category": "sports",
+        "published_at": "2023-10-04T22:54:23+00:00",
+        "fact": "But sportsbooks are also gathering this information, and they begin to tighten the NBA Rookie of the Year lines in response."
+      },
+      {
+        "title": "Line Shopping in Sports Betting - How to Find the Best Odds",
+        "author": "Martin Derbyshire",
+        "url": "https://www.sportingnews.com/us/betting/news/line-shopping/0f917db9336b2772ba044571",
+        "source": "Sporting News",
+        "category": "sports",
+        "published_at": "2023-11-06T22:21:05+00:00",
+        "fact": "Every sportsbook jumps on board when a line moves or odds change for a legitimate reason, like an injury or roster move."
+      }
+    ],
+    "sentences": [
+      {
+        "sid": 7595,
+        "chunk_id": 724,
+        "doc_id": 60,
+        "title": "Line Shopping in Sports Betting - How to Find the Best Odds",
+        "text": "Every sportsbook jumps on board when a line moves or odds change for a legitimate reason, like an injury or roster move.",
+        "start": 1063,
+        "end": 1184,
+        "text_id": 7077,
+        "sentence_rank": 1,
+        "url": "https://www.sportingnews.com/us/betting/news/line-shopping/0f917db9336b2772ba044571",
+        "source": "Sporting News"
+      },
+      {
+        "sid": 7597,
+        "chunk_id": 725,
+        "doc_id": 60,
+        "title": "Line Shopping in Sports Betting - How to Find the Best Odds",
+        "text": "Every sportsbook jumps on board when a line moves or odds change for a legitimate reason, like an injury or roster move.",
+        "start": 1,
+        "end": 122,
+        "text_id": 7077,
+        "sentence_rank": 2,
+        "url": "https://www.sportingnews.com/us/betting/news/line-shopping/0f917db9336b2772ba044571",
+        "source": "Sporting News"
+      },
+      {
+        "sid": 7905,
+        "chunk_id": 747,
+        "doc_id": 62,
+        "title": "NBA Rookie of the Year Odds - Wembanyama the early favorite",
+        "text": "But sportsbooks are also gathering this information, and they begin to tighten the NBA Rookie of the Year lines in response.",
+        "start": 308,
+        "end": 434,
+        "text_id": 7360,
+        "sentence_rank": 3,
+        "url": "https://www.sportingnews.com/us/betting/news/nba-roty-odds/7af3a635d324b28ff4c554fd",
+        "source": "Sporting News"
+      }
+    ],
+    "selection_count": 2,
+    "baseline": {
+      "sids": [
+        7595,
+        7597
+      ],
+      "kept": [
+        false,
+        true
+      ]
+    },
+    "existing_exact_dedup": {
+      "sids": [
+        7595,
+        7905
+      ],
+      "kept": [
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "query_id": 1266,
+    "question": "Did Polygon recommend Nintendo Switch games before The Verge suggested a GameStop gift card as a last-minute gift option, which could be used to purchase such games?",
+    "answer": "Yes",
+    "top40_kept": [
+      true,
+      true
+    ],
+    "gold_evidence": [
+      {
+        "title": "Here are over 40 last-minute gifts you can still nab before Christmas",
+        "author": "Sheena Vasani",
+        "url": "https://www.theverge.com/23642026/best-digital-gift-ideas-online-cards-subscriptions",
+        "source": "The Verge",
+        "category": "technology",
+        "published_at": "2023-12-24T19:15:58+00:00",
+        "fact": "Alternatively, you could buy a gift card to a store like GameStop (Amazon, GameStop), which is useful if you don’t know which console your giftee prefers or want to give them the option of buying accessories and games."
+      },
+      {
+        "title": "6 games to play first on your new Nintendo Switch",
+        "author": "Nicole Clark",
+        "url": "https://www.polygon.com/what-to-play/24007353/nintendo-switch-best-games-to-play-first",
+        "source": "Polygon",
+        "category": "entertainment",
+        "published_at": "2023-12-24T15:00:00+00:00",
+        "fact": "Luckily, we’ve got six recommendations, ranging from modern Nintendo classics (that you can’t play on any non-Nintendo console) to indie games that are perfect for the Switch."
+      }
+    ],
+    "sentences": [
+      {
+        "sid": 31691,
+        "chunk_id": 3368,
+        "doc_id": 292,
+        "title": "6 games to play first on your new Nintendo Switch",
+        "text": "In a sea of truly excellent Mario games, Super Mario Odyssey stands out as the choice for the Switch.",
+        "start": 61,
+        "end": 163,
+        "text_id": 29141,
+        "sentence_rank": 4,
+        "url": "https://www.polygon.com/what-to-play/24007353/nintendo-switch-best-games-to-play-first",
+        "source": "Polygon"
+      },
+      {
+        "sid": 31688,
+        "chunk_id": 3367,
+        "doc_id": 292,
+        "title": "6 games to play first on your new Nintendo Switch",
+        "text": "In a sea of truly excellent Mario games, Super Mario Odyssey stands out as the choice for the Switch",
+        "start": 1145,
+        "end": 1245,
+        "text_id": 29139,
+        "sentence_rank": 10,
+        "url": "https://www.polygon.com/what-to-play/24007353/nintendo-switch-best-games-to-play-first",
+        "source": "Polygon"
+      }
+    ],
+    "selection_count": 16,
+    "baseline": {
+      "sids": [
+        36990,
+        31585,
+        58713,
+        31691,
+        25816,
+        58716,
+        31667,
+        23368,
+        36991,
+        31688,
+        31579,
+        31582,
+        33343,
+        24543,
+        31561,
+        24697
+      ],
+      "kept": [
+        true,
+        true
+      ]
+    },
+    "existing_exact_dedup": {
+      "sids": [
+        36990,
+        31585,
+        58713,
+        31691,
+        25816,
+        58716,
+        31667,
+        23368,
+        36991,
+        31688,
+        31579,
+        33343,
+        24543,
+        31561,
+        24697,
+        36987
+      ],
+      "kept": [
+        true,
+        true
+      ]
+    }
+  },
+  {
+    "query_id": 454,
+    "question": "Does 'The Verge' article on Prime Big Deal Days indicate that there are no gaming deals for the same range of gaming platforms as 'Polygon' staff play games on, including PlayStation 5, PS4, Xbox Series X / S, Nintendo Switch, and PC?",
+    "answer": "no",
+    "top40_kept": [
+      true,
+      false
+    ],
+    "gold_evidence": [
+      {
+        "title": "The best October Prime Day gaming deals",
+        "author": "Antonio G. Di Benedetto",
+        "url": "https://www.theverge.com/23909229/amazon-october-prime-day-best-gaming-game-deals-2023",
+        "source": "The Verge",
+        "category": "technology",
+        "published_at": "2023-10-10T12:30:00+00:00",
+        "fact": "Here, we’ll go over all the best gaming deals we can scrounge up during Prime Big Deal Days across PlayStation 5, PS4, Xbox Series X / S, Nintendo Switch, and PC."
+      },
+      {
+        "title": "The best controllers for PC gaming",
+        "author": "Cameron Faulkner",
+        "url": "https://www.polygon.com/what-to-buy/23658092/best-controllers-pc-gaming",
+        "source": "Polygon",
+        "category": "entertainment",
+        "published_at": "2023-11-17T13:15:48+00:00",
+        "fact": "At Polygon, we play games on a lot of consoles and platforms — both new and old."
+      }
+    ],
+    "sentences": [
+      {
+        "sid": 25881,
+        "chunk_id": 2798,
+        "doc_id": 235,
+        "title": "The best October Prime Day gaming deals",
+        "text": "Verge Deals / Sign up for Verge Deals to get deals on products we've tested sent to your inbox daily.",
+        "start": 638,
+        "end": 740,
+        "text_id": 10153,
+        "sentence_rank": 1,
+        "url": "https://www.theverge.com/23909229/amazon-october-prime-day-best-gaming-game-deals-2023",
+        "source": "The Verge"
+      },
+      {
+        "sid": 56951,
+        "chunk_id": 6186,
+        "doc_id": 584,
+        "title": "The best anti-Prime Big Deal Day deals",
+        "text": "Verge Deals / Sign up for Verge Deals to get deals on products we've tested sent to your inbox daily.",
+        "start": 71,
+        "end": 173,
+        "text_id": 10153,
+        "sentence_rank": 2,
+        "url": "https://www.theverge.com/23905156/best-deals-anti-october-prime-day-walmart-best-buy-target-tech-2023",
+        "source": "The Verge"
+      }
+    ],
+    "selection_count": 2,
+    "baseline": {
+      "sids": [
+        25881,
+        56951
+      ],
+      "kept": [
+        false,
+        false
+      ]
+    },
+    "existing_exact_dedup": {
+      "sids": [
+        25881,
+        56951
+      ],
+      "kept": [
+        false,
+        false
+      ]
+    }
+  }
+]

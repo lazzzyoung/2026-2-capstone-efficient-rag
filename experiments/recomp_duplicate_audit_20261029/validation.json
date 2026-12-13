@@ -1,0 +1,64 @@
+{
+  "scope": "Frozen RECOMP sentence-ranking audit. No new inference, answer generation, or modification evaluation.",
+  "inputs": [
+    {
+      "path": "experiments/recomp/cache/sentences.jsonl",
+      "sha256": "2bf4991f6727dad6e0946229f9b3076c6b13025b5cf684b40151f67f535463bb"
+    },
+    {
+      "path": "experiments/recomp/cache/chunks.json",
+      "sha256": "495c4276ec8b50a55365b2dbb6f6ae26d12c2f8ca654ec02a9f4bf9ba016dbdb"
+    },
+    {
+      "path": "experiments/car/multihop_data/corpus.json",
+      "sha256": "20b61b5ab84de84a927420c5d265b7ec8d859ae49980699958a787ade9e4d28f"
+    },
+    {
+      "path": "experiments/recomp/results/rankings.jsonl",
+      "sha256": "109b803831fdf086232e282a677798a0b623028cbabf4260cbf2ac2276199d20"
+    },
+    {
+      "path": "experiments/recomp/results/details.jsonl",
+      "sha256": "d92cba6cbb6b89b262aec8f36c631bed569551c7d4f047826f3c1acb28b7a8a2"
+    },
+    {
+      "path": "experiments/recomp_study/results/details.jsonl",
+      "sha256": "bdb14434fa2a26b5242f7a1b64cb583067e646be7c97bed986bd45242c6ecc82"
+    },
+    {
+      "path": "experiments/recomp_study/variant.py",
+      "sha256": "3633804d2f443529f68d2a9562def3c07cde3a374ab414395208a932d774e474"
+    }
+  ],
+  "case_checks": [
+    {
+      "query_id": 2508,
+      "saved_selection_parity": true,
+      "sentence_chunk_membership": true,
+      "article_title_match": true
+    },
+    {
+      "query_id": 1266,
+      "saved_selection_parity": true,
+      "sentence_chunk_membership": true,
+      "article_title_match": true
+    },
+    {
+      "query_id": 454,
+      "saved_selection_parity": true,
+      "sentence_chunk_membership": true,
+      "article_title_match": true
+    }
+  ],
+  "scan_summary": {
+    "queries": 2189,
+    "raw108_queries_with_same_article_exact": 1705,
+    "raw108_redundant_same_article_copies": 3874,
+    "dedup108_queries_with_cross_article_exact": 1123
+  },
+  "limitations": [
+    "Three deliberately chosen explanatory cases are not representative estimates of benefit.",
+    "Cross-article exact text is not always harmful; corroborating evidence can be necessary.",
+    "Lexical candidate search does not establish semantic duplication."
+  ]
+}

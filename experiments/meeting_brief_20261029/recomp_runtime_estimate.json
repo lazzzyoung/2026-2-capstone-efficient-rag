@@ -1,0 +1,20 @@
+{
+  "scope": "planning estimate only; no model or API run",
+  "questions": 24,
+  "raw_mean_input_tokens": 5788.041666666667,
+  "dedup_mean_input_tokens": 5784.458333333333,
+  "identical_to_dedup": 8,
+  "new_inputs_if_reusing_previous_answers": 16,
+  "reference_mean_generation_seconds_common22": 33.02517599049845,
+  "new_generation_only_minutes": 8.806713597466253,
+  "fresh_both_48_generation_only_minutes": 26.420140792398758,
+  "estimated_total_minutes_reuse": [
+    30,
+    45
+  ],
+  "estimated_total_minutes_fresh_pair": [
+    45,
+    70
+  ],
+  "note": "Includes planning allowance for runner/validation/analysis/reporting; prior timing is a working Mac single pass, not a runtime guarantee. Fresh paired runs recommended for timing comparisons. No LongLLMLingua rerun needed."
+}

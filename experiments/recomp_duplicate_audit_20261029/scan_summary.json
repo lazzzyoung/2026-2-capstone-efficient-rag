@@ -1,0 +1,6 @@
+{
+  "queries": 2189,
+  "raw108_queries_with_same_article_exact": 1705,
+  "raw108_redundant_same_article_copies": 3874,
+  "dedup108_queries_with_cross_article_exact": 1123
+}

@@ -1,0 +1,2856 @@
+[
+  {
+    "query_id": 0,
+    "pairs": [
+      [
+        [
+          63,
+          25005
+        ],
+        [
+          64,
+          25009
+        ]
+      ],
+      [
+        [
+          81,
+          2880
+        ],
+        [
+          82,
+          2877
+        ]
+      ]
+    ],
+    "question": "Who is the individual associated with the cryptocurrency industry facing a criminal trial on fraud and conspiracy charges, as reported by both The Verge and TechCrunch, and is accused by prosecutors of committing fraud for personal gain?"
+  },
+  {
+    "query_id": 1,
+    "pairs": [
+      [
+        [
+          71,
+          20009
+        ],
+        [
+          72,
+          20014
+        ]
+      ],
+      [
+        [
+          99,
+          51850
+        ],
+        [
+          100,
+          51847
+        ]
+      ]
+    ],
+    "question": "Which individual is implicated in both inflating the value of a Manhattan apartment to a figure not yet achieved in New York City's real estate history, according to 'Fortune', and is also accused of adjusting this apartment's valuation to compensate for a loss in another asset's worth, as reported by 'The Age'?"
+  },
+  {
+    "query_id": 2,
+    "pairs": [
+      [
+        [
+          13,
+          50438
+        ],
+        [
+          14,
+          50439
+        ]
+      ],
+      [
+        [
+          72,
+          50446
+        ],
+        [
+          73,
+          50443
+        ]
+      ],
+      [
+        [
+          92,
+          6498
+        ],
+        [
+          93,
+          6496
+        ]
+      ]
+    ],
+    "question": "Who is the figure associated with generative AI technology whose departure from OpenAI was considered shocking according to Fortune, and is also the subject of a prevailing theory suggesting a lack of full truthfulness with the board as reported by TechCrunch?"
+  },
+  {
+    "query_id": 3,
+    "pairs": [
+      [
+        [
+          53,
+          35790
+        ],
+        [
+          54,
+          35787
+        ]
+      ]
+    ],
+    "question": "Do the TechCrunch article on software companies and the Hacker News article on The Epoch Times both report an increase in revenue related to payment and subscription models, respectively?"
+  },
+  {
+    "query_id": 4,
+    "pairs": [
+      [
+        [
+          11,
+          8995
+        ],
+        [
+          12,
+          8992
+        ]
+      ],
+      [
+        [
+          33,
+          7883
+        ],
+        [
+          34,
+          7886
+        ]
+      ],
+      [
+        [
+          40,
+          8911
+        ],
+        [
+          41,
+          8914
+        ]
+      ],
+      [
+        [
+          43,
+          9051
+        ],
+        [
+          44,
+          9054
+        ]
+      ],
+      [
+        [
+          73,
+          8939
+        ],
+        [
+          74,
+          8942
+        ]
+      ],
+      [
+        [
+          85,
+          43586
+        ],
+        [
+          86,
+          43584
+        ]
+      ],
+      [
+        [
+          106,
+          43594
+        ],
+        [
+          107,
+          43597
+        ]
+      ]
+    ],
+    "question": "Which online betting platform provides a welcome bonus of up to $1000 in bonus bets for new customers' first losses, runs NBA betting promotions, and is anticipated to extend the same sign-up offer to new users in Vermont, as reported by both CBSSports.com and Sporting News?"
+  },
+  {
+    "query_id": 5,
+    "pairs": [
+      [
+        [
+          40,
+          2877
+        ],
+        [
+          41,
+          2880
+        ]
+      ],
+      [
+        [
+          90,
+          20009
+        ],
+        [
+          91,
+          20014
+        ]
+      ]
+    ],
+    "question": "Who is the individual alleged to have built a thriving crypto exchange on falsehoods and is accused by the prosecution of committing fraud for personal gain, as reported by both Fortune and TechCrunch?"
+  },
+  {
+    "query_id": 6,
+    "pairs": [
+      [
+        [
+          32,
+          40631
+        ],
+        [
+          33,
+          40629
+        ]
+      ],
+      [
+        [
+          102,
+          40614
+        ],
+        [
+          103,
+          40611
+        ]
+      ]
+    ],
+    "question": "Does the TechCrunch article on Twitch's subscription revenue split policy indicate a different monetization strategy compared to the TechCrunch article on Beeper's plans for Beeper Mini subscriptions?"
+  },
+  {
+    "query_id": 7,
+    "pairs": [
+      [
+        [
+          39,
+          14020
+        ],
+        [
+          40,
+          14023
+        ]
+      ]
+    ],
+    "question": "Does 'The New York Times' article attribute the success of the Buffalo Bills' defense to the contributions of Jordan Poyer, while the 'Sporting News' article suggests that the Baltimore Ravens' defense needs to improve before their game against the Cincinnati Bengals?"
+  },
+  {
+    "query_id": 8,
+    "pairs": [
+      [
+        [
+          7,
+          5087
+        ],
+        [
+          8,
+          5091
+        ]
+      ]
+    ],
+    "question": "What is the name of the organization discussed in TechCrunch articles that, despite its financial instability, is recognized for creating ChatGPT, which is both a priority and a platform for ongoing innovations, and is planning to enhance its capabilities with the release of GPT-4 and associated APIs?"
+  },
+  {
+    "query_id": 9,
+    "pairs": [
+      [
+        [
+          5,
+          1438
+        ],
+        [
+          6,
+          1435
+        ]
+      ],
+      [
+        [
+          99,
+          26031
+        ],
+        [
+          101,
+          26028
+        ]
+      ]
+    ],
+    "question": "Which company, as reported by both TechCrunch and The Verge, has spent billions to maintain its default search engine status on various platforms and is also accused of harming news publishers’ revenue through its business practices?"
+  },
+  {
+    "query_id": 11,
+    "pairs": [
+      [
+        [
+          92,
+          48564
+        ],
+        [
+          93,
+          48567
+        ]
+      ],
+      [
+        [
+          107,
+          26830
+        ],
+        [
+          108,
+          26833
+        ]
+      ]
+    ],
+    "question": "Does 'The Age' article suggest that Australia's Davis Cup team is aiming for an improvement in their performance compared to the previous year, while the 'Sporting News' article indicates that the South Africa national rugby team has already achieved an improvement to reach the Rugby World Cup semi-finals?"
+  },
+  {
+    "query_id": 14,
+    "pairs": [
+      [
+        [
+          37,
+          29362
+        ],
+        [
+          38,
+          29365
+        ]
+      ],
+      [
+        [
+          47,
+          29396
+        ],
+        [
+          48,
+          29399
+        ]
+      ],
+      [
+        [
+          96,
+          29388
+        ],
+        [
+          97,
+          29385
+        ]
+      ]
+    ],
+    "question": "Does 'The Independent - Life and Style' article suggesting Prince William's emotional state regarding Princess Diana's death align with the same publication's depiction of the events leading up to her death in 'The Crown season six'?"
+  },
+  {
+    "query_id": 15,
+    "pairs": [
+      [
+        [
+          18,
+          3965
+        ],
+        [
+          19,
+          3967
+        ]
+      ]
+    ],
+    "question": "Which entity is currently engaged with Amazon to address competition concerns, facilitating dialogue with consumer groups against Meta, deploying staff within its AI Office for future regulations, and has previously focused on illegal content and disinformation issues related to the Israel-Hamas war, as reported by TechCrunch?"
+  },
+  {
+    "query_id": 16,
+    "pairs": [
+      [
+        [
+          19,
+          35790
+        ],
+        [
+          20,
+          35787
+        ]
+      ],
+      [
+        [
+          60,
+          257
+        ],
+        [
+          61,
+          254
+        ]
+      ]
+    ],
+    "question": "Which company, known for its dominance in the e-reader space and for offering exclusive invite-only deals during sales events, faced a stock decline due to an antitrust lawsuit reported by 'The Sydney Morning Herald' and discussed by sellers in a 'Cnbc | World Business News Leader' article?"
+  },
+  {
+    "query_id": 17,
+    "pairs": [
+      [
+        [
+          21,
+          1435
+        ],
+        [
+          22,
+          1438
+        ]
+      ],
+      [
+        [
+          65,
+          26031
+        ],
+        [
+          66,
+          26028
+        ]
+      ]
+    ],
+    "question": "Was there no change in the portrayal of Google's influence on the digital ecosystem between the report from The Verge on Google's impact on the internet's appearance published on November 1, 2023, and the report from TechCrunch on a class action antitrust suit against Google published later?"
+  },
+  {
+    "query_id": 19,
+    "pairs": [
+      [
+        [
+          21,
+          44446
+        ],
+        [
+          22,
+          44442
+        ]
+      ],
+      [
+        [
+          48,
+          20931
+        ],
+        [
+          49,
+          20936
+        ]
+      ],
+      [
+        [
+          70,
+          20930
+        ],
+        [
+          71,
+          20935
+        ]
+      ],
+      [
+        [
+          77,
+          30274
+        ],
+        [
+          78,
+          30270
+        ]
+      ]
+    ],
+    "question": "Does the Sporting News article suggest that streaming services do not require a subscription for viewing the Cowboys vs. 49ers game, in contrast to the Polygon article's claim about film availability on streaming platforms without a subscription?"
+  },
+  {
+    "query_id": 21,
+    "pairs": [
+      [
+        [
+          60,
+          22304
+        ],
+        [
+          61,
+          22307
+        ]
+      ],
+      [
+        [
+          79,
+          29297
+        ],
+        [
+          80,
+          29299
+        ]
+      ],
+      [
+        [
+          90,
+          22297
+        ],
+        [
+          91,
+          22294
+        ]
+      ],
+      [
+        [
+          101,
+          22176
+        ],
+        [
+          102,
+          22180
+        ]
+      ]
+    ],
+    "question": "Has the advice provided by Sporting News to bettors regarding the evaluation of betting opportunities and offers involved reading requirements, going with the favored Eagles, and focusing on hype between the reports published on September 28, 2023, and December 18, 2023?"
+  },
+  {
+    "query_id": 22,
+    "pairs": [
+      [
+        [
+          90,
+          6022
+        ],
+        [
+          91,
+          6025
+        ]
+      ]
+    ],
+    "question": "Which company, covered by Engadget and Polygon, is set to release an updated gaming hardware with over 300 improvements on November 16, emphasizing a singular performance target for developers?"
+  },
+  {
+    "query_id": 23,
+    "pairs": [
+      [
+        [
+          28,
+          3691
+        ],
+        [
+          29,
+          3695
+        ]
+      ],
+      [
+        [
+          67,
+          1854
+        ],
+        [
+          68,
+          1858
+        ]
+      ]
+    ],
+    "question": "Was there inconsistency in Jada Pinkett Smith's statements regarding what she learned from her children after The Independent - Life and Style's report on her views on self-acceptance published at 13:41:30, and before The Independent - Life and Style's subsequent report on the same topic published at 15:48:10 on the same day?"
+  },
+  {
+    "query_id": 25,
+    "pairs": [
+      [
+        [
+          57,
+          4524
+        ],
+        [
+          58,
+          4527
+        ]
+      ],
+      [
+        [
+          104,
+          4408
+        ],
+        [
+          105,
+          4406
+        ]
+      ]
+    ],
+    "question": "Was the news about Taylor Swift's relationship with Travis Kelce inconsistent with the later report from The Independent - Life and Style on December 6, 2023?"
+  },
+  {
+    "query_id": 26,
+    "pairs": [
+      [
+        [
+          7,
+          37187
+        ],
+        [
+          8,
+          37184
+        ]
+      ],
+      [
+        [
+          23,
+          1438
+        ],
+        [
+          24,
+          1435
+        ]
+      ],
+      [
+        [
+          83,
+          26031
+        ],
+        [
+          84,
+          26028
+        ]
+      ]
+    ],
+    "question": "Has the portrayal of Google's market practices in reports by The Age before October 22, 2023, remained consistent with the depiction in The Verge's coverage of the Epic v. Google case, and with TechCrunch's report on the class action antitrust suit filed against Google?"
+  },
+  {
+    "query_id": 27,
+    "pairs": [
+      [
+        [
+          3,
+          21173
+        ],
+        [
+          4,
+          21176
+        ]
+      ],
+      [
+        [
+          105,
+          21135
+        ],
+        [
+          106,
+          21132
+        ]
+      ]
+    ],
+    "question": "Does the TechCrunch article suggest that Amazon's large language model (LLM) is not trained on kids' responses, while The Age article raises concerns about TikTok's pixel collecting data without consent?"
+  },
+  {
+    "query_id": 28,
+    "pairs": [
+      [
+        [
+          4,
+          24028
+        ],
+        [
+          5,
+          24025
+        ]
+      ],
+      [
+        [
+          11,
+          56726
+        ],
+        [
+          12,
+          56728
+        ]
+      ],
+      [
+        [
+          81,
+          35787
+        ],
+        [
+          82,
+          35790
+        ]
+      ],
+      [
+        [
+          101,
+          10515
+        ],
+        [
+          102,
+          10512
+        ]
+      ]
+    ],
+    "question": "Did the report from Cnbc | World Business News Leader on \"Nike's Latin America and Asia Pacific unit\" or the article from Fortune on the \"U.S. home sales price\" both report a decrease in their respective financial figures?"
+  },
+  {
+    "query_id": 29,
+    "pairs": [
+      [
+        [
+          48,
+          55803
+        ],
+        [
+          49,
+          55801
+        ]
+      ],
+      [
+        [
+          79,
+          55831
+        ],
+        [
+          80,
+          55827
+        ]
+      ],
+      [
+        [
+          87,
+          55910
+        ],
+        [
+          88,
+          55907
+        ]
+      ]
+    ],
+    "question": "Did the coverage of ski resorts by 'The Independent - Travel' change after their report on the 'Swiss slopes of Zermatt and pistes of Vail in Colorado' on October 13th, 2023, compared to their subsequent report on 'Tremblant Ski Resort' on October 25th, 2023?"
+  },
+  {
+    "query_id": 30,
+    "pairs": [
+      [
+        [
+          8,
+          1435
+        ],
+        [
+          9,
+          1438
+        ]
+      ],
+      [
+        [
+          42,
+          1415
+        ],
+        [
+          43,
+          1411
+        ]
+      ],
+      [
+        [
+          57,
+          1348
+        ],
+        [
+          58,
+          1351
+        ]
+      ]
+    ],
+    "question": "Which company, according to articles from TechCrunch and The Verge, not only spent billions to maintain its default search engine status across various devices and platforms but was also considered by a major tech competitor as the only valid option for such services at the time of their deal, and is simultaneously facing a class action lawsuit for allegedly harming news publishers' revenues through its business practices?"
+  },
+  {
+    "query_id": 31,
+    "pairs": [
+      [
+        [
+          62,
+          2348
+        ],
+        [
+          63,
+          2346
+        ]
+      ]
+    ],
+    "question": "Do 'The Verge' and 'Engadget' articles both suggest that 'Consumers' have guides or opportunities to make better purchasing decisions, while 'TechCrunch' discusses 'Consumers' desire for a new model in a different sector?"
+  },
+  {
+    "query_id": 32,
+    "pairs": [
+      [
+        [
+          6,
+          50438
+        ],
+        [
+          7,
+          50439
+        ]
+      ],
+      [
+        [
+          8,
+          42062
+        ],
+        [
+          9,
+          42063
+        ]
+      ],
+      [
+        [
+          30,
+          50446
+        ],
+        [
+          31,
+          50443
+        ]
+      ]
+    ],
+    "question": "Who is the individual associated with OpenAI, recognized for both his vision of AI agents and his generosity, and has made headlines in both Fortune and TechCrunch for his controversial departure from the company?"
+  },
+  {
+    "query_id": 34,
+    "pairs": [
+      [
+        [
+          20,
+          1435
+        ],
+        [
+          21,
+          1438
+        ]
+      ],
+      [
+        [
+          57,
+          37187
+        ],
+        [
+          58,
+          37184
+        ]
+      ],
+      [
+        [
+          107,
+          1351
+        ],
+        [
+          108,
+          1348
+        ]
+      ]
+    ],
+    "question": "After TechCrunch reported on October 31, 2023, about Google's financial strategies to maintain its search engine dominance, and again on December 15, 2023, about a class action antitrust suit filed against Google, was there inconsistency in the portrayal of Google's competitive practices according to TechCrunch?"
+  },
+  {
+    "query_id": 36,
+    "pairs": [
+      [
+        [
+          10,
+          43584
+        ],
+        [
+          11,
+          43586
+        ]
+      ],
+      [
+        [
+          39,
+          9051
+        ],
+        [
+          40,
+          9054
+        ]
+      ],
+      [
+        [
+          46,
+          8995
+        ],
+        [
+          47,
+          8992
+        ]
+      ],
+      [
+        [
+          71,
+          8939
+        ],
+        [
+          72,
+          8942
+        ]
+      ],
+      [
+        [
+          79,
+          8961
+        ],
+        [
+          80,
+          8965
+        ]
+      ],
+      [
+        [
+          92,
+          9123
+        ],
+        [
+          93,
+          9127
+        ]
+      ],
+      [
+        [
+          104,
+          9204
+        ],
+        [
+          105,
+          9201
+        ]
+      ]
+    ],
+    "question": "Does the Sporting News article claim that Caesars Sportsbook offers a cash-out option for early bet settlement, while the CBSSports.com and the second Sporting News article both focus on Caesars Sportsbook providing a welcome bonus offer for new customers?"
+  },
+  {
+    "query_id": 40,
+    "pairs": [
+      [
+        [
+          35,
+          1435
+        ],
+        [
+          36,
+          1438
+        ]
+      ],
+      [
+        [
+          48,
+          26028
+        ],
+        [
+          49,
+          26031
+        ]
+      ]
+    ],
+    "question": "Between the TechCrunch report on Google's approach to deepfake election risks and the subsequent TechCrunch report on a news publisher filing an antitrust suit against Google, was there a change in the portrayal of Google's impact on the industry?"
+  },
+  {
+    "query_id": 42,
+    "pairs": [
+      [
+        [
+          29,
+          50438
+        ],
+        [
+          30,
+          50439
+        ]
+      ]
+    ],
+    "question": "Does the TechCrunch article suggest that Sam Altman is involved in a new venture, while the Fortune article discusses the roles of Matt Huang and Gary Wang in the context of venture capital and FTX, without indicating any new venture involvement for them?"
+  },
+  {
+    "query_id": 43,
+    "pairs": [
+      [
+        [
+          18,
+          51879
+        ],
+        [
+          19,
+          51882
+        ]
+      ],
+      [
+        [
+          92,
+          51850
+        ],
+        [
+          93,
+          51847
+        ]
+      ]
+    ],
+    "question": "Did the 'Fortune' report on Donald Trump's real estate valuations published on September 26, 2023, disagree with 'The Age' report regarding the allegation that Donald Trump increased the value of his penthouse apartment in the matter of inflating property values?"
+  },
+  {
+    "query_id": 45,
+    "pairs": [
+      [
+        [
+          5,
+          50438
+        ],
+        [
+          6,
+          50439
+        ]
+      ],
+      [
+        [
+          44,
+          50446
+        ],
+        [
+          45,
+          50443
+        ]
+      ],
+      [
+        [
+          104,
+          2607
+        ],
+        [
+          105,
+          2605
+        ]
+      ],
+      [
+        [
+          107,
+          2642
+        ],
+        [
+          108,
+          2645
+        ]
+      ]
+    ],
+    "question": "Who is the individual associated with the rise of artificial intelligence and generative AI technology, who did not attempt to be removed from OpenAI by its co-founders according to 'The Age', became a prominent voice in Silicon Valley as reported by 'Fortune', and was involved in a controversial departure from OpenAI that led to speculation about truthfulness with the board as discussed by 'TechCrunch'?"
+  },
+  {
+    "query_id": 46,
+    "pairs": [
+      [
+        [
+          41,
+          1435
+        ],
+        [
+          42,
+          1438
+        ]
+      ],
+      [
+        [
+          63,
+          26031
+        ],
+        [
+          64,
+          26028
+        ]
+      ]
+    ],
+    "question": "Does the article from The Verge suggest that Google's influence on the internet's appearance is a different aspect of its impact compared to the financial influence on platforms described in the TechCrunch article about Google's spending, and is the anticompetitive behavior towards news publishers mentioned in another TechCrunch article a separate issue from these influences?"
+  },
+  {
+    "query_id": 47,
+    "pairs": [
+      [
+        [
+          38,
+          34318
+        ],
+        [
+          39,
+          34320
+        ]
+      ]
+    ],
+    "question": "Does the TechCrunch article suggest that the success in \"North America's EV market\" is due to the size and price of electric vehicles, while The Verge article focuses on Donald Trump's criticism of electric vehicles regarding their cost, range, and impact on American jobs?"
+  },
+  {
+    "query_id": 50,
+    "pairs": [
+      [
+        [
+          35,
+          1438
+        ],
+        [
+          36,
+          1435
+        ]
+      ],
+      [
+        [
+          77,
+          37187
+        ],
+        [
+          78,
+          37184
+        ]
+      ]
+    ],
+    "question": "Between the TechCrunch report on Epic Games' antitrust battle with Google published on November 6, 2023, and the TechCrunch report on a news publisher filing a class action antitrust suit against Google published on December 15, 2023, was there consistency in the portrayal of Google's anticompetitive allegations?"
+  },
+  {
+    "query_id": 52,
+    "pairs": [
+      [
+        [
+          3,
+          55749
+        ],
+        [
+          4,
+          55752
+        ]
+      ]
+    ],
+    "question": "Does the TalkSport article suggest that Manchester United's defensive performance in the Champions League group stages is worse than in previous years, as indicated by a new record for goals conceded, while The Guardian article implies that Manchester United's overall performance under pressure in the Champions League, especially in Istanbul, has been consistently poor?"
+  },
+  {
+    "query_id": 53,
+    "pairs": [
+      [
+        [
+          22,
+          1435
+        ],
+        [
+          23,
+          1438
+        ]
+      ],
+      [
+        [
+          88,
+          1351
+        ],
+        [
+          89,
+          1348
+        ]
+      ]
+    ],
+    "question": "Between the report by The Verge on Apple's defense of its Google Search deal published on September 26, 2023, and the report by TechCrunch on the class action antitrust suit against Google published on December 15, 2023, was there no change in the portrayal of Google's business practices with other companies?"
+  },
+  {
+    "query_id": 54,
+    "pairs": [
+      [
+        [
+          39,
+          5792
+        ],
+        [
+          40,
+          5796
+        ]
+      ]
+    ],
+    "question": "Does the TechCrunch article on Israel's tech employees suggest a different scale of impact from the war on workforce mobilization compared to the TechCrunch article on GitLab's workforce reduction?"
+  },
+  {
+    "query_id": 57,
+    "pairs": [
+      [
+        [
+          18,
+          43584
+        ],
+        [
+          19,
+          43586
+        ]
+      ],
+      [
+        [
+          43,
+          9164
+        ],
+        [
+          44,
+          9168
+        ]
+      ],
+      [
+        [
+          65,
+          8995
+        ],
+        [
+          66,
+          8992
+        ]
+      ],
+      [
+        [
+          73,
+          9204
+        ],
+        [
+          74,
+          9201
+        ]
+      ],
+      [
+        [
+          91,
+          9051
+        ],
+        [
+          92,
+          9054
+        ]
+      ]
+    ],
+    "question": "Was there inconsistency in the promotional offers reported by Sporting News on September 26, 2023, regarding the Caesars Sportsbook promo for new sign-ups in Vermont, and by CBSSports.com on October 13, 2023, about the Caesars Sportsbook offer for new customers?"
+  },
+  {
+    "query_id": 58,
+    "pairs": [
+      [
+        [
+          51,
+          27569
+        ],
+        [
+          52,
+          27572
+        ]
+      ],
+      [
+        [
+          61,
+          29957
+        ],
+        [
+          62,
+          29960
+        ]
+      ]
+    ],
+    "question": "Did the Sporting News report on Elijah Garcia's 16th victory before The Roar | Sports Writers Blog covered the first-round knockout by Jai Opetaia against Ellis Zorro?"
+  },
+  {
+    "query_id": 60,
+    "pairs": [
+      [
+        [
+          12,
+          52211
+        ],
+        [
+          13,
+          52208
+        ]
+      ],
+      [
+        [
+          23,
+          52195
+        ],
+        [
+          24,
+          52191
+        ]
+      ],
+      [
+        [
+          60,
+          12392
+        ],
+        [
+          62,
+          12395
+        ]
+      ]
+    ],
+    "question": "Which player, known for influencing Argentina's forward line with a youth movement including Julian Alvarez and Alejandro Garnacho, recently returned to play for Inter Miami and is expected to participate in their match after a period of injury, according to reports from Sporting News?"
+  },
+  {
+    "query_id": 61,
+    "pairs": [
+      [
+        [
+          30,
+          20009
+        ],
+        [
+          31,
+          20014
+        ]
+      ],
+      [
+        [
+          96,
+          25005
+        ],
+        [
+          97,
+          25009
+        ]
+      ],
+      [
+        [
+          101,
+          25038
+        ],
+        [
+          102,
+          25045
+        ],
+        [
+          103,
+          25001
+        ]
+      ]
+    ],
+    "question": "Which individual, associated with both the beginning of a criminal trial reported by TechCrunch and the persuasion of a former Jane Street colleague as detailed by Fortune, is the same person who has entered a not-guilty plea to charges as covered by TechCrunch and is alleged by the prosecution in another TechCrunch article to have sought wealth, power, and influence through fraud?"
+  },
+  {
+    "query_id": 62,
+    "pairs": [
+      [
+        [
+          84,
+          31479
+        ],
+        [
+          85,
+          31482
+        ]
+      ]
+    ],
+    "question": "Does the 'Sporting News' article suggest that the Seattle Seahawks are currently on a winning streak, in contrast to the 'Essentially Sports' article which discusses the Houston Astros having had a successful streak prior to their controversy?"
+  },
+  {
+    "query_id": 64,
+    "pairs": [
+      [
+        [
+          60,
+          20009
+        ],
+        [
+          61,
+          20014
+        ]
+      ],
+      [
+        [
+          76,
+          32885
+        ],
+        [
+          77,
+          32888
+        ]
+      ]
+    ],
+    "question": "Who is the individual facing a criminal trial as reported by TechCrunch, persuaded a former colleague from Jane Street to join his ventures as noted by Fortune, communicated his intentions regarding FTX's governance structure to Paradigm according to Cnbc | World Business News Leader, and is accused by the prosecution of committing fraud for personal gain as covered by TechCrunch?"
+  },
+  {
+    "query_id": 65,
+    "pairs": [
+      [
+        [
+          6,
+          1438
+        ],
+        [
+          7,
+          1435
+        ]
+      ],
+      [
+        [
+          58,
+          13543
+        ],
+        [
+          59,
+          13546
+        ]
+      ],
+      [
+        [
+          101,
+          26031
+        ],
+        [
+          102,
+          26028
+        ]
+      ]
+    ],
+    "question": "Which company, according to articles from TechCrunch and The Age, not only invested billions to secure its position as the default search engine but is also accused of manipulating search results for ad revenue maximization and harming news publishers' revenues through anticompetitive practices?"
+  },
+  {
+    "query_id": 66,
+    "pairs": [
+      [
+        [
+          17,
+          1348
+        ],
+        [
+          18,
+          1351
+        ]
+      ],
+      [
+        [
+          40,
+          38624
+        ],
+        [
+          41,
+          38622
+        ]
+      ]
+    ],
+    "question": "What company, which is expected to focus on Macs and new chipsets at the Scary Fast event according to Engadget, is also known for protecting user privacy while partnering with Google, as reported by The Verge, and is recognized by TechCrunch for introducing products that refine and polish the lessons learned from competitors' failures, and enforces uniform terms through its store and payment system as further noted by The Verge?"
+  },
+  {
+    "query_id": 67,
+    "pairs": [
+      [
+        [
+          34,
+          22186
+        ],
+        [
+          35,
+          22190
+        ]
+      ],
+      [
+        [
+          55,
+          7883
+        ],
+        [
+          56,
+          7886
+        ]
+      ],
+      [
+        [
+          74,
+          22278
+        ],
+        [
+          75,
+          22281
+        ]
+      ],
+      [
+        [
+          93,
+          8862
+        ],
+        [
+          94,
+          8865
+        ]
+      ],
+      [
+        [
+          107,
+          29297
+        ],
+        [
+          108,
+          29299
+        ]
+      ]
+    ],
+    "question": "Which group of individuals can take advantage of hype around specific events to make money by placing wagers on scenarios such as whether a team will lead at the end of a certain quarter, as reported by Sporting News?"
+  },
+  {
+    "query_id": 68,
+    "pairs": [
+      [
+        [
+          90,
+          37786
+        ],
+        [
+          91,
+          37791
+        ]
+      ]
+    ],
+    "question": "What is the name of the company that was discussed on TechCrunch for removing AI-created songs and introducing an AI-powered DJ feature, and was also mentioned on The Verge for achieving its first operating profit in a year, leading to a significant rise in its stock value?"
+  },
+  {
+    "query_id": 69,
+    "pairs": [
+      [
+        [
+          18,
+          10969
+        ],
+        [
+          19,
+          10966
+        ]
+      ],
+      [
+        [
+          72,
+          12320
+        ],
+        [
+          74,
+          12317
+        ]
+      ]
+    ],
+    "question": "Did the article from The Verge about \"Hasbro's Jenga: Super Mario Edition\" and the article from Engadget about the '9th generation iPad' both report a discount on their respective products during the Black Friday sales on Amazon?"
+  },
+  {
+    "query_id": 70,
+    "pairs": [
+      [
+        [
+          18,
+          35790
+        ],
+        [
+          19,
+          35787
+        ]
+      ]
+    ],
+    "question": "Which company, known for its Prime-themed sale day as reported by Wired and its dominance in the e-reader space according to The Verge, experienced a 4 percent stock drop after an antitrust lawsuit reported by The Sydney Morning Herald and offers a life-changing opportunity for sellers as discussed by Cnbc | World Business News Leader?"
+  },
+  {
+    "query_id": 71,
+    "pairs": [
+      [
+        [
+          59,
+          31190
+        ],
+        [
+          60,
+          31193
+        ]
+      ]
+    ],
+    "question": "Does the Sporting News article anticipate an impressive performance in the upcoming home game for Jordan Love, while the CBSSports.com article reflects on Kirk Cousins' performance in last week's game with only 13 Fantasy points?"
+  },
+  {
+    "query_id": 72,
+    "pairs": [
+      [
+        [
+          85,
+          30082
+        ],
+        [
+          86,
+          30084
+        ]
+      ]
+    ],
+    "question": "Did the Yardbarker article describe Alex Verdugo's offensive performance as league-average, while the Sporting News article reported the San Francisco 49ers' offensive performance as strong, despite Christian McCaffrey not scoring?"
+  },
+  {
+    "query_id": 74,
+    "pairs": [
+      [
+        [
+          61,
+          16537
+        ],
+        [
+          63,
+          16541
+        ]
+      ],
+      [
+        [
+          92,
+          16536
+        ],
+        [
+          94,
+          16540
+        ]
+      ]
+    ],
+    "question": "Which football club, recently discussed in articles from 'The Guardian', 'The Roar | Sports Writers Blog', and 'BBC News - Entertainment & Arts', had a significant change in league position due to a points penalty after a series of wins, and is recognized for its history and community importance as emphasized by Farhad Moshiri following an introduction by its late chairman Bill Kenwright?"
+  },
+  {
+    "query_id": 76,
+    "pairs": [
+      [
+        [
+          4,
+          40825
+        ],
+        [
+          5,
+          40828
+        ]
+      ],
+      [
+        [
+          106,
+          34493
+        ],
+        [
+          107,
+          34490
+        ]
+      ]
+    ],
+    "question": "Does the article from Wired suggest that Sony headphones do not offer the best value in their class during the Walmart Cyber Monday Deals, while the article from Music Business Worldwide indicates that Artists are seeking deals that offer more control and better economics, or do both articles suggest a common trend in seeking value and control in their respective fields?"
+  },
+  {
+    "query_id": 79,
+    "pairs": [
+      [
+        [
+          64,
+          29943
+        ],
+        [
+          65,
+          29946
+        ]
+      ],
+      [
+        [
+          78,
+          56440
+        ],
+        [
+          79,
+          56443
+        ]
+      ]
+    ],
+    "question": "Did CBSSports.com change its reporting on the performance of Jessica Andrade by November 11, 2023, stating she has suffered two submission losses during her current three-fight winning streak?"
+  },
+  {
+    "query_id": 80,
+    "pairs": [
+      [
+        [
+          18,
+          1435
+        ],
+        [
+          19,
+          1438
+        ]
+      ],
+      [
+        [
+          106,
+          26031
+        ],
+        [
+          108,
+          26028
+        ]
+      ]
+    ],
+    "question": "Which company, reported by The Verge and TechCrunch, has been associated with altering the internet's appearance, influencing Android app distribution and in-app payment systems, being the sole valid search engine service option for a major tech competitor, and is accused of harming news publishers' revenues through anticompetitive practices?"
+  },
+  {
+    "query_id": 81,
+    "pairs": [
+      [
+        [
+          101,
+          9051
+        ],
+        [
+          102,
+          9054
+        ]
+      ]
+    ],
+    "question": "Between the report from Sporting News on September 26, 2023, and the report from CBSSports.com, was there consistency in the promotional offers reported for new customers at Caesars Sportsbook?"
+  },
+  {
+    "query_id": 83,
+    "pairs": [
+      [
+        [
+          13,
+          18484
+        ],
+        [
+          14,
+          18487
+        ]
+      ]
+    ],
+    "question": "Has the portrayal of Sam Bankman-Fried's legal situation in TechCrunch articles changed between the report published on October 2, 2023, and the one published on October 7, 2023?"
+  },
+  {
+    "query_id": 84,
+    "pairs": [
+      [
+        [
+          43,
+          16807
+        ],
+        [
+          44,
+          16810
+        ]
+      ],
+      [
+        [
+          66,
+          3730
+        ],
+        [
+          67,
+          3733
+        ]
+      ],
+      [
+        [
+          74,
+          16823
+        ],
+        [
+          75,
+          16820
+        ]
+      ]
+    ],
+    "question": "Between the Sporting News report on the Minnesota Vikings' offensive performance published on November 13, 2023, and the Sporting News report on the Minnesota Vikings' strategic options during the 'Monday Night Football' game published on November 27, 2023, was there no change in the reporting on the team's ability to influence the game's outcome?"
+  },
+  {
+    "query_id": 85,
+    "pairs": [
+      [
+        [
+          5,
+          50438
+        ],
+        [
+          6,
+          50439
+        ]
+      ],
+      [
+        [
+          7,
+          42062
+        ],
+        [
+          8,
+          42063
+        ]
+      ],
+      [
+        [
+          106,
+          50443
+        ],
+        [
+          108,
+          50446
+        ]
+      ]
+    ],
+    "question": "Does 'The Age' article suggest that the co-founders of Anthropic made no attempt to remove Sam Altman from OpenAI, while the 'Fortune' article implies that Sam Altman's departure from OpenAI was unexpected and not initiated by him?"
+  },
+  {
+    "query_id": 86,
+    "pairs": [
+      [
+        [
+          50,
+          1438
+        ],
+        [
+          51,
+          1435
+        ]
+      ]
+    ],
+    "question": "Between the TechCrunch article published on October 31, 2023, regarding Google's financial strategies to maintain its default search engine status, and the TechCrunch article on November 13, 2023, covering similar aspects of Google's expenditures for default search engine positioning, was there a discrepancy in the reported amount Google spent in 2021?"
+  },
+  {
+    "query_id": 87,
+    "pairs": [
+      [
+        [
+          23,
+          47425
+        ],
+        [
+          24,
+          47429
+        ]
+      ],
+      [
+        [
+          25,
+          47522
+        ],
+        [
+          26,
+          47525
+        ]
+      ],
+      [
+        [
+          41,
+          12087
+        ],
+        [
+          42,
+          12084
+        ]
+      ],
+      [
+        [
+          46,
+          12152
+        ],
+        [
+          47,
+          12156
+        ]
+      ]
+    ],
+    "question": "Does the Sporting News article credit Will Lutz with making a successful field goal, while The New York Times article discusses Connor Bedard's efforts to understand goalies, indicating a focus on different aspects of performance in football and hockey respectively?"
+  },
+  {
+    "query_id": 88,
+    "pairs": [
+      [
+        [
+          57,
+          2880
+        ],
+        [
+          58,
+          2877
+        ]
+      ],
+      [
+        [
+          100,
+          2786
+        ],
+        [
+          101,
+          2789
+        ]
+      ]
+    ],
+    "question": "Who is the individual under 30, once considered the richest in that age group according to TechCrunch, who is now facing a criminal trial on charges including fraud and conspiracy, and has pleaded not guilty, with allegations of using fraudulent means for gaining wealth, power, and influence?"
+  },
+  {
+    "query_id": 89,
+    "pairs": [
+      [
+        [
+          3,
+          45779
+        ],
+        [
+          4,
+          45783
+        ]
+      ],
+      [
+        [
+          14,
+          45651
+        ],
+        [
+          15,
+          45654
+        ]
+      ],
+      [
+        [
+          59,
+          45758
+        ],
+        [
+          60,
+          45797
+        ]
+      ],
+      [
+        [
+          74,
+          45725
+        ],
+        [
+          75,
+          45722
+        ]
+      ]
+    ],
+    "question": "Does the 'Live Science: The Most Interesting Articles' article on the impact of warmer water on aquatic organisms' metabolism and oxygen consumption agree with the 'Live Science: The Most Interesting Articles' article on organisms during the Permian-Triassic boundary regarding the effects of temperature and oxygen levels on organism health, or do they present differing outcomes?"
+  },
+  {
+    "query_id": 90,
+    "pairs": [
+      [
+        [
+          1,
+          37187
+        ],
+        [
+          2,
+          37184
+        ]
+      ],
+      [
+        [
+          94,
+          37132
+        ],
+        [
+          95,
+          37135
+        ]
+      ]
+    ],
+    "question": "Does 'The Verge' claim that Google has the ability to resolve issues related to Android app distribution and in-app payment systems, while 'TechCrunch' accuses Google of anticompetitive behavior towards news publishers, indicating a difference in Google's impact on different industries?"
+  },
+  {
+    "query_id": 91,
+    "pairs": [
+      [
+        [
+          62,
+          14575
+        ],
+        [
+          63,
+          14578
+        ]
+      ],
+      [
+        [
+          74,
+          14744
+        ],
+        [
+          75,
+          14740
+        ]
+      ],
+      [
+        [
+          90,
+          14591
+        ],
+        [
+          91,
+          14588
+        ]
+      ]
+    ],
+    "question": "Does the Polygon Diablo 4 guide for Sorcerer builds in season 2 provide simplified versions of the builds in a similar manner to how the Polygon Diablo 4 guide for Barbarian builds does for the same season?"
+  },
+  {
+    "query_id": 93,
+    "pairs": [
+      [
+        [
+          27,
+          2786
+        ],
+        [
+          28,
+          2789
+        ]
+      ]
+    ],
+    "question": "Who is the individual under 30, previously likened to a notable investor by some but not by TechCrunch, accused of misusing a billion dollars of customer funds from a cryptocurrency exchange, and has faced allegations of fraud with the intent of gaining wealth, power, and influence, as reported by TechCrunch and The Verge?"
+  },
+  {
+    "query_id": 95,
+    "pairs": [
+      [
+        [
+          49,
+          4524
+        ],
+        [
+          50,
+          4527
+        ]
+      ]
+    ],
+    "question": "Between the report from CBSSports.com published on October 12, 2023, concerning Taylor Swift's rumored romance with Travis Kelce, and the report from The Independent - Life and Style published on December 6, 2023, about Taylor Swift's relationship with Travis Kelce, was there a change in the reporting of Taylor Swift's relationship status?"
+  },
+  {
+    "query_id": 96,
+    "pairs": [
+      [
+        [
+          81,
+          18487
+        ],
+        [
+          82,
+          18484
+        ]
+      ]
+    ],
+    "question": "Between the TechCrunch report on Sam Bankman-Fried published on October 6, 2023, and the TechCrunch report on Sam Bankman-Fried published on October 7, 2023, was there consistency in the portrayal of Sam Bankman-Fried's actions related to the FTX collapse?"
+  },
+  {
+    "query_id": 97,
+    "pairs": [
+      [
+        [
+          6,
+          1438
+        ],
+        [
+          7,
+          1435
+        ]
+      ],
+      [
+        [
+          56,
+          13546
+        ],
+        [
+          57,
+          13543
+        ]
+      ]
+    ],
+    "question": "Which company, according to articles from TechCrunch and The Age, has not only invested billions to remain the default search engine on various devices but is also accused of manipulating search results for ad revenue and harming news publishers' revenues through anticompetitive practices?"
+  },
+  {
+    "query_id": 98,
+    "pairs": [
+      [
+        [
+          1,
+          7595
+        ],
+        [
+          2,
+          7597
+        ]
+      ],
+      [
+        [
+          4,
+          7811
+        ],
+        [
+          5,
+          7813
+        ]
+      ],
+      [
+        [
+          11,
+          7498
+        ],
+        [
+          12,
+          7501
+        ]
+      ],
+      [
+        [
+          34,
+          7549
+        ],
+        [
+          35,
+          7552
+        ]
+      ],
+      [
+        [
+          60,
+          7583
+        ],
+        [
+          61,
+          7580
+        ]
+      ],
+      [
+        [
+          105,
+          22176
+        ],
+        [
+          106,
+          22180
+        ]
+      ]
+    ],
+    "question": "Do the articles from Sporting News on 'Line Shopping in Sports Betting' and 'NBA Rookie of the Year Odds' both agree that Sportsbooks adjust their practices (profit from odds and lines, and tighten betting lines) based on certain conditions, or do they present different strategies used by Sportsbooks?"
+  },
+  {
+    "query_id": 99,
+    "pairs": [
+      [
+        [
+          1,
+          7597
+        ],
+        [
+          2,
+          7595
+        ]
+      ],
+      [
+        [
+          3,
+          7811
+        ],
+        [
+          4,
+          7813
+        ]
+      ],
+      [
+        [
+          11,
+          7498
+        ],
+        [
+          12,
+          7501
+        ]
+      ],
+      [
+        [
+          31,
+          7804
+        ],
+        [
+          32,
+          7657
+        ]
+      ],
+      [
+        [
+          53,
+          7668
+        ],
+        [
+          54,
+          7665
+        ]
+      ],
+      [
+        [
+          55,
+          29291
+        ],
+        [
+          56,
+          29293
+        ]
+      ],
+      [
+        [
+          58,
+          29236
+        ],
+        [
+          59,
+          29239
+        ]
+      ],
+      [
+        [
+          64,
+          7549
+        ],
+        [
+          65,
+          7552
+        ]
+      ]
+    ],
+    "question": "Has the approach of Sportsbooks in adjusting betting lines and odds, as reported by Sporting News after October 4, 2023, and before November 1, 2023, remained consistent?"
+  },
+  {
+    "query_id": 100,
+    "pairs": [
+      [
+        [
+          28,
+          54655
+        ],
+        [
+          29,
+          54656
+        ]
+      ],
+      [
+        [
+          36,
+          46615
+        ],
+        [
+          37,
+          46612
+        ]
+      ],
+      [
+        [
+          57,
+          46449
+        ],
+        [
+          58,
+          46446
+        ]
+      ],
+      [
+        [
+          78,
+          9127
+        ],
+        [
+          79,
+          9123
+        ]
+      ],
+      [
+        [
+          92,
+          54689
+        ],
+        [
+          93,
+          54686
+        ]
+      ]
+    ],
+    "question": "Does the 'Fortune' article suggest that 'Fifth Third 1.67% Card' holders can redeem points for statement credits in the same way that 'Fortune' indicates 'American Express Cash Magnet® cardholders' can redeem cash back rewards for statement credits?"
+  },
+  {
+    "query_id": 102,
+    "pairs": [
+      [
+        [
+          54,
+          26028
+        ],
+        [
+          55,
+          26031
+        ]
+      ]
+    ],
+    "question": "Between the report by The Verge on Google's impact on the internet's appearance published on November 1, 2023, and the TechCrunch article discussing the class action antitrust suit against Google published on December 15, 2023, was there a change in the portrayal of Google's influence on the internet and its stakeholders?"
+  },
+  {
+    "query_id": 104,
+    "pairs": [
+      [
+        [
+          17,
+          23021
+        ],
+        [
+          18,
+          23024
+        ]
+      ],
+      [
+        [
+          71,
+          37786
+        ],
+        [
+          72,
+          37791
+        ]
+      ]
+    ],
+    "question": "Did the article from Music Business Worldwide about \"Iñigo Quintero's Si No Estás\" reaching the top of Spotify's Global Top 50 and the article from Music Business Worldwide discussing Capitol Music Group's status as the top-performing label both indicate a leading position in their respective music industry categories?"
+  },
+  {
+    "query_id": 105,
+    "pairs": [
+      [
+        [
+          54,
+          44017
+        ],
+        [
+          55,
+          44013
+        ]
+      ],
+      [
+        [
+          63,
+          43995
+        ],
+        [
+          64,
+          43998
+        ]
+      ]
+    ],
+    "question": "Do the articles from Fortune and Science News For Students both agree that scientists have successfully created quantum dots in a lab, and do they both suggest that the properties of these quantum dots can be altered without changing their molecular composition?"
+  },
+  {
+    "query_id": 107,
+    "pairs": [
+      [
+        [
+          6,
+          1435
+        ],
+        [
+          7,
+          1438
+        ]
+      ],
+      [
+        [
+          82,
+          26031
+        ],
+        [
+          84,
+          26028
+        ]
+      ]
+    ],
+    "question": "Which company, often covered by The Verge and TechCrunch, has been reported to make deals with major tech companies to maintain its default search engine status, influences local search rankings with specific criteria, and faces a class action antitrust suit for its impact on news publishers' content and revenue?"
+  },
+  {
+    "query_id": 113,
+    "pairs": [
+      [
+        [
+          28,
+          1438
+        ],
+        [
+          29,
+          1435
+        ]
+      ],
+      [
+        [
+          76,
+          37196
+        ],
+        [
+          77,
+          37199
+        ]
+      ]
+    ],
+    "question": "Does the TechCrunch article suggest that Google's behavior towards news publishers is anticompetitive, while The Age article accuses Google of manipulating Search for ad revenue, and another TechCrunch article reports on Google's hardware event showcase, indicating differing areas of concern with Google's practices?"
+  },
+  {
+    "query_id": 115,
+    "pairs": [
+      [
+        [
+          5,
+          1438
+        ],
+        [
+          6,
+          1435
+        ]
+      ],
+      [
+        [
+          106,
+          26031
+        ],
+        [
+          108,
+          26028
+        ]
+      ]
+    ],
+    "question": "What company, featured in articles from both The Verge and TechCrunch, is responsible for ranking local search results, recently showcased new hardware developments at an annual event, and has been accused in a class action antitrust suit of harming news publishers' bottom lines?"
+  },
+  {
+    "query_id": 116,
+    "pairs": [
+      [
+        [
+          8,
+          1435
+        ],
+        [
+          9,
+          1438
+        ]
+      ],
+      [
+        [
+          107,
+          26031
+        ],
+        [
+          108,
+          26028
+        ]
+      ]
+    ],
+    "question": "Which company, reported by The Verge and TechCrunch, was described as having no valid alternatives for search engine services at the time of a certain negotiation and has also been associated with spending billions to maintain its default status across platforms and with practices that harm news publishers' revenues?"
+  },
+  {
+    "query_id": 117,
+    "pairs": [
+      [
+        [
+          52,
+          4527
+        ],
+        [
+          53,
+          4524
+        ]
+      ],
+      [
+        [
+          101,
+          4408
+        ],
+        [
+          102,
+          4406
+        ]
+      ]
+    ],
+    "question": "Between the report from The Independent - Life and Style published on October 30, 2023, stating Taylor Swift's commitment to her tour schedule, and the report from The Independent - Life and Style published on December 6, 2023, revealing her openness about her relationship with Travis Kelce, was there a change in the narrative regarding her personal life and professional commitments?"
+  },
+  {
+    "query_id": 119,
+    "pairs": [
+      [
+        [
+          48,
+          4777
+        ],
+        [
+          49,
+          4775
+        ]
+      ]
+    ],
+    "question": "Was there no change in OpenAI's strategic focus as reported by TechCrunch between the report on the launch of GPT-4 with vision on September 28, 2023, and the report on the push for an \"app store for AI\" as the primary platform for AI tools on December 19, 2023?"
+  },
+  {
+    "query_id": 120,
+    "pairs": [
+      [
+        [
+          27,
+          51879
+        ],
+        [
+          28,
+          51882
+        ]
+      ],
+      [
+        [
+          93,
+          51850
+        ],
+        [
+          94,
+          51847
+        ]
+      ]
+    ],
+    "question": "Did The Age report on November 7, 2023, contradict the allegations of Donald Trump's financial misrepresentations after the report by Fortune on September 26, 2023, claiming Donald Trump inflated the value of his Trump Tower apartment?"
+  },
+  {
+    "query_id": 121,
+    "pairs": [
+      [
+        [
+          63,
+          10854
+        ],
+        [
+          64,
+          10856
+        ]
+      ]
+    ],
+    "question": "Which company, covered by TechCrunch for its ability to construct new factories, also offers a two-pack of USB-C-to-USB-C cables as noted by Polygon, introduced invite-only deals during Prime Day as reported by Wired, and is considered by sellers featured on Cnbc | World Business News Leader to provide a life-changing opportunity through its platform?"
+  },
+  {
+    "query_id": 124,
+    "pairs": [
+      [
+        [
+          14,
+          1438
+        ],
+        [
+          15,
+          1435
+        ]
+      ],
+      [
+        [
+          74,
+          1351
+        ],
+        [
+          75,
+          1348
+        ]
+      ]
+    ],
+    "question": "Between the TechCrunch report on the Google antitrust case published on October 31, 2023, and the TechCrunch report on the class action antitrust suit against Google published on December 15, 2023, was there a consistency in reporting Google's anticompetitive practices?"
+  },
+  {
+    "query_id": 126,
+    "pairs": [
+      [
+        [
+          52,
+          4406
+        ],
+        [
+          53,
+          4408
+        ]
+      ]
+    ],
+    "question": "Who is the artist that has a fully booked Eras Tour for the next year, has been invited and accepted to attend a game at Arrowhead Stadium, maintains privacy from the paparazzi despite public outings, and is openly in a relationship with Travis Kelce, as reported by 'The Independent - Life and Style'?"
+  },
+  {
+    "query_id": 127,
+    "pairs": [
+      [
+        [
+          38,
+          13523
+        ],
+        [
+          39,
+          13519
+        ]
+      ],
+      [
+        [
+          102,
+          33464
+        ],
+        [
+          103,
+          33467
+        ]
+      ]
+    ],
+    "question": "Does the 'FOX News - Health' article suggest that 'Time-restricted eating' has a positive impact on sleep quality and brain recovery, while 'The Independent - Life and Style' article implies that 'Internet sleep tips and tricks' are not reliably effective for improving sleep?"
+  },
+  {
+    "query_id": 129,
+    "pairs": [
+      [
+        [
+          28,
+          2880
+        ],
+        [
+          29,
+          2877
+        ]
+      ],
+      [
+        [
+          81,
+          20009
+        ],
+        [
+          82,
+          20014
+        ]
+      ]
+    ],
+    "question": "Who is the individual whose criminal trial, involving allegations of directing a $14 billion misuse of customer funds and self-enrichment through fraud, is reported by both TechCrunch and Cnbc | World Business News Leader, and is also accused of planning a board with experts for a company while excluding investors as directors?"
+  },
+  {
+    "query_id": 130,
+    "pairs": [
+      [
+        [
+          57,
+          18484
+        ],
+        [
+          58,
+          18487
+        ]
+      ]
+    ],
+    "question": "Does the TechCrunch coverage of Sam Bankman-Fried's legal situation agree on the number of fraud and conspiracy charges he is facing, or is there a discrepancy between the articles?"
+  },
+  {
+    "query_id": 132,
+    "pairs": [
+      [
+        [
+          98,
+          31274
+        ],
+        [
+          99,
+          31276
+        ]
+      ]
+    ],
+    "question": "Did the CBSSports.com article report Kenneth Walker III remaining healthy and uninjured during a game, similarly to how the Sporting News article reports injuries for Tee Higgins, Noah Brown, Treylon Burks, and Kadarius Toney preventing their participation in Week 12?"
+  },
+  {
+    "query_id": 133,
+    "pairs": [
+      [
+        [
+          55,
+          4524
+        ],
+        [
+          56,
+          4527
+        ]
+      ],
+      [
+        [
+          101,
+          4516
+        ],
+        [
+          102,
+          4513
+        ]
+      ]
+    ],
+    "question": "Does 'The Independent - Life and Style' article suggest that Taylor Swift is secretive about her relationship with Travis Kelce, while the 'FOX News - Lifestyle' article indicates that she engaged with a viral TikTok video, and does the other 'The Independent - Life and Style' article claim that she has a firm commitment to her Eras Tour schedule?"
+  },
+  {
+    "query_id": 134,
+    "pairs": [
+      [
+        [
+          82,
+          2630
+        ],
+        [
+          83,
+          2626
+        ]
+      ],
+      [
+        [
+          101,
+          2631
+        ],
+        [
+          102,
+          2627
+        ]
+      ]
+    ],
+    "question": "Who is the individual that has become a prominent voice in Silicon Valley, especially regarding artificial intelligence, and has been associated with generative AI technology, whose departure from OpenAI was considered shocking and is also speculated by a prevailing theory to have had issues with truthfulness with the board, as reported by both Fortune and TechCrunch?"
+  },
+  {
+    "query_id": 136,
+    "pairs": [
+      [
+        [
+          26,
+          30084
+        ],
+        [
+          27,
+          30082
+        ]
+      ]
+    ],
+    "question": "Who is the San Francisco 49ers player that has recently been a valuable fantasy football pick according to Sporting News, demonstrated a strong performance against the Cowboys with four touchdowns, yet has shown vulnerability under pressure as reported by CBSSports.com?"
+  },
+  {
+    "query_id": 141,
+    "pairs": [
+      [
+        [
+          28,
+          37077
+        ],
+        [
+          29,
+          37079
+        ]
+      ],
+      [
+        [
+          37,
+          19463
+        ],
+        [
+          38,
+          19460
+        ]
+      ],
+      [
+        [
+          44,
+          19395
+        ],
+        [
+          45,
+          19398
+        ]
+      ]
+    ],
+    "question": "After the Polygon report on Valve's updates to the Steam Deck hardware published on November 9, 2023, and the Engadget review of the Steam Deck OLED version published on the same date, was the reporting on Valve's improvements to the Steam Deck hardware consistent?"
+  },
+  {
+    "query_id": 142,
+    "pairs": [
+      [
+        [
+          3,
+          2880
+        ],
+        [
+          4,
+          2877
+        ]
+      ],
+      [
+        [
+          74,
+          47068
+        ],
+        [
+          75,
+          47072
+        ]
+      ]
+    ],
+    "question": "Who is the individual targeted by Attorney General Letitia James for penalties and a business ban in New York, who also allegedly inflated the value of his Manhattan apartment, as reported by both Fortune and The Age, to conceal the diminished valuation of another one of his properties?"
+  },
+  {
+    "query_id": 146,
+    "pairs": [
+      [
+        [
+          27,
+          1435
+        ],
+        [
+          28,
+          1438
+        ]
+      ],
+      [
+        [
+          75,
+          26031
+        ],
+        [
+          76,
+          26028
+        ]
+      ]
+    ],
+    "question": "Was there no change in the portrayal of Google's impact on the industry between the TechCrunch article on Google's Gemini and its performance claims, and the TechCrunch report on the class action antitrust suit against Google?"
+  },
+  {
+    "query_id": 147,
+    "pairs": [
+      [
+        [
+          60,
+          6498
+        ],
+        [
+          61,
+          6496
+        ]
+      ],
+      [
+        [
+          68,
+          2605
+        ],
+        [
+          69,
+          2607
+        ]
+      ]
+    ],
+    "question": "Who is the individual who became a prominent figure in generative AI technology, showcased a vision for AI agents at OpenAI's developer conference, is associated with a significant departure from OpenAI mentioned in Fortune, and is at the center of a prevailing theory about board truthfulness discussed in TechCrunch?"
+  },
+  {
+    "query_id": 148,
+    "pairs": [
+      [
+        [
+          105,
+          32347
+        ],
+        [
+          106,
+          32344
+        ]
+      ]
+    ],
+    "question": "Does 'The Sydney Morning Herald' suggest that the US economy is accelerating past an optimal level to prevent a recession, while also reporting a prediction by Paul Tudor Jones that the United States economy will enter into a recession early next year?"
+  },
+  {
+    "query_id": 151,
+    "pairs": [
+      [
+        [
+          56,
+          33464
+        ],
+        [
+          57,
+          33467
+        ]
+      ]
+    ],
+    "question": "Does the article from 'The Independent - Life and Style' on the impact of sleep reduction on the immune system align with the same publication's article on the increased risk of insomnia in women due to hormonal differences in terms of the influence of sleep quality on health?"
+  }
+]
