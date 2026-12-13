@@ -53,6 +53,7 @@
 /output/episodes/
 /output/*.zip
 **/node_modules/
+**/node_modules
 **/.venv/
 **/.git/
 **/__pycache__/
@@ -83,6 +84,11 @@
 /experiments/longllmlingua_study/sources/LLMLingua-*/
 /experiments/recomp/cache/sentence_embeddings.npy
 /experiments/adaptive_rag/sources/*.tar.gz
+/experiments/adaptive_prefix_analysis_20261125/sleep_events.txt
+/experiments/longllmlingua_study/sources/paper.pdf
+/output/**/PPT_모듈/
+/output/**/전달용/
+/output/**/검증/
 /experiments/car/multihop_data/cache/chunks.jsonl
 /experiments/car/multihop_data/cache/corpus_embeddings.npy
 /experiments/car/results/multihop_top40/retrievals.jsonl
