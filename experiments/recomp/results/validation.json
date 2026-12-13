@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "queries": 2189,
+  "method_rows": 13134,
+  "checks": [
+    "frozen retrieval/chunk/source hashes",
+    "candidate membership",
+    "descending score order",
+    "selected prefix",
+    "full per-row token recount",
+    "full per-row evidence recount",
+    "budget maximal prefix",
+    "summary recomputation",
+    "official score parity and cache/uncached parity on latency sample"
+  ],
+  "source_hashes": {
+    "test_selector.py": "2c1765b164ec9854e6634f56dcb87074f8929749971820ecec9a2afe6755b7aa",
+    "benchmark.py": "a9a328904ee3a53018065addbcd7d585389ff5371415277a6a73bd09a21e7e64",
+    "validate_outputs.py": "41b2ccb75237b5c0ee94a51662d5ce51f19b9709cc95458651674fba3221edd9",
+    "selector.py": "ea1780050143ee0ca052e69dd8e81ca8a84168d53574975876b74a8a4562d22d",
+    "common.py": "2c4468c0dea721c65666d69fdc5dd25b95c1ac6ae78f1b47d63fac6c851e89a5",
+    "check_ceiling.py": "0ee0a734f19364cc6c31e17fdef6339be02bca2b8b6cb623e57424936570fb4b",
+    "evaluate.py": "bf699696d22430f12a953d3f52f67963a0e36de590e29d6176aa86f4d36c1cf2",
+    "report.py": "2811a49852085b14dfc9eb14a95824b49f56472a8cd5081351fe7dad611020c3",
+    "prepare.py": "c757a494bde070dc62008c9f2d0e914d1f7ac3431b09d8a5b53a289ff83693b4"
+  }
+}
