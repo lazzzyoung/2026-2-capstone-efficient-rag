@@ -1,0 +1,2 @@
+{"pid": 6648, "started_at": "2026-10-22T05:11:43.902558+00:00", "command": "caffeinate -i python -u run.py", "log": "/Users/kangtaeyeong/Desktop/grade-project/experiments/longllmlingua_full_20261022/worker.log"}
+{"pid": 90943, "started_at": "2026-10-23T05:54:48.466871+00:00", "scope": "timing_only", "log": "/Users/kangtaeyeong/Desktop/grade-project/experiments/longllmlingua_full_20261022/timing_only.log"}

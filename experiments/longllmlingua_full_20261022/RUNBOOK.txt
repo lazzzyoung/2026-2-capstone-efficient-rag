@@ -1,0 +1,41 @@
+LongLLMLingua full-pool extension, 2026-10-22
+
+Start/resume from repository root:
+python3 scripts/start_longllmlingua_full.py
+
+The launcher detaches a worker and requests no idle system sleep using caffeinate -i.
+It does not prevent lid-close sleep, forced sleep, shutdown or loss of power.
+The worker owns an exclusive lock. A second launch does not run a duplicate worker.
+
+Phases:
+1. Verify frozen input/model/code hashes; reuse 96 pilot quality records.
+2. Same 32 query IDs as experiments/tradeoff/results/timing.json and RECOMP.
+   Official compressor without evidence tracing, CPU 1 thread, 3 repetitions.
+   Record each call, verify repeated output checksums, summarize query medians.
+   Fixed Top1..40 prefix selection: 1000-call batches, 3 repetitions.
+3. Full 2189-query quality evaluation, four settings, CPU 4 threads.
+   No new parameter tuning. Verify full-text metric upper bound per query,
+   original token/source tracing, native output reconstruction, metric bounds.
+4. Aggregate all 8756 quality pairs, validate completeness, compute paired
+   intervals and fixed-k controls, generate dated report and charts automatically.
+
+No answer generation. Original 24-query results remain in their original folder.
+The whole pool is previously used research data, not a new independent test set.
+Prior pilot/development 28 queries are tagged; other 2161 queries are tagged new
+for this compression study. Reported final timings use only repeated 1-thread runs.
+
+Every completed inference record is flushed and fsynced. On resume, completed
+query/method/repeat keys are skipped. An interrupted trailing JSONL fragment is
+saved separately before truncation; a malformed complete line stops the run.
+Results are not silently recomputed under changed scientific code/protocol.
+
+Live records:
+results/status.json, results/timing.jsonl, results/details.jsonl, worker.log
+Audience report: output/2026-10-22/LongLLMLingua/index.html
+The progress page refreshes every 60 seconds while pending. Last update is UTC.
+
+Environment:
+Reuses experiments/longllmlingua_study/.venv and offline GPT-2 model files.
+threadpoolctl 3.7.0 was repacked from the existing CAR pure-Python installation;
+wheel and provenance are stored in dependencies/ and dependency_provenance.json.
+No API charges are incurred by this CPU-only local inference.

@@ -1,0 +1,13 @@
+{
+  "state": "timing_complete",
+  "scope": "timing_only",
+  "updated_at": "2026-10-23T06:21:22.756637+00:00",
+  "pid": 90943,
+  "process_running": false,
+  "timing_completed": 384,
+  "timing_total": 384,
+  "quality_completed": 96,
+  "quality_total": 8756,
+  "full_quality_resumed": false,
+  "validation": "passed"
+}

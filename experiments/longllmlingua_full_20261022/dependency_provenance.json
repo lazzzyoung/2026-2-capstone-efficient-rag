@@ -1,0 +1,8 @@
+{
+  "package": "threadpoolctl",
+  "version": "3.7.0",
+  "source": "existing experiments/car/.venv/lib/python3.14/site-packages installation",
+  "pure_python": true,
+  "wheel_sha256": "511862f761483b080457e7d1b078088fc7fb84eb82a5cd91bcd8d0a894243a0d",
+  "purpose": "match numeric CPU thread limit to prior timing"
+}
