@@ -1,0 +1,121 @@
+{
+  "status": "passed",
+  "html_files": 5,
+  "broken_links": [],
+  "browser_checks": [
+    {
+      "name": "공통기준",
+      "overflow": false,
+      "images": [],
+      "title": "공통기준"
+    },
+    {
+      "name": "공통기준",
+      "mobileOverflow": false,
+      "mobileOverflowElements": []
+    },
+    {
+      "name": "DPS",
+      "overflow": false,
+      "images": [],
+      "title": "DPS"
+    },
+    {
+      "name": "DPS",
+      "mobileOverflow": false,
+      "mobileOverflowElements": []
+    },
+    {
+      "name": "LongLLMLingua",
+      "overflow": false,
+      "images": [
+        {
+          "src": "자료/loss_stages.png",
+          "loaded": true
+        },
+        {
+          "src": "자료/counts.png",
+          "loaded": true
+        },
+        {
+          "src": "자료/time_coverage.png",
+          "loaded": true
+        },
+        {
+          "src": "자료/tradeoff.png",
+          "loaded": true
+        }
+      ],
+      "title": "LongLLMLingua"
+    },
+    {
+      "name": "LongLLMLingua",
+      "mobileOverflow": false,
+      "mobileOverflowElements": [
+        {
+          "tag": "TABLE",
+          "cls": "",
+          "id": "",
+          "width": 420,
+          "right": 437
+        },
+        {
+          "tag": "TABLE",
+          "cls": "",
+          "id": "",
+          "width": 630,
+          "right": 647
+        },
+        {
+          "tag": "TABLE",
+          "cls": "",
+          "id": "",
+          "width": 630,
+          "right": 647
+        },
+        {
+          "tag": "TABLE",
+          "cls": "",
+          "id": "",
+          "width": 420,
+          "right": 437
+        },
+        {
+          "tag": "TABLE",
+          "cls": "",
+          "id": "",
+          "width": 630,
+          "right": 647
+        },
+        {
+          "tag": "TABLE",
+          "cls": "",
+          "id": "",
+          "width": 420,
+          "right": 437
+        },
+        {
+          "tag": "TABLE",
+          "cls": "",
+          "id": "",
+          "width": 630,
+          "right": 647
+        }
+      ]
+    },
+    {
+      "name": "portable",
+      "overflow": false,
+      "imagesLoaded": true,
+      "localDependencies": []
+    },
+    {
+      "name": "portable-expanded",
+      "overflow": false
+    }
+  ],
+  "portable_sha256": "2d841b62af98319f65efbac206679504f73e950e8a48a836ee9f2021da6178af",
+  "alignment_check": "report_alignment.json",
+  "experiment_comparison": "../evaluation/consistency_audit.json",
+  "scope": "report regeneration and stored-data audit; no new inference or repeated timing"
+}

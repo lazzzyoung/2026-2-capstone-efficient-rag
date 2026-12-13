@@ -1,0 +1,12 @@
+{
+  "split": "evaluation",
+  "query": 24,
+  "total_queries": 24,
+  "query_id": 2537,
+  "method": "base50",
+  "tokens": 5815,
+  "coarse": 40,
+  "exact_recall": 0.0,
+  "seconds": 52.21,
+  "elapsed_seconds": 3529.9
+}

@@ -1,0 +1,17 @@
+{
+  "query_id": 0,
+  "exact_native_output_match": true,
+  "token_trace_decoding_match": true,
+  "coarse_count": 40,
+  "coarse_fact_hits": [
+    true,
+    true,
+    false
+  ],
+  "final_fact_hits": [
+    false,
+    false,
+    false
+  ],
+  "seconds": 45.18587745819241
+}

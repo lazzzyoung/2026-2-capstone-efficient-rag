@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "scope": "DPS appendix removal; content and internal anchors only",
+  "portable_sha256": "01c094a15d77c58ff3ab0357dcac17dfcbd63c876542880124984c4b02083619",
+  "dps_appendix_removed": true,
+  "common_appendix_retained": true,
+  "separate_dps_and_overview_retained": true
+}

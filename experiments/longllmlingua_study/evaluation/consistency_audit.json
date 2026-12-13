@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "scope": "existing artifacts; no new compression or timing execution",
+  "fixed_control_rows_checked": 960,
+  "fixed_metric_cells_checked": 2880,
+  "fixed_controls_equal_prior_car": true,
+  "evaluation_rows": 96,
+  "evaluation_queries": 24,
+  "aggregate_means_and_time_p95_verified": true,
+  "input_provenance_verified": true,
+  "official_output_equivalence_verified": true,
+  "development_evaluation_disjoint": true,
+  "shared_process": [
+    "paper and implementation provenance",
+    "frozen common candidates and prompt token counting",
+    "baseline evaluation",
+    "single-parameter modification hypothesis",
+    "paired outcomes",
+    "fixed-k and actual-token controls",
+    "failure examples",
+    "project implications"
+  ],
+  "differences": [
+    {
+      "item": "quality sample",
+      "prior": "CAR/TAA-k/RECOMP: 2189 queries",
+      "current": "24 fixed balanced queries; 4 separate development queries",
+      "status": "pilot only; full evaluation not run"
+    },
+    {
+      "item": "timing",
+      "prior": "32 queries, 3 repeats, per-query median, CPU 1 thread",
+      "current": "24 queries, 1 run per setting, CPU 4 threads",
+      "status": "provisional; not a matched cross-method speed comparison"
+    },
+    {
+      "item": "evidence scoring",
+      "prior": "whole chunks or selected source sentence spans",
+      "current": "source-specific original token tracing plus exact normalized fact text",
+      "status": "adapted to token deletion; full-text upper bound validated; neither is answer accuracy"
+    },
+    {
+      "item": "original paper reproduction",
+      "prior": "method-specific application studies; routing evaluated separately",
+      "current": "official LongLLMLingua with GPT-2 on CPU instead of main-paper LLaMA-2-7B-Chat",
+      "status": "not full paper reproduction"
+    }
+  ],
+  "inputs_sha256": {
+    "experiments/car_study/results/fixed_topk.npz": "7b92271c39089ded6c48cae843d642898cdaae4f146eb3f365053c59658a6163",
+    "experiments/longllmlingua_study/protocol.json": "fce51b5383e742ccd7fa516ccff9af291e136f387009eefa977e51b7865b83ec",
+    "experiments/longllmlingua_study/evaluation/details.jsonl": "d7855e1d0c84d5cff74f9ae1d421890c8b0050fccc1f1d827ea59a1d445920e4",
+    "experiments/longllmlingua_study/evaluation/fixed_topk.json": "3ea63cd62e95e0c15deb5b3154734c30576a60193c01c8715ece7bb3f0aff65d",
+    "experiments/longllmlingua_study/evaluation/summary.json": "7d3b20b2d9c16fd793034ebd1a148073fd19bbd430a84608d7c6c56560742eb5"
+  }
+}

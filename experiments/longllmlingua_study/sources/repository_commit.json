@@ -1,0 +1,130 @@
+{
+  "sha": "5a4c78ae18ab17a98cf997e8259354e546081d64",
+  "node_id": "C_kwDOJ4oyd9oAKDVhNGM3OGFlMThhYjE3YTk4Y2Y5OTdlODI1OTM1NGU1NDYwODFkNjQ",
+  "commit": {
+    "author": {
+      "name": "Qianhui Wu",
+      "email": "wuqh_thu@foxmail.com",
+      "date": "2026-09-10T23:36:23Z"
+    },
+    "committer": {
+      "name": "GitHub",
+      "email": "noreply@github.com",
+      "date": "2026-09-10T23:36:23Z"
+    },
+    "message": "Merge pull request #257 from danfiedler-msft/danfiedler/pin-actions\n\nPin GitHub Actions to full-length commit SHAs",
+    "tree": {
+      "sha": "115ca03631c1cc8e5e3aeb76f35362eafa176f1f",
+      "url": "https://api.github.com/repos/microsoft/LLMLingua/git/trees/115ca03631c1cc8e5e3aeb76f35362eafa176f1f"
+    },
+    "url": "https://api.github.com/repos/microsoft/LLMLingua/git/commits/5a4c78ae18ab17a98cf997e8259354e546081d64",
+    "comment_count": 0,
+    "verification": {
+      "verified": true,
+      "reason": "valid",
+      "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqoz73CRC1aQ7uu5UhlAAAEiIQAEJfViKWyqMC6ZHUg34ocQD5\nMp2hjitTMpxguxIoxW7ZZLirYpVY20iOkbEb0UD5gaWbQnObePAveYaCqrdp5PAD\njsO8Tc+Y0NVrLJGXqbWu1LALeKmlaJAtHJgGrSyotfGdwhzExMx3AEWUB+/PB7ng\n44Hja0R1DMRQXg9jfwsIo7HVKMlbJSftX39LxdDPn3urL7dfXdJWpHWaQoeWZJOy\n3w3mC7Oh57KNt3/6DZLb59B8/gwRjl9Mm2wtnea41GOMLUTmJP38sQUzvOlQpOfP\n8fzwjfvoaYBefFUs9+klVUGxl/0X9o+DgzktGcHF1clXQjiuNbLK8g2ulNu42kXS\necsFKbcNZz6/YMydGNDqqb3aMWpbrXUW7aVPNUZMc2CkVb64h20AfDjUcE7h5tem\nU8F4YuYWANxcdwnodKjWgzsup9G7vTBfj4B1PoA3WqfsNrS0YR/RPvj1fI34AE9z\n9NOSSmaqXjqaNgaeP01fujiZ5N+tgw83thF8W7ZdJttIWKGKf+tOkgk6IiZALH9B\neMqhJENGFIYuwy83TtSzLscULc+j29lghsiM7kF4pIdRekqPo4ssaoqaoPb+eR2V\nnHOqVd+bQSwTq+jhoQeTYE6jnH6ork1H++EfJ/Jh9lfUfD17Vyo3F3ulAJtiMbdw\n2ijCvlLKemalGio5pVNl\n=mCrJ\n-----END PGP SIGNATURE-----\n",
+      "payload": "tree 115ca03631c1cc8e5e3aeb76f35362eafa176f1f\nparent e0e9d99beb94098bbd924aa53c2c112eac41c758\nparent 33fc81ec613040e16c9123ee34118fd6067493c3\nauthor Qianhui Wu <wuqh_thu@foxmail.com> 1789083383 -0700\ncommitter GitHub <noreply@github.com> 1789083383 -0700\n\nMerge pull request #257 from danfiedler-msft/danfiedler/pin-actions\n\nPin GitHub Actions to full-length commit SHAs",
+      "verified_at": "2026-09-10T23:36:24Z"
+    }
+  },
+  "url": "https://api.github.com/repos/microsoft/LLMLingua/commits/5a4c78ae18ab17a98cf997e8259354e546081d64",
+  "html_url": "https://github.com/microsoft/LLMLingua/commit/5a4c78ae18ab17a98cf997e8259354e546081d64",
+  "comments_url": "https://api.github.com/repos/microsoft/LLMLingua/commits/5a4c78ae18ab17a98cf997e8259354e546081d64/comments",
+  "author": {
+    "login": "QianhuiWu",
+    "id": 25097258,
+    "node_id": "MDQ6VXNlcjI1MDk3MjU4",
+    "avatar_url": "https://avatars.githubusercontent.com/u/25097258?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/QianhuiWu",
+    "html_url": "https://github.com/QianhuiWu",
+    "followers_url": "https://api.github.com/users/QianhuiWu/followers",
+    "following_url": "https://api.github.com/users/QianhuiWu/following{/other_user}",
+    "gists_url": "https://api.github.com/users/QianhuiWu/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/QianhuiWu/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/QianhuiWu/subscriptions",
+    "organizations_url": "https://api.github.com/users/QianhuiWu/orgs",
+    "repos_url": "https://api.github.com/users/QianhuiWu/repos",
+    "events_url": "https://api.github.com/users/QianhuiWu/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/QianhuiWu/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "committer": {
+    "login": "web-flow",
+    "id": 19864447,
+    "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+    "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/web-flow",
+    "html_url": "https://github.com/web-flow",
+    "followers_url": "https://api.github.com/users/web-flow/followers",
+    "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+    "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+    "organizations_url": "https://api.github.com/users/web-flow/orgs",
+    "repos_url": "https://api.github.com/users/web-flow/repos",
+    "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/web-flow/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "parents": [
+    {
+      "sha": "e0e9d99beb94098bbd924aa53c2c112eac41c758",
+      "url": "https://api.github.com/repos/microsoft/LLMLingua/commits/e0e9d99beb94098bbd924aa53c2c112eac41c758",
+      "html_url": "https://github.com/microsoft/LLMLingua/commit/e0e9d99beb94098bbd924aa53c2c112eac41c758"
+    },
+    {
+      "sha": "33fc81ec613040e16c9123ee34118fd6067493c3",
+      "url": "https://api.github.com/repos/microsoft/LLMLingua/commits/33fc81ec613040e16c9123ee34118fd6067493c3",
+      "html_url": "https://github.com/microsoft/LLMLingua/commit/33fc81ec613040e16c9123ee34118fd6067493c3"
+    }
+  ],
+  "stats": {
+    "total": 19,
+    "additions": 15,
+    "deletions": 4
+  },
+  "files": [
+    {
+      "sha": "2c48305b7ebfacab31ce047af013052697fd778b",
+      "filename": ".github/dependabot.yml",
+      "status": "added",
+      "additions": 11,
+      "deletions": 0,
+      "changes": 11,
+      "blob_url": "https://github.com/microsoft/LLMLingua/blob/5a4c78ae18ab17a98cf997e8259354e546081d64/.github%2Fdependabot.yml",
+      "raw_url": "https://github.com/microsoft/LLMLingua/raw/5a4c78ae18ab17a98cf997e8259354e546081d64/.github%2Fdependabot.yml",
+      "contents_url": "https://api.github.com/repos/microsoft/LLMLingua/contents/.github%2Fdependabot.yml?ref=5a4c78ae18ab17a98cf997e8259354e546081d64",
+      "patch": "@@ -0,0 +1,11 @@\n+version: 2\n+updates:\n+  - package-ecosystem: \"github-actions\"\n+    directory: \"/\"\n+    groups:\n+      github-actions:\n+        patterns: [\"*\"]\n+    schedule:\n+      interval: \"weekly\"\n+    cooldown:\n+      default-days: 7"
+    },
+    {
+      "sha": "7ccd95cc1927ca67e418d4dc3a50406b261bb917",
+      "filename": ".github/workflows/release.yml",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "blob_url": "https://github.com/microsoft/LLMLingua/blob/5a4c78ae18ab17a98cf997e8259354e546081d64/.github%2Fworkflows%2Frelease.yml",
+      "raw_url": "https://github.com/microsoft/LLMLingua/raw/5a4c78ae18ab17a98cf997e8259354e546081d64/.github%2Fworkflows%2Frelease.yml",
+      "contents_url": "https://api.github.com/repos/microsoft/LLMLingua/contents/.github%2Fworkflows%2Frelease.yml?ref=5a4c78ae18ab17a98cf997e8259354e546081d64",
+      "patch": "@@ -24,9 +24,9 @@ jobs:\n       id-token: write\n     steps:\n       - name: Checkout\n-        uses: actions/checkout@v3\n+        uses: actions/checkout@a37ce9120846195fa4ece8f58b268e6043cb2f26 # v3.7.0\n       - name: Set up Python ${{ matrix.python-version }}\n-        uses: actions/setup-python@v5\n+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0\n         with:\n           python-version: ${{ matrix.python-version }}\n "
+    },
+    {
+      "sha": "12eae64db03675aa4de6bb3993b80ddbf3a88923",
+      "filename": ".github/workflows/unittest.yml",
+      "status": "modified",
+      "additions": 2,
+      "deletions": 2,
+      "changes": 4,
+      "blob_url": "https://github.com/microsoft/LLMLingua/blob/5a4c78ae18ab17a98cf997e8259354e546081d64/.github%2Fworkflows%2Funittest.yml",
+      "raw_url": "https://github.com/microsoft/LLMLingua/raw/5a4c78ae18ab17a98cf997e8259354e546081d64/.github%2Fworkflows%2Funittest.yml",
+      "contents_url": "https://api.github.com/repos/microsoft/LLMLingua/contents/.github%2Fworkflows%2Funittest.yml?ref=5a4c78ae18ab17a98cf997e8259354e546081d64",
+      "patch": "@@ -23,9 +23,9 @@ jobs:\n           - os: macos-latest\n             python-version: '3.9'\n     steps:\n-      - uses: actions/checkout@v4\n+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0\n       - name: Set up Python ${{ matrix.python-version }}\n-        uses: actions/setup-python@v5\n+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0\n         with:\n           python-version: ${{ matrix.python-version }}\n "
+    }
+  ]
+}

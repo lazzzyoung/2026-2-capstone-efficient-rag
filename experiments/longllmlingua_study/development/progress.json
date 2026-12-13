@@ -1,0 +1,12 @@
+{
+  "split": "development",
+  "query": 4,
+  "total_queries": 4,
+  "query_id": 179,
+  "method": "base50",
+  "tokens": 5958,
+  "coarse": 40,
+  "exact_recall": 0.0,
+  "seconds": 49.36,
+  "elapsed_seconds": 330.2
+}

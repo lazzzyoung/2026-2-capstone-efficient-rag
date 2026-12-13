@@ -1,0 +1,65 @@
+LongLLMLingua CPU study — 2026-10-15
+
+Scope
+Official Microsoft LongLLMLingua code, pinned by protocol.json. GPT-2 small on CPU,
+not the main paper's LLaMA-2-7B-Chat reproduction. No downstream answer generation.
+
+Frozen evaluation
+4 development questions, 24 disjoint evaluation questions, seed 20261015.
+The evaluation sample is balanced across comparison/inference/temporal types.
+This is exploratory and does not estimate the original pool under its natural mix.
+Only context_budget changes: *2 to +100. Retention targets .25 and .50.
+The +100 value is a coarse-context budget offset, not a final 100-token limit.
+Official code may exceed a coarse budget by the last whole selected context.
+
+Re-run from the repository root
+experiments/longllmlingua_study/.venv/bin/python experiments/longllmlingua_study/check_metrics.py --all-evaluation
+experiments/longllmlingua_study/.venv/bin/python experiments/longllmlingua_study/run_study.py --split development
+experiments/longllmlingua_study/.venv/bin/python experiments/longllmlingua_study/audit_variant.py
+experiments/longllmlingua_study/.venv/bin/python experiments/longllmlingua_study/run_study.py --split evaluation
+experiments/longllmlingua_study/.venv/bin/python experiments/longllmlingua_study/analyze.py
+experiments/longllmlingua_study/.venv/bin/python experiments/longllmlingua_study/audit_consistency.py
+python3 scripts/build_oct15_reports.py
+python3 scripts/package_oct15_report.py
+node experiments/longllmlingua_study/preview.cjs
+
+Execution resumes completed query/setting pairs in details.jsonl. Do not mix code
+or protocol versions in the same output directory. To perform a new independent
+run, retain this directory and create a separately named experiment/output.
+The environment and model are offline; model revision and input hashes are in
+protocol.json, Python dependencies in requirements.lock.txt.
+
+Metrics
+Full prompt tokens use o200k_base, identical answer-prompt framing to the prior
+common benchmark. The compressor's own budget/tokenizer is different; report
+actual full-prompt counts, not nominal retention rates as measured savings.
+Gold facts are matched to their original source title and normalized text. For
+compressed text, source attribution is reconstructed from retained original GPT-2
+token positions. A source name need not survive in the compressed string for
+provenance attribution; this is a diagnostic of source text, not citation quality.
+Gold-token coverage is partial lexical survival, not semantic evidence sufficiency.
+Exact source-specific facts are a strict diagnostic; deleting a harmless function
+word can make the exact match fail even when a reader can recover the meaning.
+
+Timing
+CPU torch 4 threads; one call per question/setting after warmup. Includes document
+scoring, coarse selection, token compression and observational mask recording.
+Excludes model load, retrieval, answer generation, and offline scoring of evidence.
+Settings rotate by question to reduce order bias. This is the user's working Mac,
+not an isolated timing host. Times are provisional, and need dedicated repeated
+measurement before deployment claims. Fixed-prefix slice times in raw fixed_topk
+collection are NOT a comparable end-to-end benchmark and are excluded from tables.
+
+Validation
+Untouched vs instrumented output equivalence on development query 0, base50 and
+reduced50. Every evaluation call also checks retained-token decoding against the
+native compressor's returned string. Metric checks cover full, empty, question-only
+and wrong-source text. Analysis checks hashes, disjoint split, metric bounds and
+fixed-k monotonicity. All charts use the same 24-question subset.
+
+Cross-report consistency
+The 24-query fixed Top-1..40 controls match the prior CAR fixed_topk.npz
+exactly for full prompt tokens, all-fact success, and mean fact recall (960 rows).
+Run audit_consistency.py after analysis and before report generation. This audit
+does not rerun model inference. The frozen protocol remains unchanged.
+Full 2189-query evaluation and a matched repeated timing benchmark are not done.

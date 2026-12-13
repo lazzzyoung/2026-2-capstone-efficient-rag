@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "pages": [
+    "output/2026-10-15/공통기준/index.html",
+    "output/2026-10-15/DPS/index.html",
+    "output/2026-10-15/LongLLMLingua/index.html",
+    "output/2026-10-15/index.html",
+    "output/2026-10-15/전달용/2026-10-15_LongLLMLingua_CPU_실험보고서.html"
+  ],
+  "structure": "technology → paper → environment → baseline → paper comparison → hypothesis → measured changes → cases → tradeoff → project implications",
+  "local_links_and_anchors_valid": true,
+  "table_column_counts_valid": true,
+  "private_coaching_absent": true,
+  "portable_sha256": "2d841b62af98319f65efbac206679504f73e950e8a48a836ee9f2021da6178af",
+  "scope": "structure and stored-data consistency; no additional model experiment"
+}

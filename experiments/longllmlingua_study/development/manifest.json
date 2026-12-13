@@ -1,0 +1,15 @@
+{
+  "split": "development",
+  "count": 4,
+  "settings": 2,
+  "device": "cpu",
+  "threads": 4,
+  "torch": "2.5.1",
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "protocol_sha256": "fce51b5383e742ccd7fa516ccff9af291e136f387009eefa977e51b7865b83ec",
+  "completed_at": "2026-10-15T05:27:55.546264+00:00",
+  "max_document_question_tokens": 464,
+  "model_context_window": 1024,
+  "scope": "No answer generation. Native LongLLMLingua scoring/compression with GPT-2 instead of paper LLaMA-2-7B-Chat. Token position tracing is observational only."
+}
