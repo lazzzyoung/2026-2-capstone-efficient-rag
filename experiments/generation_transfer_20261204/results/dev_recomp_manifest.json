@@ -1,0 +1,11 @@
+{
+  "model_load_seconds": 0.21636416716501117,
+  "device": "cpu",
+  "threads": 4,
+  "blas_threads": 1,
+  "offline_sentence_vectors": true,
+  "retrieval_seconds": null,
+  "offline_sentence_split_seconds": null,
+  "offline_sentence_embedding_seconds": null,
+  "score_and_selection_parity": true
+}

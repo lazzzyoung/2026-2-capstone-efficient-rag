@@ -1,0 +1,9 @@
+{
+  "stage": "long_compression",
+  "split": "test",
+  "completed": 100,
+  "total": 100,
+  "query_id": 2542,
+  "last_native_seconds": 27.913921375060454,
+  "updated_at": "2026-12-04T07:38:10.767039+09:00"
+}

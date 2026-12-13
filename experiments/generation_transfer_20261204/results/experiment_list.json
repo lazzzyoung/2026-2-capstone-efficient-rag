@@ -1,0 +1,52 @@
+{
+  "created_at": "2026-12-04T04:52:32.368683+09:00",
+  "scope": "최종 발표 전 세 가지 추가 실험",
+  "experiments": [
+    {
+      "priority": 1,
+      "name": "입력 선택 및 압축 방식에 따른 답변 개선의 효과",
+      "inputs": [
+        "고정 Top-10",
+        "RECOMP 기존 중복 제거 및 5746 예산",
+        "LongLLMLingua 기존 reduced50 설정"
+      ],
+      "modes": [
+        "기존 답변",
+        "f10 조건 확인과 짧은 JSON",
+        "기존 근거 번호 출력"
+      ],
+      "hypothesis": "같은 답변 개선을 적용한 뒤에도 선택 및 압축 방식에 따른 추가 이점이 있는지 검증",
+      "controls": "동일 질문과 생성 모델, 입력 방법 안에서는 선택된 내용 고정, 동일 생성 방식의 실제 토큰 기준 고정 Top-k 비교",
+      "status": "running_preprocessing"
+    },
+    {
+      "priority": 2,
+      "name": "문장 번호 단독 효과",
+      "comparison": "Top-10 f10 설정에서 번호만 제거",
+      "hypothesis": "짧은 답변의 개선이 번호 삽입 또는 문장 구조 구분에도 의존하는지 확인",
+      "status": "queued_in_same_pipeline"
+    },
+    {
+      "priority": 3,
+      "name": "최대 출력 한도 영향",
+      "comparison": "Top-10 f10 설정의 num_predict만 640에서 64로 변경",
+      "hypothesis": "짧은 JSON 답변의 정확도를 유지하면서 작은 출력 상한을 사용할 수 있는지 확인. 실제 출력 길이가 같으면 상한만 줄인다고 속도가 빨라지지 않을 수 있음.",
+      "status": "queued_in_same_pipeline"
+    }
+  ],
+  "cohort": {
+    "operational_check": [
+      46,
+      72,
+      462,
+      581,
+      1109,
+      1542
+    ],
+    "fresh_test_count": 100,
+    "previous_excluded_count": 864,
+    "select_on_dev_accuracy": false
+  },
+  "timing": "전처리 및 생성은 순차 실행. RECOMP/Long 결과는 질의당 한 번 계산하여 모든 답변 모드에 동일하게 제공하되 비용은 각 모드에 부과. 최초 검색, 오프라인 문장 분할 및 문장 임베딩은 미측정으로 명시.",
+  "semantic_review": "근거 번호 존재 여부와 실제 뒷받침 여부는 구분. 기존 근거 검토 목록을 수동 검토하며, 자동 ID 유효성을 의미 정확도로 보고하지 않음."
+}

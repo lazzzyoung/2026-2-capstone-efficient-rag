@@ -1,0 +1,2 @@
+{"split": "test", "key": "1681:top20:direct", "attempt": 1, "error": "HTTP Error 500: Internal Server Error", "seconds": 1.1253703339025378, "at": "2026-12-04T17:52:22.248708+09:00"}
+{"split": "test", "key": "1681:top20:direct", "attempt": 2, "error": "HTTP Error 500: Internal Server Error", "seconds": 2.086578082991764, "at": "2026-12-04T18:08:13.129695+09:00"}
