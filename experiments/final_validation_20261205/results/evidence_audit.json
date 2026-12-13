@@ -1,0 +1,2647 @@
+{
+  "cohort": "Fresh transfer100 at original execution; reused for final diagnostics",
+  "methods": {
+    "long:direct": {
+      "n": 100,
+      "correct": 42.0,
+      "em": 0.42,
+      "f1": 0.42,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 5262.66,
+      "output_tokens": 2.73,
+      "all_evidence": 0.18,
+      "fact_recall": 0.44583333333333336,
+      "total_seconds": 52.03350021867033,
+      "total_seconds_p95": 58.3364088576287,
+      "prep_seconds": 32.23698678138407,
+      "prep_seconds_p95": 36.15354387424886,
+      "selector_seconds": 32.236250200522484,
+      "selector_seconds_p95": 36.152983208047225,
+      "cache_reset_seconds": 0.00416146087719454,
+      "cache_reset_seconds_p95": 0.013306907983496772,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 8.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 32.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 2.0
+        }
+      }
+    },
+    "long:evidence": {
+      "n": 100,
+      "correct": 66.0,
+      "em": 0.66,
+      "f1": 0.66,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 6849.18,
+      "output_tokens": 148.98,
+      "all_evidence": 0.18,
+      "fact_recall": 0.44583333333333336,
+      "total_seconds": 64.58316742555363,
+      "total_seconds_p95": 71.48590916674584,
+      "prep_seconds": 32.34464649349624,
+      "prep_seconds_p95": 36.25890640770085,
+      "selector_seconds": 32.236250200522484,
+      "selector_seconds_p95": 36.152983208047225,
+      "cache_reset_seconds": 0.003306246100992118,
+      "cache_reset_seconds_p95": 0.00494602499529719,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 19.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 31.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 16.0
+        }
+      }
+    },
+    "long:short": {
+      "n": 100,
+      "correct": 65.0,
+      "em": 0.65,
+      "f1": 0.6510526315789474,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 6674.18,
+      "output_tokens": 9.04,
+      "all_evidence": 0.18,
+      "fact_recall": 0.44583333333333336,
+      "total_seconds": 57.40851060520454,
+      "total_seconds_p95": 64.18676574127748,
+      "prep_seconds": 32.343981817787146,
+      "prep_seconds_p95": 36.25620538243093,
+      "selector_seconds": 32.236250200522484,
+      "selector_seconds_p95": 36.152983208047225,
+      "cache_reset_seconds": 0.0030064930822508236,
+      "cache_reset_seconds_p95": 0.005319691449403757,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 20.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 30.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 15.0
+        }
+      }
+    },
+    "recomp:direct": {
+      "n": 100,
+      "correct": 35.0,
+      "em": 0.35,
+      "f1": 0.35,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 5774.86,
+      "output_tokens": 2.6,
+      "all_evidence": 0.24,
+      "fact_recall": 0.5275,
+      "total_seconds": 21.061606936411184,
+      "total_seconds_p95": 23.01814375980757,
+      "prep_seconds": 0.04987440634634077,
+      "prep_seconds_p95": 0.05856121736578643,
+      "selector_seconds": 0.012177926574632065,
+      "selector_seconds_p95": 0.01623083320446312,
+      "cache_reset_seconds": 0.0029532062537852943,
+      "cache_reset_seconds_p95": 0.00490633300505578,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 5.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 29.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 1.0
+        }
+      }
+    },
+    "recomp:evidence": {
+      "n": 100,
+      "correct": 59.0,
+      "em": 0.59,
+      "f1": 0.59,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 6574.11,
+      "output_tokens": 146.77,
+      "all_evidence": 0.24,
+      "fact_recall": 0.5275,
+      "total_seconds": 31.690111696813737,
+      "total_seconds_p95": 39.035180766088885,
+      "prep_seconds": 0.049856471260241474,
+      "prep_seconds_p95": 0.058000583061948406,
+      "selector_seconds": 0.012177926574632065,
+      "selector_seconds_p95": 0.01623083320446312,
+      "cache_reset_seconds": 0.006259697199002216,
+      "cache_reset_seconds_p95": 0.012056300649419396,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 16.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 30.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 13.0
+        }
+      }
+    },
+    "recomp:short": {
+      "n": 100,
+      "correct": 61.0,
+      "em": 0.61,
+      "f1": 0.61,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 6399.11,
+      "output_tokens": 9.0,
+      "all_evidence": 0.24,
+      "fact_recall": 0.5275,
+      "total_seconds": 24.740561566423604,
+      "total_seconds_p95": 28.869603390386327,
+      "prep_seconds": 0.04883093076287625,
+      "prep_seconds_p95": 0.05721265850588678,
+      "selector_seconds": 0.012177926574632065,
+      "selector_seconds_p95": 0.01623083320446312,
+      "cache_reset_seconds": 0.004246915366558223,
+      "cache_reset_seconds_p95": 0.007423441391438243,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 15.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 32.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 14.0
+        }
+      }
+    },
+    "top10:direct": {
+      "n": 100,
+      "correct": 32.0,
+      "em": 0.32,
+      "f1": 0.32,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 2928.92,
+      "output_tokens": 2.69,
+      "all_evidence": 0.15,
+      "fact_recall": 0.43583333333333324,
+      "total_seconds": 10.787200171404432,
+      "total_seconds_p95": 12.852928784769025,
+      "prep_seconds": 0.0006719876282377956,
+      "prep_seconds_p95": 0.0012298918794840564,
+      "selector_seconds": 0.00024274783208966255,
+      "selector_seconds_p95": 0.0003918919246643779,
+      "cache_reset_seconds": 0.0038473857038644785,
+      "cache_reset_seconds_p95": 0.010947266593575424,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 3.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 27.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 2.0
+        }
+      }
+    },
+    "top10:evidence": {
+      "n": 100,
+      "correct": 68.0,
+      "em": 0.68,
+      "f1": 0.68,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 3766.49,
+      "output_tokens": 129.93,
+      "all_evidence": 0.15,
+      "fact_recall": 0.43583333333333324,
+      "total_seconds": 18.418809322294653,
+      "total_seconds_p95": 22.473681949684394,
+      "prep_seconds": 0.004404115221779985,
+      "prep_seconds_p95": 0.006160807982087133,
+      "selector_seconds": 3.48926531438975e-05,
+      "selector_seconds_p95": 9.646653197705722e-05,
+      "cache_reset_seconds": 0.0030050048119743765,
+      "cache_reset_seconds_p95": 0.004649808537214995,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 22.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 32.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 14.0
+        }
+      }
+    },
+    "top10:short": {
+      "n": 100,
+      "correct": 59.0,
+      "em": 0.59,
+      "f1": 0.5907692307692308,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 3591.49,
+      "output_tokens": 9.67,
+      "all_evidence": 0.15,
+      "fact_recall": 0.43583333333333324,
+      "total_seconds": 13.801066322549794,
+      "total_seconds_p95": 16.181416816730046,
+      "prep_seconds": 0.003034097471360847,
+      "prep_seconds_p95": 0.005181649886071681,
+      "selector_seconds": 6.560605624210588e-05,
+      "selector_seconds_p95": 0.00021597468294203275,
+      "cache_reset_seconds": 0.004727959133607825,
+      "cache_reset_seconds_p95": 0.009214333118870844,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 17.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 30.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 12.0
+        }
+      }
+    },
+    "top10:short64": {
+      "n": 100,
+      "correct": 59.0,
+      "em": 0.59,
+      "f1": 0.5907692307692308,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 3591.49,
+      "output_tokens": 9.67,
+      "all_evidence": 0.15,
+      "fact_recall": 0.43583333333333324,
+      "total_seconds": 13.259600321318205,
+      "total_seconds_p95": 15.799482675595206,
+      "prep_seconds": 0.0028827603205500802,
+      "prep_seconds_p95": 0.0038410991430282587,
+      "selector_seconds": 4.606824560263722e-05,
+      "selector_seconds_p95": 0.00012061698362231237,
+      "cache_reset_seconds": 0.0038494171056243564,
+      "cache_reset_seconds_p95": 0.006817692238837476,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 17.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 30.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 12.0
+        }
+      }
+    },
+    "top10:short_noids": {
+      "n": 100,
+      "correct": 66.0,
+      "em": 0.66,
+      "f1": 0.6674358974358975,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 3009.87,
+      "output_tokens": 9.92,
+      "all_evidence": 0.15,
+      "fact_recall": 0.43583333333333324,
+      "total_seconds": 11.160783412729476,
+      "total_seconds_p95": 13.917205366119736,
+      "prep_seconds": 0.000431033842668859,
+      "prep_seconds_p95": 0.0008520495612174223,
+      "selector_seconds": 5.8762400324658023e-05,
+      "selector_seconds_p95": 0.00015374990180134766,
+      "cache_reset_seconds": 0.0035338963924417483,
+      "cache_reset_seconds_p95": 0.007914567273110145,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 19.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 28.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 19.0
+        }
+      }
+    },
+    "top18:direct": {
+      "n": 100,
+      "correct": 36.0,
+      "em": 0.36,
+      "f1": 0.36,
+      "invalid": 1,
+      "timing_n": 97,
+      "input_tokens": 5224.71,
+      "output_tokens": 3.32,
+      "all_evidence": 0.25,
+      "fact_recall": 0.5508333333333334,
+      "total_seconds": 18.858832948447503,
+      "total_seconds_p95": 22.328216483816504,
+      "prep_seconds": 0.0008112255258236042,
+      "prep_seconds_p95": 0.0014169001486152369,
+      "selector_seconds": 0.0001381280059090902,
+      "selector_seconds_p95": 0.00024716695770621294,
+      "cache_reset_seconds": 0.004171244022388433,
+      "cache_reset_seconds_p95": 0.012054525641724467,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 6.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 28.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 2.0
+        }
+      }
+    },
+    "top18:evidence": {
+      "n": 100,
+      "correct": 68.0,
+      "em": 0.68,
+      "f1": 0.6866666666666665,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 6545.8,
+      "output_tokens": 146.04,
+      "all_evidence": 0.25,
+      "fact_recall": 0.5508333333333334,
+      "total_seconds": 31.60121162199252,
+      "total_seconds_p95": 37.62230478269047,
+      "prep_seconds": 0.005935022350611914,
+      "prep_seconds_p95": 0.008385650441050526,
+      "selector_seconds": 5.7621988631093626e-05,
+      "selector_seconds_p95": 0.00017998390831053184,
+      "cache_reset_seconds": 0.0032694544787182636,
+      "cache_reset_seconds_p95": 0.009061599988490316,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 21.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 32.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 15.0
+        }
+      }
+    },
+    "top18:short": {
+      "n": 100,
+      "correct": 62.0,
+      "em": 0.62,
+      "f1": 0.6266666666666666,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 6370.8,
+      "output_tokens": 9.09,
+      "all_evidence": 0.25,
+      "fact_recall": 0.5508333333333334,
+      "total_seconds": 24.512944777551365,
+      "total_seconds_p95": 27.52715252498164,
+      "prep_seconds": 0.004317437341801592,
+      "prep_seconds_p95": 0.006631074752658605,
+      "selector_seconds": 7.220272685295528e-05,
+      "selector_seconds_p95": 0.00019482541829347563,
+      "cache_reset_seconds": 0.004026902949955967,
+      "cache_reset_seconds_p95": 0.006411342229694126,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 18.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 31.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 13.0
+        }
+      }
+    },
+    "top19:direct": {
+      "n": 100,
+      "correct": 36.0,
+      "em": 0.36,
+      "f1": 0.36,
+      "invalid": 2,
+      "timing_n": 97,
+      "input_tokens": 5512.56,
+      "output_tokens": 3.83,
+      "all_evidence": 0.25,
+      "fact_recall": 0.5566666666666668,
+      "total_seconds": 20.051227643853053,
+      "total_seconds_p95": 22.661237316392363,
+      "prep_seconds": 0.000414274481710853,
+      "prep_seconds_p95": 0.0006857921369373794,
+      "selector_seconds": 7.904938316529559e-05,
+      "selector_seconds_p95": 0.00017763329669833166,
+      "cache_reset_seconds": 0.0030909016315546845,
+      "cache_reset_seconds_p95": 0.00574268330819904,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 6.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 29.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 1.0
+        }
+      }
+    },
+    "top19:evidence": {
+      "n": 100,
+      "correct": 67.0,
+      "em": 0.67,
+      "f1": 0.6766666666666665,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 6893.01,
+      "output_tokens": 145.16,
+      "all_evidence": 0.25,
+      "fact_recall": 0.5566666666666668,
+      "total_seconds": 32.904601716004386,
+      "total_seconds_p95": 40.773909617261964,
+      "prep_seconds": 0.005482964836944317,
+      "prep_seconds_p95": 0.008561816485598683,
+      "selector_seconds": 8.35528030761124e-05,
+      "selector_seconds_p95": 0.00020951721817255,
+      "cache_reset_seconds": 0.0031701052470190314,
+      "cache_reset_seconds_p95": 0.006539582833647721,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 21.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 31.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 15.0
+        }
+      }
+    },
+    "top19:short": {
+      "n": 100,
+      "correct": 65.0,
+      "em": 0.65,
+      "f1": 0.6573333333333333,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 6718.01,
+      "output_tokens": 9.29,
+      "all_evidence": 0.25,
+      "fact_recall": 0.5566666666666668,
+      "total_seconds": 26.08007084276316,
+      "total_seconds_p95": 29.95948237483389,
+      "prep_seconds": 0.004623616404696992,
+      "prep_seconds_p95": 0.00679350821301341,
+      "selector_seconds": 7.400392391478893e-05,
+      "selector_seconds_p95": 0.00019024973735213237,
+      "cache_reset_seconds": 0.0039295145843331655,
+      "cache_reset_seconds_p95": 0.006263408437371251,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 19.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 30.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 16.0
+        }
+      }
+    },
+    "top20:direct": {
+      "n": 100,
+      "correct": 38.0,
+      "em": 0.38,
+      "f1": 0.38,
+      "invalid": 1,
+      "timing_n": 97,
+      "input_tokens": 5794.61,
+      "output_tokens": 3.2,
+      "all_evidence": 0.25,
+      "fact_recall": 0.5666666666666668,
+      "total_seconds": 21.474947410664456,
+      "total_seconds_p95": 25.580078399553894,
+      "prep_seconds": 0.0004597336855553782,
+      "prep_seconds_p95": 0.0009493911173194634,
+      "selector_seconds": 7.328648869063436e-05,
+      "selector_seconds_p95": 0.0001873001456260675,
+      "cache_reset_seconds": 0.002863594868518028,
+      "cache_reset_seconds_p95": 0.005070399353280661,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 7.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 29.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 2.0
+        }
+      }
+    },
+    "top20:evidence": {
+      "n": 100,
+      "correct": 72.0,
+      "em": 0.72,
+      "f1": 0.72,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 7233.65,
+      "output_tokens": 142.69,
+      "all_evidence": 0.25,
+      "fact_recall": 0.5666666666666668,
+      "total_seconds": 34.28837148702137,
+      "total_seconds_p95": 41.085371307889,
+      "prep_seconds": 0.005547569538994702,
+      "prep_seconds_p95": 0.007946541905403136,
+      "selector_seconds": 8.305668177985653e-05,
+      "selector_seconds_p95": 0.00025061652995645985,
+      "cache_reset_seconds": 0.003262347085689454,
+      "cache_reset_seconds_p95": 0.00792269958183169,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 23.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 31.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 18.0
+        }
+      }
+    },
+    "top20:short": {
+      "n": 100,
+      "correct": 64.0,
+      "em": 0.64,
+      "f1": 0.6428571428571428,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 7058.65,
+      "output_tokens": 8.59,
+      "all_evidence": 0.25,
+      "fact_recall": 0.5666666666666668,
+      "total_seconds": 27.79121983554166,
+      "total_seconds_p95": 33.52417346648872,
+      "prep_seconds": 0.004657535703334305,
+      "prep_seconds_p95": 0.007198400469496844,
+      "selector_seconds": 7.172940855788201e-05,
+      "selector_seconds_p95": 0.0002033333294093608,
+      "cache_reset_seconds": 0.0049039450685311224,
+      "cache_reset_seconds_p95": 0.010874359030276533,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 19.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 30.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 15.0
+        }
+      }
+    },
+    "top40:direct": {
+      "n": 100,
+      "correct": 41.0,
+      "em": 0.41,
+      "f1": 0.41333333333333333,
+      "invalid": 3,
+      "timing_n": 97,
+      "input_tokens": 11554.6,
+      "output_tokens": 4.73,
+      "all_evidence": 0.43,
+      "fact_recall": 0.695,
+      "total_seconds": 49.338498555841504,
+      "total_seconds_p95": 55.67836606735363,
+      "prep_seconds": 0.0008309609112665825,
+      "prep_seconds_p95": 0.0012544082012027496,
+      "selector_seconds": 0.0002035154869837552,
+      "selector_seconds_p95": 0.00034058308228850353,
+      "cache_reset_seconds": 0.0031049884087646132,
+      "cache_reset_seconds_p95": 0.005080083804205034,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 11.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 29.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 1.0
+        }
+      }
+    },
+    "top5:direct": {
+      "n": 100,
+      "correct": 29.0,
+      "em": 0.29,
+      "f1": 0.29,
+      "invalid": 0,
+      "timing_n": 97,
+      "input_tokens": 1508.68,
+      "output_tokens": 2.92,
+      "all_evidence": 0.09,
+      "fact_recall": 0.29583333333333334,
+      "total_seconds": 6.592616883925038,
+      "total_seconds_p95": 8.381480917427686,
+      "prep_seconds": 0.00019980101250880158,
+      "prep_seconds_p95": 0.0004300821572542189,
+      "selector_seconds": 4.2044192782996854e-05,
+      "selector_seconds_p95": 0.0001200916245579719,
+      "cache_reset_seconds": 0.003944385710373982,
+      "cache_reset_seconds_p95": 0.00978370024822652,
+      "by_type": {
+        "comparison_query": {
+          "n": 34,
+          "correct": 1.0
+        },
+        "inference_query": {
+          "n": 33,
+          "correct": 27.0
+        },
+        "temporal_query": {
+          "n": 33,
+          "correct": 1.0
+        }
+      }
+    }
+  },
+  "timing_exclusions": [
+    1681,
+    1724,
+    1821
+  ],
+  "paired_prespecified": {
+    "recomp:short - recomp:direct": {
+      "n": 100,
+      "delta_pp": 26.0,
+      "ci95_pp": [
+        17.0,
+        35.0
+      ],
+      "wins": [
+        26,
+        76,
+        228,
+        339,
+        365,
+        645,
+        797,
+        821,
+        921,
+        1111,
+        1135,
+        1215,
+        1256,
+        1289,
+        1397,
+        1580,
+        1779,
+        1789,
+        1795,
+        1944,
+        1984,
+        2061,
+        2117,
+        2174,
+        2177,
+        2282,
+        2410
+      ],
+      "losses": [
+        1311
+      ],
+      "mcnemar_exact_p": 2.1606683731079102e-07,
+      "holm_p": 1.296401023864746e-06
+    },
+    "long:short - long:direct": {
+      "n": 100,
+      "delta_pp": 23.0,
+      "ci95_pp": [
+        15.0,
+        31.0
+      ],
+      "wins": [
+        19,
+        26,
+        76,
+        339,
+        365,
+        403,
+        622,
+        623,
+        645,
+        797,
+        821,
+        968,
+        977,
+        1135,
+        1215,
+        1256,
+        1397,
+        1779,
+        1789,
+        1944,
+        1984,
+        2038,
+        2311,
+        2410,
+        2529
+      ],
+      "losses": [
+        548,
+        1263
+      ],
+      "mcnemar_exact_p": 5.647540092468262e-06,
+      "holm_p": 2.823770046234131e-05
+    },
+    "recomp:short - recomp:evidence": {
+      "n": 100,
+      "delta_pp": 2.0,
+      "ci95_pp": [
+        -5.0,
+        9.0
+      ],
+      "wins": [
+        339,
+        797,
+        1215,
+        1289,
+        1580,
+        1984,
+        2117,
+        2174
+      ],
+      "losses": [
+        777,
+        815,
+        868,
+        1311,
+        2191,
+        2344
+      ],
+      "mcnemar_exact_p": 0.79052734375,
+      "holm_p": 1.0
+    },
+    "long:short - long:evidence": {
+      "n": 100,
+      "delta_pp": -1.0,
+      "ci95_pp": [
+        -9.0,
+        7.000000000000001
+      ],
+      "wins": [
+        26,
+        339,
+        797,
+        968,
+        1215,
+        1439,
+        1984,
+        2410
+      ],
+      "losses": [
+        777,
+        852,
+        857,
+        868,
+        928,
+        1263,
+        1580,
+        1982,
+        2348
+      ],
+      "mcnemar_exact_p": 1.0,
+      "holm_p": 1.0
+    },
+    "top10:short - top10:short_noids": {
+      "n": 100,
+      "delta_pp": -7.000000000000001,
+      "ci95_pp": [
+        -14.000000000000002,
+        0.0
+      ],
+      "wins": [
+        339,
+        984,
+        1135,
+        1724
+      ],
+      "losses": [
+        162,
+        378,
+        622,
+        645,
+        1311,
+        1397,
+        1520,
+        1779,
+        1795,
+        1982,
+        2097
+      ],
+      "mcnemar_exact_p": 0.11846923828125,
+      "holm_p": 0.473876953125
+    },
+    "top10:short64 - top10:short": {
+      "n": 100,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "wins": [],
+      "losses": [],
+      "mcnemar_exact_p": 1.0,
+      "holm_p": 1.0
+    }
+  },
+  "transitions": [
+    {
+      "changed": "top10:short_noids",
+      "baseline": "top10:direct",
+      "wins": 37,
+      "losses": 3,
+      "win_ids": [
+        19,
+        26,
+        76,
+        78,
+        162,
+        228,
+        365,
+        378,
+        622,
+        645,
+        797,
+        821,
+        968,
+        977,
+        1213,
+        1215,
+        1235,
+        1256,
+        1311,
+        1397,
+        1520,
+        1580,
+        1779,
+        1789,
+        1795,
+        1944,
+        1982,
+        1984,
+        2038,
+        2061,
+        2097,
+        2174,
+        2177,
+        2191,
+        2282,
+        2360,
+        2410
+      ],
+      "loss_ids": [
+        548,
+        984,
+        1724
+      ],
+      "wins_from_unknown": 33,
+      "same_prediction": 34,
+      "by_gold_answer_class": {
+        "yes_no": {
+          "n": 61,
+          "before_correct": 5.0,
+          "after_correct": 38.0
+        },
+        "other": {
+          "n": 39,
+          "before_correct": 27.0,
+          "after_correct": 28.0
+        }
+      }
+    },
+    {
+      "changed": "top10:short",
+      "baseline": "top10:direct",
+      "wins": 28,
+      "losses": 1,
+      "win_ids": [
+        19,
+        26,
+        76,
+        78,
+        228,
+        339,
+        365,
+        797,
+        821,
+        968,
+        977,
+        1135,
+        1213,
+        1215,
+        1235,
+        1256,
+        1580,
+        1789,
+        1944,
+        1984,
+        2038,
+        2061,
+        2174,
+        2177,
+        2191,
+        2282,
+        2360,
+        2410
+      ],
+      "loss_ids": [
+        548
+      ],
+      "wins_from_unknown": 25,
+      "same_prediction": 36,
+      "by_gold_answer_class": {
+        "yes_no": {
+          "n": 61,
+          "before_correct": 5.0,
+          "after_correct": 29.0
+        },
+        "other": {
+          "n": 39,
+          "before_correct": 27.0,
+          "after_correct": 30.0
+        }
+      }
+    },
+    {
+      "changed": "top10:evidence",
+      "baseline": "top10:direct",
+      "wins": 36,
+      "losses": 0,
+      "win_ids": [
+        19,
+        76,
+        78,
+        228,
+        365,
+        378,
+        645,
+        788,
+        815,
+        821,
+        852,
+        968,
+        1081,
+        1135,
+        1235,
+        1256,
+        1263,
+        1311,
+        1389,
+        1397,
+        1580,
+        1795,
+        1944,
+        1982,
+        2038,
+        2044,
+        2061,
+        2174,
+        2177,
+        2191,
+        2282,
+        2311,
+        2360,
+        2410,
+        2529,
+        2542
+      ],
+      "loss_ids": [],
+      "wins_from_unknown": 29,
+      "same_prediction": 32,
+      "by_gold_answer_class": {
+        "yes_no": {
+          "n": 61,
+          "before_correct": 5.0,
+          "after_correct": 35.0
+        },
+        "other": {
+          "n": 39,
+          "before_correct": 27.0,
+          "after_correct": 33.0
+        }
+      }
+    },
+    {
+      "changed": "recomp:short",
+      "baseline": "recomp:direct",
+      "wins": 27,
+      "losses": 1,
+      "win_ids": [
+        26,
+        76,
+        228,
+        339,
+        365,
+        645,
+        797,
+        821,
+        921,
+        1111,
+        1135,
+        1215,
+        1256,
+        1289,
+        1397,
+        1580,
+        1779,
+        1789,
+        1795,
+        1944,
+        1984,
+        2061,
+        2117,
+        2174,
+        2177,
+        2282,
+        2410
+      ],
+      "loss_ids": [
+        1311
+      ],
+      "wins_from_unknown": 24,
+      "same_prediction": 41,
+      "by_gold_answer_class": {
+        "yes_no": {
+          "n": 61,
+          "before_correct": 6.0,
+          "after_correct": 29.0
+        },
+        "other": {
+          "n": 39,
+          "before_correct": 29.0,
+          "after_correct": 32.0
+        }
+      }
+    },
+    {
+      "changed": "long:short",
+      "baseline": "long:direct",
+      "wins": 25,
+      "losses": 2,
+      "win_ids": [
+        19,
+        26,
+        76,
+        339,
+        365,
+        403,
+        622,
+        623,
+        645,
+        797,
+        821,
+        968,
+        977,
+        1135,
+        1215,
+        1256,
+        1397,
+        1779,
+        1789,
+        1944,
+        1984,
+        2038,
+        2311,
+        2410,
+        2529
+      ],
+      "loss_ids": [
+        548,
+        1263
+      ],
+      "wins_from_unknown": 22,
+      "same_prediction": 47,
+      "by_gold_answer_class": {
+        "yes_no": {
+          "n": 61,
+          "before_correct": 10.0,
+          "after_correct": 35.0
+        },
+        "other": {
+          "n": 39,
+          "before_correct": 32.0,
+          "after_correct": 30.0
+        }
+      }
+    },
+    {
+      "changed": "top10:evidence",
+      "baseline": "top10:short_noids",
+      "wins": 14,
+      "losses": 12,
+      "win_ids": [
+        548,
+        788,
+        815,
+        852,
+        984,
+        1081,
+        1135,
+        1263,
+        1389,
+        1724,
+        2044,
+        2311,
+        2529,
+        2542
+      ],
+      "loss_ids": [
+        26,
+        162,
+        622,
+        797,
+        977,
+        1213,
+        1215,
+        1520,
+        1779,
+        1789,
+        1984,
+        2097
+      ],
+      "wins_from_unknown": 1,
+      "same_prediction": 72,
+      "by_gold_answer_class": {
+        "yes_no": {
+          "n": 61,
+          "before_correct": 38.0,
+          "after_correct": 35.0
+        },
+        "other": {
+          "n": 39,
+          "before_correct": 28.0,
+          "after_correct": 33.0
+        }
+      }
+    }
+  ],
+  "fixed_k_trend": [
+    {
+      "k": 1,
+      "tokens": {
+        "direct": 388.31,
+        "short": 527.47,
+        "evidence": 702.47
+      },
+      "all_evidence": 0.0,
+      "fact_recall": 0.11333333333333334,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 2,
+      "tokens": {
+        "direct": 672.05,
+        "short": 870.01,
+        "evidence": 1045.01
+      },
+      "all_evidence": 0.0,
+      "fact_recall": 0.15583333333333335,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 3,
+      "tokens": {
+        "direct": 950.45,
+        "short": 1205.35,
+        "evidence": 1380.35
+      },
+      "all_evidence": 0.05,
+      "fact_recall": 0.24416666666666667,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 4,
+      "tokens": {
+        "direct": 1230.76,
+        "short": 1544.76,
+        "evidence": 1719.76
+      },
+      "all_evidence": 0.06,
+      "fact_recall": 0.275,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 5,
+      "tokens": {
+        "direct": 1508.68,
+        "short": 1877.23,
+        "evidence": 2052.23
+      },
+      "all_evidence": 0.09,
+      "fact_recall": 0.29583333333333334,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 6,
+      "tokens": {
+        "direct": 1795.53,
+        "short": 2223.66,
+        "evidence": 2398.66
+      },
+      "all_evidence": 0.12,
+      "fact_recall": 0.3391666666666666,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 7,
+      "tokens": {
+        "direct": 2077.69,
+        "short": 2565.72,
+        "evidence": 2740.72
+      },
+      "all_evidence": 0.13,
+      "fact_recall": 0.3475,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 8,
+      "tokens": {
+        "direct": 2358.71,
+        "short": 2906.01,
+        "evidence": 3081.01
+      },
+      "all_evidence": 0.13,
+      "fact_recall": 0.3725,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 9,
+      "tokens": {
+        "direct": 2644.9,
+        "short": 3250.09,
+        "evidence": 3425.09
+      },
+      "all_evidence": 0.13,
+      "fact_recall": 0.4125,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 10,
+      "tokens": {
+        "direct": 2928.92,
+        "short": 3591.49,
+        "evidence": 3766.49
+      },
+      "all_evidence": 0.15,
+      "fact_recall": 0.43583333333333335,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 11,
+      "tokens": {
+        "direct": 3219.06,
+        "short": 3943.04,
+        "evidence": 4118.04
+      },
+      "all_evidence": 0.16,
+      "fact_recall": 0.4608333333333334,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 12,
+      "tokens": {
+        "direct": 3508.3,
+        "short": 4291.55,
+        "evidence": 4466.55
+      },
+      "all_evidence": 0.2,
+      "fact_recall": 0.48666666666666664,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 13,
+      "tokens": {
+        "direct": 3787.85,
+        "short": 4629.42,
+        "evidence": 4804.42
+      },
+      "all_evidence": 0.2,
+      "fact_recall": 0.5025,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 14,
+      "tokens": {
+        "direct": 4074.27,
+        "short": 4975.35,
+        "evidence": 5150.35
+      },
+      "all_evidence": 0.21,
+      "fact_recall": 0.5075,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 15,
+      "tokens": {
+        "direct": 4361.58,
+        "short": 5321.91,
+        "evidence": 5496.91
+      },
+      "all_evidence": 0.24,
+      "fact_recall": 0.5225,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 16,
+      "tokens": {
+        "direct": 4646.73,
+        "short": 5670.34,
+        "evidence": 5845.34
+      },
+      "all_evidence": 0.24,
+      "fact_recall": 0.5258333333333334,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 17,
+      "tokens": {
+        "direct": 4933.4,
+        "short": 6015.64,
+        "evidence": 6190.64
+      },
+      "all_evidence": 0.25,
+      "fact_recall": 0.5391666666666667,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 18,
+      "tokens": {
+        "direct": 5224.71,
+        "short": 6370.8,
+        "evidence": 6545.8
+      },
+      "all_evidence": 0.25,
+      "fact_recall": 0.5508333333333334,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 19,
+      "tokens": {
+        "direct": 5512.56,
+        "short": 6718.01,
+        "evidence": 6893.01
+      },
+      "all_evidence": 0.25,
+      "fact_recall": 0.5566666666666666,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 20,
+      "tokens": {
+        "direct": 5794.61,
+        "short": 7058.65,
+        "evidence": 7233.65
+      },
+      "all_evidence": 0.25,
+      "fact_recall": 0.5666666666666667,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 21,
+      "tokens": {
+        "direct": 6084.21,
+        "short": 7410.82,
+        "evidence": 7585.82
+      },
+      "all_evidence": 0.25,
+      "fact_recall": 0.5783333333333334,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 22,
+      "tokens": {
+        "direct": 6373.89,
+        "short": 7761.24,
+        "evidence": 7936.24
+      },
+      "all_evidence": 0.26,
+      "fact_recall": 0.59,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 23,
+      "tokens": {
+        "direct": 6659.06,
+        "short": 8105.5,
+        "evidence": 8280.5
+      },
+      "all_evidence": 0.29,
+      "fact_recall": 0.605,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 24,
+      "tokens": {
+        "direct": 6947.5,
+        "short": 8456.31,
+        "evidence": 8631.31
+      },
+      "all_evidence": 0.3,
+      "fact_recall": 0.61,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 25,
+      "tokens": {
+        "direct": 7236.2,
+        "short": 8802.25,
+        "evidence": 8977.25
+      },
+      "all_evidence": 0.31,
+      "fact_recall": 0.6233333333333334,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 26,
+      "tokens": {
+        "direct": 7524.44,
+        "short": 9149.53,
+        "evidence": 9324.53
+      },
+      "all_evidence": 0.32,
+      "fact_recall": 0.6266666666666666,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 27,
+      "tokens": {
+        "direct": 7814.15,
+        "short": 9500.33,
+        "evidence": 9675.33
+      },
+      "all_evidence": 0.32,
+      "fact_recall": 0.6291666666666667,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 28,
+      "tokens": {
+        "direct": 8101.64,
+        "short": 9849.46,
+        "evidence": 10024.46
+      },
+      "all_evidence": 0.33,
+      "fact_recall": 0.6341666666666667,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 29,
+      "tokens": {
+        "direct": 8379.53,
+        "short": 10184.28,
+        "evidence": 10359.28
+      },
+      "all_evidence": 0.37,
+      "fact_recall": 0.655,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 30,
+      "tokens": {
+        "direct": 8664.37,
+        "short": 10527.26,
+        "evidence": 10702.26
+      },
+      "all_evidence": 0.37,
+      "fact_recall": 0.655,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 31,
+      "tokens": {
+        "direct": 8958.94,
+        "short": 10883.46,
+        "evidence": 11058.46
+      },
+      "all_evidence": 0.39,
+      "fact_recall": 0.6658333333333333,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 32,
+      "tokens": {
+        "direct": 9249.24,
+        "short": 11235.62,
+        "evidence": 11410.62
+      },
+      "all_evidence": 0.4,
+      "fact_recall": 0.6691666666666667,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 33,
+      "tokens": {
+        "direct": 9537.12,
+        "short": 11583.41,
+        "evidence": 11758.41
+      },
+      "all_evidence": 0.4,
+      "fact_recall": 0.6725,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 34,
+      "tokens": {
+        "direct": 9823.53,
+        "short": 11929.9,
+        "evidence": 12104.9
+      },
+      "all_evidence": 0.4,
+      "fact_recall": 0.6758333333333333,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 35,
+      "tokens": {
+        "direct": 10109.68,
+        "short": 12273.6,
+        "evidence": 12448.6
+      },
+      "all_evidence": 0.42,
+      "fact_recall": 0.6866666666666668,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 36,
+      "tokens": {
+        "direct": 10397.25,
+        "short": 12618.42,
+        "evidence": 12793.42
+      },
+      "all_evidence": 0.42,
+      "fact_recall": 0.6891666666666667,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 37,
+      "tokens": {
+        "direct": 10690.8,
+        "short": 12972.44,
+        "evidence": 13147.44
+      },
+      "all_evidence": 0.42,
+      "fact_recall": 0.6891666666666667,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 38,
+      "tokens": {
+        "direct": 10982.69,
+        "short": 13325.15,
+        "evidence": 13500.15
+      },
+      "all_evidence": 0.43,
+      "fact_recall": 0.6925,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 39,
+      "tokens": {
+        "direct": 11269.14,
+        "short": 13672.79,
+        "evidence": 13847.79
+      },
+      "all_evidence": 0.43,
+      "fact_recall": 0.695,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    },
+    {
+      "k": 40,
+      "tokens": {
+        "direct": 11554.6,
+        "short": 14018.64,
+        "evidence": 14193.64
+      },
+      "all_evidence": 0.43,
+      "fact_recall": 0.695,
+      "executable_questions": {
+        "direct": 100,
+        "short": 100,
+        "evidence": 100
+      }
+    }
+  ],
+  "token_brackets": {
+    "top10:direct": {
+      "mean_input_tokens": 2928.92,
+      "lower_k": 10,
+      "upper_k": 10,
+      "comparison_mode": "direct"
+    },
+    "top10:short": {
+      "mean_input_tokens": 3591.49,
+      "lower_k": 10,
+      "upper_k": 10,
+      "comparison_mode": "short"
+    },
+    "top10:evidence": {
+      "mean_input_tokens": 3766.49,
+      "lower_k": 10,
+      "upper_k": 10,
+      "comparison_mode": "evidence"
+    },
+    "recomp:direct": {
+      "mean_input_tokens": 5774.86,
+      "lower_k": 19,
+      "upper_k": 20,
+      "comparison_mode": "direct"
+    },
+    "recomp:short": {
+      "mean_input_tokens": 6399.11,
+      "lower_k": 18,
+      "upper_k": 19,
+      "comparison_mode": "short"
+    },
+    "recomp:evidence": {
+      "mean_input_tokens": 6574.11,
+      "lower_k": 18,
+      "upper_k": 19,
+      "comparison_mode": "evidence"
+    },
+    "long:direct": {
+      "mean_input_tokens": 5262.66,
+      "lower_k": 18,
+      "upper_k": 19,
+      "comparison_mode": "direct"
+    },
+    "long:short": {
+      "mean_input_tokens": 6674.18,
+      "lower_k": 18,
+      "upper_k": 19,
+      "comparison_mode": "short"
+    },
+    "long:evidence": {
+      "mean_input_tokens": 6849.18,
+      "lower_k": 18,
+      "upper_k": 19,
+      "comparison_mode": "evidence"
+    }
+  },
+  "citation_id_audit": [
+    {
+      "method": "top10:evidence",
+      "n": 100,
+      "questions_with_nonexistent_ids": 6,
+      "correct_despite_nonexistent_ids": 4.0,
+      "total_reference_occurrences": 517,
+      "nonexistent_occurrences": 10,
+      "cases": [
+        {
+          "query_id": 76,
+          "invalid_ids": [
+            "",
+            ""
+          ],
+          "em": 1.0
+        },
+        {
+          "query_id": 207,
+          "invalid_ids": [
+            "D10S10"
+          ],
+          "em": 0.0
+        },
+        {
+          "query_id": 821,
+          "invalid_ids": [
+            ""
+          ],
+          "em": 1.0
+        },
+        {
+          "query_id": 1311,
+          "invalid_ids": [
+            "D11S1",
+            "D11S2"
+          ],
+          "em": 1.0
+        },
+        {
+          "query_id": 2286,
+          "invalid_ids": [
+            "D6S10",
+            "D6S10"
+          ],
+          "em": 0.0
+        },
+        {
+          "query_id": 2311,
+          "invalid_ids": [
+            "missing=[]",
+            "missing=[]"
+          ],
+          "em": 1.0
+        }
+      ],
+      "limitation": "Checks ID existence only. Does not establish semantic support or all-condition coverage."
+    },
+    {
+      "method": "recomp:evidence",
+      "n": 100,
+      "questions_with_nonexistent_ids": 6,
+      "correct_despite_nonexistent_ids": 2.0,
+      "total_reference_occurrences": 586,
+      "nonexistent_occurrences": 10,
+      "cases": [
+        {
+          "query_id": 207,
+          "invalid_ids": [
+            ""
+          ],
+          "em": 0.0
+        },
+        {
+          "query_id": 673,
+          "invalid_ids": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "em": 0.0
+        },
+        {
+          "query_id": 868,
+          "invalid_ids": [
+            "D2S2"
+          ],
+          "em": 1.0
+        },
+        {
+          "query_id": 968,
+          "invalid_ids": [
+            "D47S2"
+          ],
+          "em": 1.0
+        },
+        {
+          "query_id": 1439,
+          "invalid_ids": [
+            ""
+          ],
+          "em": 0.0
+        },
+        {
+          "query_id": 2044,
+          "invalid_ids": [
+            "D36S2",
+            "D61S2"
+          ],
+          "em": 0.0
+        }
+      ],
+      "limitation": "Checks ID existence only. Does not establish semantic support or all-condition coverage."
+    },
+    {
+      "method": "long:evidence",
+      "n": 100,
+      "questions_with_nonexistent_ids": 2,
+      "correct_despite_nonexistent_ids": 1.0,
+      "total_reference_occurrences": 654,
+      "nonexistent_occurrences": 2,
+      "cases": [
+        {
+          "query_id": 207,
+          "invalid_ids": [
+            ""
+          ],
+          "em": 0.0
+        },
+        {
+          "query_id": 2044,
+          "invalid_ids": [
+            ","
+          ],
+          "em": 1.0
+        }
+      ],
+      "limitation": "Checks ID existence only. Does not establish semantic support or all-condition coverage."
+    }
+  ],
+  "case_review": {
+    "scope": "Eight purposively chosen questions; assistant close reading, not independent human adjudication; no population error-rate estimate.",
+    "cases": [
+      {
+        "query_id": 19,
+        "method": "top10:evidence",
+        "category": "최종 답은 맞지만 조건과 근거의 연결은 부정확",
+        "finding": "D2S11은 해당 경기 스트리밍에 구독이 필요하다고 명시한다. 따라서 구독이 필요 없다는 질문의 전제를 반박할 수 있다. 그러나 출력한 condition은 그 반대 주장을 그대로 반복했고, D8S10은 영화 구독 여부를 입증하지 않는다. No의 정답과 조건별 근거 출력의 정확성을 구분해야 한다.",
+        "ids": [
+          "D2S11",
+          "D8S10"
+        ],
+        "question": "Does the Sporting News article suggest that streaming services do not require a subscription for viewing the Cowboys vs. 49ers game, in contrast to the Polygon article's claim about film availability on streaming platforms without a subscription?",
+        "gold": "no",
+        "source_key": "19:top10:evidence",
+        "excerpts": [
+          {
+            "id": "D2S11",
+            "text": "Fans can also stream the game via Peacock or NBCSports.com with a subscription, along with Fubo, which offers a free trial.\n\n"
+          },
+          {
+            "id": "D8S10",
+            "text": "That said, there are still plenty of promising new shows and movies, most of them exclusive to their services, debut"
+          }
+        ],
+        "outputs": {
+          "top10:direct": {
+            "answer": "Unknown",
+            "em": 0.0,
+            "raw": "Unknown"
+          },
+          "top10:short_noids": {
+            "answer": "No",
+            "em": 1.0,
+            "raw": "{\n  \"answer\": \"No\" }"
+          },
+          "top10:evidence": {
+            "answer": "No",
+            "em": 1.0,
+            "raw": "{\"answer\":\"No\",\"evidence\":[{\"condition\":\"The article suggests that streaming services do not require a subscription for viewing the Cowboys vs. 49ers game, in contrast to the Polygon article's claim about film availability on streaming platforms without a subscription.\",\"sentence_ids\":[\"D2S11\",\"D8S10\"]},\n{\"condition\":\"The article suggests that streaming services do not require a subscription for viewing the Cowboys vs. 49ers game, in contrast to the Polygon article's claim about film availability on streaming platforms without a subscription.\",\"sentence_ids\":[\"D2S11\",\"D8S10\"]},\n{\"condition\":\"The article suggests that streaming services do not require a subscription for viewing the Cowboys vs. 49ers game, in contrast to the Polygon article's claim about film availability on streaming platforms without a subscription.\",\"sentence_ids\":[\"D2S11\",\"D8S10\"]}],\"missing\":[]}"
+          },
+          "recomp:direct": {
+            "answer": "Yes",
+            "em": 0.0,
+            "raw": "Yes"
+          },
+          "recomp:short": {
+            "answer": "Yes",
+            "em": 0.0,
+            "raw": "{\n  \"answer\": \"Yes\"\n}"
+          },
+          "long:direct": {
+            "answer": "Unknown",
+            "em": 0.0,
+            "raw": "Unknown"
+          },
+          "long:short": {
+            "answer": "No",
+            "em": 1.0,
+            "raw": "{\n  \"answer\": \"No\" }"
+          }
+        }
+      },
+      {
+        "query_id": 228,
+        "method": "recomp:short",
+        "category": "동일한 선택 문장에서 unknown이 No로 변경",
+        "finding": "D1S1은 부상이나 선수 이동으로 배당이 변한다고 명시하고, D2S1은 정보를 수집해 NBA 신인상 배당을 조정한다고 명시한다. 두 문장은 “절대로 조정하지 않는다”는 질문을 반박한다. 기존 방식에도 같은 문장이 있었으므로 자료 추가 효과는 아니다. 부정 조건 확인이 개선 원인 후보이나 모델 내부 판단을 관찰한 것은 아니다.",
+        "ids": [
+          "D1S1",
+          "D2S1"
+        ],
+        "question": "Do both articles from Sporting News agree that Sportsbooks never adjust the NBA Rookie of the Year betting lines or any other sports betting lines in response to gathered information or legitimate events like injuries or roster changes?",
+        "gold": "no",
+        "source_key": "228:recomp:short",
+        "excerpts": [
+          {
+            "id": "D1S1",
+            "text": "Every sportsbook jumps on board when a line moves or odds change for a legitimate reason, like an injury or roster move."
+          },
+          {
+            "id": "D2S1",
+            "text": "But sportsbooks are also gathering this information, and they begin to tighten the NBA Rookie of the Year lines in response."
+          }
+        ],
+        "outputs": {
+          "top10:direct": {
+            "answer": "Unknown.",
+            "em": 0.0,
+            "raw": "Unknown."
+          },
+          "top10:short_noids": {
+            "answer": "No",
+            "em": 1.0,
+            "raw": "{\n  \"answer\": \"No\"\n}"
+          },
+          "top10:evidence": {
+            "answer": "No",
+            "em": 1.0,
+            "raw": "{\"answer\":\"No\",\"evidence\":[{\"condition\":\"Sportsbooks adjust NBA Rookie of the Year betting lines in response to gathered information or legitimate events like injuries or roster changes\",\"sentence_ids\":[\"D2S4\",\"D2S5\",\"D3S10\"]},{\"condition\":\"Sportsbooks adjust NBA Rookie of the Year betting lines in response to gathered information or legitimate events like injuries or roster changes\",\"sentence_ids\":[\"D3S10\",\"D8S9\",\"D8S12\"]},{\"condition\":\"Sportsbooks adjust NBA Rookie of the Year betting lines in response to gathered information or legitimate events like injuries or roster changes\",\"sentence_ids\":[\"D8S9\",\"D8S12\"]},{\"condition\":\"Sportsbooks never adjust the NBA Rookie of the Year betting lines or any other sports betting lines in response to gathered information or legitimate events like injuries or roster changes\",\"sentence_ids\":[]}],\"missing\":[]}"
+          },
+          "recomp:direct": {
+            "answer": "Unknown",
+            "em": 0.0,
+            "raw": "Unknown"
+          },
+          "recomp:short": {
+            "answer": "No",
+            "em": 1.0,
+            "raw": "{\n  \"answer\": \"No\"\n}"
+          },
+          "long:direct": {
+            "answer": "No",
+            "em": 1.0,
+            "raw": "No"
+          },
+          "long:short": {
+            "answer": "No",
+            "em": 1.0,
+            "raw": "{\n  \"answer\": \"No\"\n}"
+          }
+        }
+      },
+      {
+        "query_id": 548,
+        "method": "top10:evidence",
+        "category": "답의 내용과 EM 불일치를 구분해야 하는 악화",
+        "finding": "번호 없는 짧은 JSON 방식은 Sportsbooks를 포함하지만 긴 설명과 다른 주체를 덧붙여 EM에서 오답이다. 근거 번호 방식은 Sportsbooks만 출력해 정답이다. 긴 답을 낸 현상은 확인되지만, 이를 근거 추론 실패와 동일하게 해석할 수 없다. 근거 번호 출력도 날씨 환불 등 질문의 모든 조건을 다루지는 않는다.",
+        "ids": [
+          "D3S10",
+          "D4S12",
+          "D2S13"
+        ],
+        "question": "What entities, as reported by Sporting News, are responsible for changing betting lines due to new information or sentiment about a team's performance, balancing liabilities from uneven betting, determining refunds for weather-affected games, and updating NBA Rookie of the Year odds?",
+        "gold": "Sportsbooks.",
+        "source_key": "548:top10:evidence",
+        "excerpts": [
+          {
+            "id": "D3S10",
+            "text": "Sportsbooks adjust moneyline odds to ensure they remain profitable, balance their book, and reflect the most current information about the event.\n\n"
+          },
+          {
+            "id": "D4S12",
+            "text": "Sportsbooks want even betting so much that they’ll move a line or change the odds to draw more bets to the other side to get it that way.\n\n"
+          },
+          {
+            "id": "D2S13",
+            "text": "That allows sportsbooks to earn the profit built into the odds and lines without worrying about which side wins.\n\n"
+          }
+        ],
+        "outputs": {
+          "top10:direct": {
+            "answer": "Sportsbooks",
+            "em": 1.0,
+            "raw": "Sportsbooks"
+          },
+          "top10:short_noids": {
+            "answer": "Sportsbooks employ oddsmakers and oddsmaking services to set lines and odds, and large wagers from sharp bettors or professional gamblers can cause lines to shift.",
+            "em": 0.0,
+            "raw": "{\n  \"answer\": \"Sportsbooks employ oddsmakers and oddsmaking services to set lines and odds, and large wagers from sharp bettors or professional gamblers can cause lines to shift.\"\n}"
+          },
+          "top10:evidence": {
+            "answer": "Sportsbooks",
+            "em": 1.0,
+            "raw": "{\"answer\":\"Sportsbooks\",\"evidence\":[{\"condition\":\"Sportsbooks adjust moneyline odds to ensure they remain profitable, balance their book, and reflect the most current information about the event.\",\"sentence_ids\":[\"D3S10\"]},{\"condition\":\"Sportsbooks want even betting so much that they’ll move a line or change the odds to draw more bets to the other side to get it that way.\",\"sentence_ids\":[\"D4S12\"]},{\"condition\":\"Sportsbooks want an equal amount of money bet on each side of every bet.\",\"sentence_ids\":[\"D2S13\"]},{\"condition\":\"Sportsbooks adjust the line to balance the action and protect themselves from potential losses.\",\"sentence_ids\":[\"D7S1\"]}],\n\"missing\":[]}"
+          },
+          "recomp:direct": {
+            "answer": "Sportsbooks",
+            "em": 1.0,
+            "raw": "Sportsbooks"
+          },
+          "recomp:short": {
+            "answer": "Sportsbooks",
+            "em": 1.0,
+            "raw": "{\n  \"answer\": \"Sportsbooks\"\n}"
+          },
+          "long:direct": {
+            "answer": "Sportsbooks",
+            "em": 1.0,
+            "raw": "Sportsbooks"
+          },
+          "long:short": {
+            "answer": "Sportsbooks' oddsmakers and oddsmaking services, including large wagers from sharp bettors or professional gamblers, and public betting patterns.",
+            "em": 0.0,
+            "raw": "{\"answer\": \"Sportsbooks' oddsmakers and oddsmaking services, including large wagers from sharp bettors or professional gamblers, and public betting patterns.\"}"
+          }
+        }
+      },
+      {
+        "query_id": 984,
+        "method": "top10:evidence",
+        "category": "정답보다 넓은 대상 범위 출력",
+        "finding": "번호 없는 짧은 JSON은 Google LLC and Alphabet Inc.를 답해 Google이라는 정답과 EM이 다르다. 기사에는 모회사 Alphabet도 등장하지만 질문은 단일 회사를 요구한다. 실제 출력 범위 확대를 확인했으며, 이를 단순 별칭 동의어로 자동 정답 처리하지 않는다. 근거 방식의 D4S2는 소송 혐의가 아니라 회사의 반박이다.",
+        "ids": [
+          "D1S9",
+          "D3S1",
+          "D3S2",
+          "D4S2"
+        ],
+        "question": "Which company is at the center of antitrust issues for spending $26.3 billion to secure its position as the default search engine, being portrayed as an antagonist in a legal trial, and is accused of harming news publishers' bottom lines through anticompetitive practices, as reported by TechCrunch and The Verge?",
+        "gold": "Google",
+        "source_key": "984:top10:evidence",
+        "excerpts": [
+          {
+            "id": "D1S9",
+            "text": "Monday’s trial hearing revealed plenty of juicy tidbits, including the $26.3 billion Google spent making itself the default search engine across platforms in 2021, how Google tried to take it further and have Chrome preinstalled on iPhones and more.\n\n"
+          },
+          {
+            "id": "D3S1",
+            "text": "A new class action lawsuit filed this week in the U.S. District Court in D.C. accuses Google and parent company Alphabet of anticompetitive behavior in violation of U.S. antitrust law, the Sherman Act, and others, on behalf of news publishers. "
+          },
+          {
+            "id": "D3S2",
+            "text": "The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google “siphons off” news publishers’ content, their readers and ad revenue through anticompetitive means. "
+          },
+          {
+            "id": "D4S2",
+            "text": "A Google spokesperson offered a statement on the lawsuit, saying “This lawsuit is meritless. People have many ways to access information and news content today – through publishers’ websites, dedicated apps, social media platforms, print papers and more. Google links people to publishers’ websites more than 24 billion times each month – at no cost to them.”\n\n"
+          }
+        ],
+        "outputs": {
+          "top10:direct": {
+            "answer": "Google",
+            "em": 1.0,
+            "raw": "Google"
+          },
+          "top10:short_noids": {
+            "answer": "Google LLC and Alphabet Inc.",
+            "em": 0.0,
+            "raw": "{\"answer\": \"Google LLC and Alphabet Inc.\"}"
+          },
+          "top10:evidence": {
+            "answer": "Google",
+            "em": 1.0,
+            "raw": "{\"answer\":\"Google\",\"evidence\":[{\"condition\":\"Google is accused of spending $26.3 billion to secure its position as the default search engine\",\"sentence_ids\":[\"D1S9\",\"D8S2\"]},{\"condition\":\"Google is portrayed as an antagonist in a legal trial\",\"sentence_ids\":[\"D1S1\",\"D3S1\"]},{\"condition\":\"Google is accused of harming news publishers' bottom lines through anticompetitive practices\",\"sentence_ids\":[\"D3S2\",\"D4S2\"]}],\"missing\":[]}"
+          },
+          "recomp:direct": {
+            "answer": "Google",
+            "em": 1.0,
+            "raw": "Google"
+          },
+          "recomp:short": {
+            "answer": "Google",
+            "em": 1.0,
+            "raw": "{\"answer\": \"Google\"}"
+          },
+          "long:direct": {
+            "answer": "Google",
+            "em": 1.0,
+            "raw": "Google"
+          },
+          "long:short": {
+            "answer": "Google",
+            "em": 1.0,
+            "raw": "{\"answer\": \"Google\"}"
+          }
+        }
+      },
+      {
+        "query_id": 1311,
+        "method": "recomp:short",
+        "category": "필요한 두 사실이 남아 있어도 답이 악화",
+        "finding": "Rogers 주가 하락과 Ternan의 소송 반대 입장이 D44S1과 D16S1에 모두 남아 있다. RECOMP 기존 답변 Yes가 수정 후 No로 바뀌었다. 이번 비교는 선택 문장을 유지하므로 새 선택 과정의 근거 삭제로 설명할 수 없다. 추가로 Top-10 근거 방식은 Yes를 맞혔지만 입력에 없는 D11S1과 D11S2를 인용했다.",
+        "ids": [
+          "D16S1",
+          "D44S1"
+        ],
+        "question": "Does the article from Fortune suggest that the lawsuit had a negative impact on Rogers Communications Inc.'s share price, while the article from The Guardian indicates that Ed Ternan believes suing Snapchat is counterproductive?",
+        "gold": "Yes",
+        "source_key": "1311:recomp:short",
+        "excerpts": [
+          {
+            "id": "D16S1",
+            "text": "Ed Ternan, whose 21-year-old son Charlie died in April 2020 after taking a counterfeit Percocet he bought on Snapchat, sees suing the platform as counterproductive."
+          },
+          {
+            "id": "D44S1",
+            "text": "Shares of Rogers extended losses on news of the lawsuit, closing down 2.2% to C$53.07 in Toronto."
+          }
+        ],
+        "outputs": {
+          "top10:direct": {
+            "answer": "Unknown",
+            "em": 0.0,
+            "raw": "Unknown"
+          },
+          "top10:short_noids": {
+            "answer": "Yes",
+            "em": 1.0,
+            "raw": "{\n  \"answer\": \"Yes\"\n}"
+          },
+          "top10:evidence": {
+            "answer": "Yes",
+            "em": 1.0,
+            "raw": "{\"answer\":\"Yes\",\"evidence\":[{\"condition\":\"The lawsuit had a negative impact on Rogers Communications Inc.'s share price\",\"sentence_ids\":[\"D6S2\",\"D6S4\"]},{\"condition\":\"The lawsuit had a negative impact on Rogers Communications Inc.'s share price\",\"sentence_ids\":[\"D6S2\",\"D6S4\"]},{\"condition\":\"Suing Snapchat is counterproductive\",\"sentence_ids\":[\"D11S1\",\"D11S2\"]}],\"missing\":[]}"
+          },
+          "recomp:direct": {
+            "answer": "Yes",
+            "em": 1.0,
+            "raw": "Yes"
+          },
+          "recomp:short": {
+            "answer": "No",
+            "em": 0.0,
+            "raw": "{\n  \"answer\": \"No\"\n}"
+          },
+          "long:direct": {
+            "answer": "Yes",
+            "em": 1.0,
+            "raw": "Yes"
+          },
+          "long:short": {
+            "answer": "Yes",
+            "em": 1.0,
+            "raw": "{\n  \"answer\": \"Yes\"\n}"
+          }
+        }
+      },
+      {
+        "query_id": 1263,
+        "method": "long:short",
+        "category": "압축문에 관계가 남아 있으나 상대 팀을 답한 악화",
+        "finding": "압축된 입력에 India의 세 번째 우승 가능성, 162점 패배, 2015년 준결승이 모두 남아 있다. LongLLMLingua 기존 답변 India가 수정 후 Australia로 바뀌었다. 주체와 상대 팀의 혼동 가능성을 보여주지만 내부 원인은 확정할 수 없다. 이 사례의 실패를 압축 중 해당 세 사실 삭제로 설명할 수는 없다.",
+        "ids": [
+          "D1S18",
+          "D1S47",
+          "D1S51"
+        ],
+        "question": "Which team, with a chance to win their third ODI World Cup according to Zee Business, faced a 162-run defeat in their first World Cup encounter against Australia and also played against them in the second semi-final of the 2015 World Cup?",
+        "gold": "India",
+        "source_key": "1263:long:short",
+        "excerpts": [
+          {
+            "id": "D1S18",
+            "text": "India were playing against Australia in the second semi-final of the 2015 World Cup in Sydney on March 26. "
+          },
+          {
+            "id": "D1S47",
+            "text": "It is only time to tell if the Aussies will repeat history or if it will be India who will write history by winning their third ODI World Cup.\n\n"
+          },
+          {
+            "id": "D1S51",
+            "text": "India met with Australia for the very first time in this World Cup and lost the match by 162 runs. "
+          }
+        ],
+        "outputs": {
+          "top10:direct": {
+            "answer": "Australia",
+            "em": 0.0,
+            "raw": "Australia"
+          },
+          "top10:short_noids": {
+            "answer": "Australia",
+            "em": 0.0,
+            "raw": "{\"answer\": \"Australia\"}"
+          },
+          "top10:evidence": {
+            "answer": "India",
+            "em": 1.0,
+            "raw": "{\"answer\":\"India\",\"evidence\":[{\"condition\":\"India faced a 162-run defeat in their first World Cup encounter against Australia\",\"sentence_ids\":[\"D8S2\"]},{\"condition\":\"India played against Australia in the second semi-final of the 2015 World Cup\",\"sentence_ids\":[\"D2S5\"]},{\"condition\":\"India played against Australia in the second semi-final of the 2015 World Cup\",\"sentence_ids\":[\"D5S2\"]}],\"missing\":[]}"
+          },
+          "recomp:direct": {
+            "answer": "India",
+            "em": 1.0,
+            "raw": "India"
+          },
+          "recomp:short": {
+            "answer": "India",
+            "em": 1.0,
+            "raw": "{\"answer\": \"India\"}"
+          },
+          "long:direct": {
+            "answer": "India",
+            "em": 1.0,
+            "raw": "India"
+          },
+          "long:short": {
+            "answer": "Australia",
+            "em": 0.0,
+            "raw": "{\"answer\": \"Australia\"}"
+          }
+        }
+      },
+      {
+        "query_id": 815,
+        "method": "top10:evidence",
+        "category": "정답을 맞혔으나 기사 간 비교 근거는 불완전",
+        "finding": "D6S5~S7은 별거를 뒷받침한다. 하지만 D8S1~S3은 혼전계약과 결혼 약속이고 D10S1은 마침표뿐이다. 두 날짜의 기사 일치 여부를 출력된 모든 근거가 입증한다고 보기 어렵다. 이번 사례를 성공적인 다중 홉 근거 연결의 확정 증거로 사용하지 않는다.",
+        "ids": [
+          "D6S5",
+          "D6S6",
+          "D6S7",
+          "D8S2",
+          "D10S1",
+          "D10S3"
+        ],
+        "question": "Is the reporting on \"Jada Pinkett Smith and Will Smith's marriage\" by 'The Independent - Life and Style' consistent between the article published on 2023-10-12 and the one on 2023-10-16 regarding \"Jada and Will Smith's marital status\"?",
+        "gold": "Yes",
+        "source_key": "815:top10:evidence",
+        "excerpts": [
+          {
+            "id": "D6S5",
+            "text": "Jada Pinkett Smith has revealed that she and husband Will Smith have been separated for the last seven years.\n\n"
+          },
+          {
+            "id": "D6S6",
+            "text": "The Girls Trip star, 52, shared in a new interview with People published on 11 October that she and the King Richard actor, 55, are “still figuring it out” when it comes to their marriage of 26 years. "
+          },
+          {
+            "id": "D6S7",
+            "text": "She explained at the time of the 2022 Academy Awards, when Will slapped Chris Rock, they had been separated for six years.\n\n"
+          },
+          {
+            "id": "D8S2",
+            "text": "“I feel that was a very real moment for the two of us to look each other in the eyes, recognise that there would be tough times in this journey and to say to each other: ‘No matter what, we’re going to figure it out and that’s why we don’t need a prenup, because I’m making a promise that divorce won’t be necessary, that we will figure this out,’” she recalled. "
+          },
+          {
+            "id": "D10S1",
+            "text": ". "
+          },
+          {
+            "id": "D10S3",
+            "text": "Although we don’t know the terms of Jada and Will’s separation, Winter believes that they’re showcasing a non-conventional relationship that’s not familiar to the public. "
+          }
+        ],
+        "outputs": {
+          "top10:direct": {
+            "answer": "Unknown",
+            "em": 0.0,
+            "raw": "Unknown"
+          },
+          "top10:short_noids": {
+            "answer": "No",
+            "em": 0.0,
+            "raw": "{\n  \"answer\": \"No\" }"
+          },
+          "top10:evidence": {
+            "answer": "Yes",
+            "em": 1.0,
+            "raw": "{\"answer\":\"Yes\",\"evidence\":[{\"condition\":\"The reporting on Jada Pinkett Smith and Will Smith's marriage by 'The Independent - Life and Style' is consistent between the article published on 2023-10-12 and the one on 2023-10-16 regarding Jada and Will Smith's marital status.\",\"sentence_ids\":[\"D6S5\",\"D6S6\",\"D6S7\"]},\n  {\"condition\":\"The articles mention that Jada and Will Smith have been separated since 2016.\",\"sentence_ids\":[\"D6S5\",\"D6S6\",\"D6S7\"]},\n  {\"condition\":\"The articles mention that Jada and Will Smith have been separated since 2016.\",\"sentence_ids\":[\"D8S1\",\"D8S2\",\"D8S3\"]},\n  {\"condition\":\"The articles mention that Jada and Will Smith have been separated since 2016.\",\"sentence_ids\":[\"D10S1\",\"D10S2\",\"D10S3\"]}],\n  \"missing\":[]}"
+          },
+          "recomp:direct": {
+            "answer": "Unknown",
+            "em": 0.0,
+            "raw": "Unknown"
+          },
+          "recomp:short": {
+            "answer": "No",
+            "em": 0.0,
+            "raw": "{\n  \"answer\": \"No\" }"
+          },
+          "long:direct": {
+            "answer": "unknown",
+            "em": 0.0,
+            "raw": "unknown"
+          },
+          "long:short": {
+            "answer": "No",
+            "em": 0.0,
+            "raw": "{\n  \"answer\": \"No\"\n}"
+          }
+        }
+      },
+      {
+        "query_id": 162,
+        "method": "top10:evidence",
+        "category": "부정 질문에 대한 답과 출력 조건이 충돌",
+        "finding": "질문은 보도 변화가 없었는지 묻는데, 첫 condition은 보도가 달랐다고 적으면서 answer는 Yes이다. D4S3은 솔직하지 못했다는 해임 설명을 담는다. 날짜 구분에 사용한 D4S1과 D3S1은 지정 날짜를 입증하지 않는다. 번호 없는 짧은 JSON은 No로 정답이지만 근거 출력 방식은 오답이다.",
+        "ids": [
+          "D4S3",
+          "D4S1",
+          "D3S1"
+        ],
+        "question": "Was there no change in the portrayal of Sam Altman's professional conduct between the TechCrunch report on Sam Altman's involvement with a teen's AI startup published on October 7, 2023, and the TechCrunch report suggesting Sam Altman was being fully truthful with the board published on November 18, 2023?",
+        "gold": "no",
+        "source_key": "162:top10:evidence",
+        "excerpts": [
+          {
+            "id": "D4S3",
+            "text": "In a post on OpenAI’s official blog, the company writes that Altman’s departure follows a “deliberative review process by the board” that concluded that Altman “wasn’t consistently candid in his communications” with other board members, “hindering its ability to exercise its responsibilities.”\n\n"
+          },
+          {
+            "id": "D4S1",
+            "text": "Sam Altman has been fired from OpenAI, Inc., the 501(c)(3) nonprofit that acts as the governing body for OpenAI, the AI startup behind ChatGPT, DALL-E 3, GPT-4 and other highly capable generative AI systems. "
+          },
+          {
+            "id": "D3S1",
+            "text": "effort — whatever form it takes. "
+          }
+        ],
+        "outputs": {
+          "top10:direct": {
+            "answer": "Sam Altman was ousted as OpenAI's CEO.",
+            "em": 0.0,
+            "raw": "Sam Altman was ousted as OpenAI's CEO."
+          },
+          "top10:short_noids": {
+            "answer": "No",
+            "em": 1.0,
+            "raw": "{\n  \"answer\": \"No\" }"
+          },
+          "top10:evidence": {
+            "answer": "Yes",
+            "em": 0.0,
+            "raw": "{\"answer\":\"Yes\",\"evidence\":[{\"condition\":\"The portrayal of Sam Altman's professional conduct was different between the two reports\",\"sentence_ids\":[\"D4S3\",\"D3S9\"]},{\"condition\":\"The first report stated that Sam Altman 'loved his time at OpenAI' and would 'have more to say about what's next later',\",\"sentence_ids\":[\"D4S9\",\"D3S10\"]},{\"condition\":\"The second report stated that Sam Altman was 'not consistently candid in his communications with the board, hindering its ability to exercise its responsibilities',\",\"sentence_ids\":[\"D4S3\",\"D3S4\"]},{\"condition\":\"The first report was published on October 7, 2023, while the second report was published on November 18, 2023\",\"sentence_ids\":[\"D4S1\",\"D3S1\"]}],\"missing\":[]}"
+          },
+          "recomp:direct": {
+            "answer": "Unknown",
+            "em": 0.0,
+            "raw": "Unknown"
+          },
+          "recomp:short": {
+            "answer": "Yes",
+            "em": 0.0,
+            "raw": "{\"answer\": \"Yes\"}"
+          },
+          "long:direct": {
+            "answer": "Unknown",
+            "em": 0.0,
+            "raw": "Unknown"
+          },
+          "long:short": {
+            "answer": "Yes",
+            "em": 0.0,
+            "raw": "{\n  \"answer\": \"Yes\" }"
+          }
+        }
+      }
+    ]
+  },
+  "invalid_outputs": [
+    {
+      "key": "777:top40:direct",
+      "gold": "Consistent",
+      "raw": "Here are the answers to the questions based on the provided documents:\n\n1. Document 1: Unknown\n2. Document 2: Friday, December 8\n3. Document 3: Thursday, December 7\n4. Document 4: Unknown\n5. Document 5: Unknown\n6. Document",
+      "done_reason": "length"
+    },
+    {
+      "key": "1256:top18:direct",
+      "gold": "Yes",
+      "raw": "Here are the answers to the questions based on the documents:\n\n1. What is the estimated amount Google spent to make itself the default search engine across platforms in 2021?\nAnswer: $26.3 billion\n\n2. How much data does Google get compared to Bing every day?\nAnswer: 16 times more\n\n",
+      "done_reason": "length"
+    },
+    {
+      "key": "1256:top40:direct",
+      "gold": "Yes",
+      "raw": "Here are the answers to the questions based on the documents:\n\n1. Is Google Search better than the rest?\nUnknown\n\n2. Is that fair?\nUnknown\n\n3. Could Google actually lose?\nUnknown\n\n4. Between the report by The Verge on Apple's defense of its Google Search deal published before September 26",
+      "done_reason": "length"
+    },
+    {
+      "key": "2097:top19:direct",
+      "gold": "no",
+      "raw": "Here are the answers to the questions based on the documents:\n\n1. What did Google pay to make itself the default search engine across platforms in 2021?\nAnswer: $26.3 billion.\n\n2. How much data does Google get compared to Bing every day?\nAnswer: 16 times more.\n\n3. What",
+      "done_reason": "length"
+    },
+    {
+      "key": "2097:top20:direct",
+      "gold": "no",
+      "raw": "Here are the answers to the questions based on the provided documents:\n\n1. What did Google pay to make itself the default search engine across platforms in 2021?\nAnswer: $26.3 billion.\n\n2. How much data does Google get compared to Bing every day?\nAnswer: 16 times more.\n\n3.",
+      "done_reason": "length"
+    },
+    {
+      "key": "2097:top40:direct",
+      "gold": "no",
+      "raw": "Here are the answers to the questions based on the provided documents:\n\n1. What is the amount of money Google spent to make itself the default search engine across platforms in 2021?\nAnswer: $26.3 billion\n\n2. How much data does Google get compared to Bing every day?\nAnswer: 16 times",
+      "done_reason": "length"
+    },
+    {
+      "key": "2529:top19:direct",
+      "gold": "no",
+      "raw": "Here are the answers to the question based on the provided documents:\n\n1. Google paid $26 billion in 2021 to be everyone’s default search engine.\n2. Google agreed not to promote Chrome to Safari users.\n3. Google tried to have Chrome preinstalled on iPhones.\n4. Google gets 16 times more",
+      "done_reason": "length"
+    }
+  ]
+}
