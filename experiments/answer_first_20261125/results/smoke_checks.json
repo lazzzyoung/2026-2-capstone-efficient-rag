@@ -1,0 +1,46 @@
+[
+  {
+    "case": "enough",
+    "parse_valid": true,
+    "prediction": "Yes",
+    "evidence": [
+      {
+        "condition": "Aria launched in January 2025",
+        "sentence_ids": [
+          "D1S1"
+        ]
+      },
+      {
+        "condition": "Boreal launched in March 2025",
+        "sentence_ids": [
+          "D2S1"
+        ]
+      }
+    ],
+    "missing": [],
+    "ids_valid": true,
+    "ready": true
+  },
+  {
+    "case": "missing",
+    "parse_valid": true,
+    "prediction": "Yes",
+    "evidence": [
+      {
+        "condition": "Aria launched in January 2025",
+        "sentence_ids": [
+          "D1S1"
+        ]
+      },
+      {
+        "condition": "Boreal opened in 2024",
+        "sentence_ids": [
+          "D2S1"
+        ]
+      }
+    ],
+    "missing": [],
+    "ids_valid": true,
+    "ready": true
+  }
+]

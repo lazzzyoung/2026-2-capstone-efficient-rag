@@ -1,0 +1,47 @@
+{
+  "fixed_k": [
+    5,
+    10,
+    20,
+    24,
+    25,
+    26,
+    30,
+    31,
+    38,
+    39,
+    40
+  ],
+  "comparators": {
+    "u102040": {
+      "mean_final_k": 24.1,
+      "final_prompt_tokens": {
+        "mean": 6948.67,
+        "lower": 24,
+        "upper": 25,
+        "outside_range": false
+      },
+      "cumulative_input_tokens": {
+        "mean": 11058.3,
+        "lower": 38,
+        "upper": 39,
+        "outside_range": false
+      }
+    },
+    "u1040": {
+      "mean_final_k": 25.3,
+      "final_prompt_tokens": {
+        "mean": 7288.35,
+        "lower": 25,
+        "upper": 26,
+        "outside_range": false
+      },
+      "cumulative_input_tokens": {
+        "mean": 8799.66,
+        "lower": 30,
+        "upper": 31,
+        "outside_range": false
+      }
+    }
+  }
+}

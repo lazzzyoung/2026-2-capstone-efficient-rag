@@ -1,0 +1,18 @@
+{
+  "experiments/answer_first_20261125/test_study.py": "458176a7834fdf5b74a3327259a0a6a4ba356a0c228a22668b4c94ee376ceec3",
+  "experiments/answer_first_20261125/launch.py": "b8f1cf6ca8477b0385af9513406702acc5e740100cd4269ef76423573f6a0c2d",
+  "experiments/answer_first_20261125/common.py": "364efacc207692bd1b67935ffed7ccfd6cc1f41297310d0b51aadb342b06b738",
+  "experiments/answer_first_20261125/pipeline.py": "c6545be2f7bd8a93c33d74d45edc2ed4d044ba8703a7dafbe8ca53bdb9162b83",
+  "experiments/answer_first_20261125/report.py": "2998ee487cb2f918623d475e8189e6005728c94a573e5bf1d6bf328664cd05ac",
+  "experiments/answer_first_20261125/prepare.py": "1c0ee95137c81938c74d6abe0345396c79504648f0b70eeecb6aeeda62d50d4d",
+  "experiments/answer_first_20261125/study.py": "31c02707f7f56a5e3c0d925d96cb65cb117efe1a265cbca0351aca76e1a8ac0b",
+  "experiments/answer_first_20261125/status.py": "5c1933f4159e0bc06f6fef65d0d46ddf861b7dd4fb2973640c5a5c665f5b271a",
+  "experiments/answer_first_20261125/protocol.json": "f5f3ffc802659ce8ea42c17877d2eb21f888dfa8c0ae4ed3122b9e4d7b2711f4",
+  "experiments/car/results/multihop_top40/retrievals.jsonl": "95f350d1c8615215d19d4dc124ac2245d15c7074f9b98d961cd6ef019cf1bc6c",
+  "experiments/car/multihop_data/cache/chunks.jsonl": "bd2f6df30a48156ab35b0466fb64d85583c5705b0b9a5be355da97155fc57f82",
+  "experiments/car/run.py": "13f52d625a8a0915b2986e0fccd52467755d9dbe659daf59d3e9b047439bf0d1",
+  "experiments/car/generate.py": "4494543f8acb8815a2721382b5000405d34d07ba87cd5cf7e1f412ec815cdfae",
+  "experiments/answer_pilot_20261029/tokenizer_local.py": "04d47833083ff657a9788a0b00b14b9574e9ef9680333c40a0261c40540f9464",
+  "experiments/recomp/cache/sentences.jsonl": "2bf4991f6727dad6e0946229f9b3076c6b13025b5cf684b40151f67f535463bb",
+  "experiments/recomp/cache/chunks.json": "495c4276ec8b50a55365b2dbb6f6ae26d12c2f8ca654ec02a9f4bf9ba016dbdb"
+}

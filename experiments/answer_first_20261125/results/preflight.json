@@ -1,0 +1,7 @@
+{
+  "questions": 130,
+  "max_top40_prompt_tokens": 12450,
+  "pilot_numbering_parity_questions": 30,
+  "max_citation_prompt_tokens": 4122,
+  "unit_tests": 5
+}
