@@ -1,0 +1,163 @@
+[
+  {
+    "path": "experiments/car/multihop_data/cache/chunks.jsonl",
+    "archive": "artifacts/experiments/car/multihop_data/cache/chunks.jsonl.gz",
+    "sha256": "bd2f6df30a48156ab35b0466fb64d85583c5705b0b9a5be355da97155fc57f82",
+    "bytes": 15019130,
+    "scope": "car"
+  },
+  {
+    "path": "experiments/car/multihop_data/cache/corpus_embeddings.npy",
+    "archive": "artifacts/experiments/car/multihop_data/cache/corpus_embeddings.npy.gz",
+    "sha256": "947a6bccf5a1a1702e69f887f075600b79e95d3069fdf010e73a7b35d3d620fb",
+    "bytes": 9928832,
+    "scope": "car"
+  },
+  {
+    "path": "experiments/car/results/multihop_top40/retrievals.jsonl",
+    "archive": "artifacts/experiments/car/results/multihop_top40/retrievals.jsonl.gz",
+    "sha256": "95f350d1c8615215d19d4dc124ac2245d15c7074f9b98d961cd6ef019cf1bc6c",
+    "bytes": 15341663,
+    "scope": "car"
+  },
+  {
+    "path": "experiments/taak_study/results/traces.jsonl",
+    "archive": "artifacts/experiments/taak_study/results/traces.jsonl.gz",
+    "sha256": "2d4ad9990d28b0c117b0a15ecf045aeb8c8b0380240535f9023a497715d825d9",
+    "bytes": 9991684,
+    "scope": "taak-range"
+  },
+  {
+    "path": "experiments/recomp/cache/chunks.json",
+    "archive": "artifacts/experiments/recomp/cache/chunks.json.gz",
+    "sha256": "495c4276ec8b50a55365b2dbb6f6ae26d12c2f8ca654ec02a9f4bf9ba016dbdb",
+    "bytes": 19558348,
+    "scope": "recomp"
+  },
+  {
+    "path": "experiments/recomp/cache/sentences.jsonl",
+    "archive": "artifacts/experiments/recomp/cache/sentences.jsonl.gz",
+    "sha256": "2bf4991f6727dad6e0946229f9b3076c6b13025b5cf684b40151f67f535463bb",
+    "bytes": 17484054,
+    "scope": "recomp"
+  },
+  {
+    "path": "experiments/recomp/results/details.jsonl",
+    "archive": "artifacts/experiments/recomp/results/details.jsonl.gz",
+    "sha256": "d92cba6cbb6b89b262aec8f36c631bed569551c7d4f047826f3c1acb28b7a8a2",
+    "bytes": 12366610,
+    "scope": "recomp"
+  },
+  {
+    "path": "experiments/recomp/results/rankings.jsonl",
+    "archive": "artifacts/experiments/recomp/results/rankings.jsonl.gz",
+    "sha256": "109b803831fdf086232e282a677798a0b623028cbabf4260cbf2ac2276199d20",
+    "bytes": 24442794,
+    "scope": "recomp"
+  },
+  {
+    "path": "experiments/answer_eval100_20261103/results/jobs.jsonl",
+    "archive": "artifacts/experiments/answer_eval100_20261103/results/jobs.jsonl.gz",
+    "sha256": "b09f2551533a7c867e35f0acc5b4fb833f2c4647c84ef5fafb3265ea69614773",
+    "bytes": 30291585,
+    "scope": "answer-100"
+  },
+  {
+    "path": "experiments/answer_eval100_20261103/results/requests.jsonl",
+    "archive": "artifacts/experiments/answer_eval100_20261103/results/requests.jsonl.gz",
+    "sha256": "530b856ead885f37e669b8eeae98acb322374ae6633d276615fd303d81c51ff2",
+    "bytes": 33570975,
+    "scope": "answer-100"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/results/jobs.jsonl",
+    "archive": "artifacts/experiments/answer_eval200_20261110/results/jobs.jsonl.gz",
+    "sha256": "6214f0b40de7565f2be5466ffaf33d1a2c1f0a2ea29df67d730041359a2aed41",
+    "bytes": 33248738,
+    "scope": "answer-200"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/results/requests.jsonl",
+    "archive": "artifacts/experiments/answer_eval200_20261110/results/requests.jsonl.gz",
+    "sha256": "00fd15195aca3425cbc4ce9b5ca4974475838a15ca09c5211164ca5100264bb6",
+    "bytes": 36568396,
+    "scope": "answer-200"
+  },
+  {
+    "path": "experiments/recomp_aspects_20261118/results/test_fixed_trend.jsonl",
+    "archive": "artifacts/experiments/recomp_aspects_20261118/results/test_fixed_trend.jsonl.gz",
+    "sha256": "85c80ce92d246d1e118a5deda98b4f10c07cc3d8d1c7519516c547eb243a6fdd",
+    "bytes": 115978603,
+    "scope": "recomp-aspects"
+  },
+  {
+    "path": "experiments/adaptive_prefix_20261124/results/test_calls.jsonl",
+    "archive": "artifacts/experiments/adaptive_prefix_20261124/results/test_calls.jsonl.gz",
+    "sha256": "cbdc61e9d21bd400bb6b857f615c6d4820ac7e0d76fbf661affdec19a085c09c",
+    "bytes": 26084022,
+    "scope": "adaptive-prefix"
+  },
+  {
+    "path": "experiments/answer_first_20261125/results/pilot_calls.jsonl",
+    "archive": "artifacts/experiments/answer_first_20261125/results/pilot_calls.jsonl.gz",
+    "sha256": "f92e8525621d7f4103a22bdf7ae1b17a7e2114a2970b8fb791d81a70fb7d4851",
+    "bytes": 15483383,
+    "scope": "answer-first"
+  },
+  {
+    "path": "experiments/answer_first_20261125/results/test_calls.jsonl",
+    "archive": "artifacts/experiments/answer_first_20261125/results/test_calls.jsonl.gz",
+    "sha256": "ad8dcba704b5f9c23a4f54b5fbcf20acaf5b7045f340474a57b0d6f7753a1e03",
+    "bytes": 40676898,
+    "scope": "answer-first"
+  },
+  {
+    "path": "experiments/citation_ablation_20261128/results/block1_calls.jsonl",
+    "archive": "artifacts/experiments/citation_ablation_20261128/results/block1_calls.jsonl.gz",
+    "sha256": "4b273d9a92024bbe951daa6995d75706425bf65bbc0c5662d8e1b59785d77f71",
+    "bytes": 27317798,
+    "scope": "citation-ablation"
+  },
+  {
+    "path": "experiments/citation_ablation_20261128/results/block2_calls.jsonl",
+    "archive": "artifacts/experiments/citation_ablation_20261128/results/block2_calls.jsonl.gz",
+    "sha256": "b014f5daf12111c8c359b8cdca620c35ced73b01ad49582e663d23e95cdbed73",
+    "bytes": 27159472,
+    "scope": "citation-ablation"
+  },
+  {
+    "path": "experiments/generation_factors_20261202/results/evaluation_calls.jsonl",
+    "archive": "artifacts/experiments/generation_factors_20261202/results/evaluation_calls.jsonl.gz",
+    "sha256": "dcbe0de9acc980fdd8ba196852b84f4df27c485a71f0bee6cf8761810907910b",
+    "bytes": 39723082,
+    "scope": "generation-factors"
+  },
+  {
+    "path": "experiments/generation_transfer_20261204/results/test_calls.jsonl",
+    "archive": "artifacts/experiments/generation_transfer_20261204/results/test_calls.jsonl.gz",
+    "sha256": "1dee1d2b6cf411e63dad3cd2c3fd6e426934050701239c45ac8e4069872abb72",
+    "bytes": 89096211,
+    "scope": "generation-transfer"
+  },
+  {
+    "path": "output/2026-10-07/RECOMP/자료/details.jsonl",
+    "archive": "artifacts/output/2026-10-07/RECOMP/자료/details.jsonl.gz",
+    "sha256": "d92cba6cbb6b89b262aec8f36c631bed569551c7d4f047826f3c1acb28b7a8a2",
+    "bytes": 12366610,
+    "scope": "research-reports"
+  },
+  {
+    "path": "output/2026-10-07/RECOMP/자료/rankings.jsonl",
+    "archive": "artifacts/output/2026-10-07/RECOMP/자료/rankings.jsonl.gz",
+    "sha256": "109b803831fdf086232e282a677798a0b623028cbabf4260cbf2ac2276199d20",
+    "bytes": 24442794,
+    "scope": "research-reports"
+  },
+  {
+    "path": "output/2026-10-07/TAA-k/수정실험/traces.jsonl",
+    "archive": "artifacts/output/2026-10-07/TAA-k/수정실험/traces.jsonl.gz",
+    "sha256": "2d4ad9990d28b0c117b0a15ecf045aeb8c8b0380240535f9023a497715d825d9",
+    "bytes": 9991684,
+    "scope": "research-reports"
+  }
+]

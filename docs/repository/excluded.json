@@ -1,0 +1,726 @@
+[
+  {
+    "path": "experiments/car/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/car/.venv/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/car/.cache/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/pipeline/",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/agentic_rag/",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/tests/",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/.git/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/resource/",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/.gitattributes",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/.gitignore",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/README.md",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/bm25_retrieval.py",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/hybrid_retriever.py",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/qa_evaluate.py",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/qa_llama.py",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/requirement.txt",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/rerank_result.py",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/retrieval_evaluate.py",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/rrf_fusion.py",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/run_agentic_rag.py",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/run_hybrid_retrieval.py",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/simple_retrieval.py",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/multihop-rag-source/util.py",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/car/logs/multihop_top40.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/car_study/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/car_study/results/analysis.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/car_study/results/run.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/car_study/results/validate.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/taak/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/taak/exploratory_interpretation/results/full-run.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/taak/results/full-run.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/taak/results/pilot/analysis.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/taak_study/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/taak_study/results/run.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/recomp/cache/sentence_embeddings.npy",
+    "reason": "regenerable sentence embedding cache"
+  },
+  {
+    "path": "experiments/recomp/results/benchmark.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp/results/evaluate.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp/results/prepare.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp/results/validate.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_study/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/recomp_study/results/analysis.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_study/results/run.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_study/results/timing.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_playground/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/adaptive_rag/models/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/adaptive_rag/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/adaptive_rag/.mplcache/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/adaptive_rag/analysis.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/adaptive_rag/infer.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/adaptive_rag/replay.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/adaptive_rag/train.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/adaptive_rag/official/processed_data/",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/adaptive_rag/official/classifier/",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/adaptive_rag/official/predictions/",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/adaptive_rag/sources/data.tar.gz",
+    "reason": "upstream source archive"
+  },
+  {
+    "path": "experiments/adaptive_rag/sources/predictions.tar.gz",
+    "reason": "upstream source archive"
+  },
+  {
+    "path": "experiments/adaptive_rag/sources/processed_data.tar.gz",
+    "reason": "upstream source archive"
+  },
+  {
+    "path": "experiments/tradeoff/results/timing.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/longllmlingua_study/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/longllmlingua_study/.venv/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/longllmlingua_study/model/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/longllmlingua_study/.cache/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/longllmlingua_study/analysis.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/longllmlingua_study/development.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/longllmlingua_study/evaluation.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/longllmlingua_study/metric_checks.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/longllmlingua_study/variant_audit.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/longllmlingua_study/sources/LLMLingua-5a4c78ae18ab17a98cf997e8259354e546081d64/",
+    "reason": "external source checkout; restore from upstream revision"
+  },
+  {
+    "path": "experiments/longllmlingua_study/sources/paper.pdf",
+    "reason": "third-party document archive"
+  },
+  {
+    "path": "experiments/longllmlingua_full_20261022/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/longllmlingua_full_20261022/launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/longllmlingua_full_20261022/run.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/longllmlingua_full_20261022/timing_only.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/longllmlingua_full_20261022/timing_only_launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/longllmlingua_full_20261022/worker.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_pilot_20261029/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/answer_pilot_20261029/results/analysis.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval_20261029/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/answer_eval_20261029/.cache/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/answer_eval_20261029/results/answer_generation.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval_20261029/results/long_preprocessing.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_duplicate_audit_20261029/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/meeting_brief_20261029/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/answer_eval100_20261103/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/answer_eval100_20261103/run.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval100_20261103/results/analysis.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval100_20261103/results/answer_generation.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval100_20261103/results/launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/answer_eval100_20261103/results/long_inputs.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval100_20261103/results/prepare.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval100_20261103/results/preprocessing.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval100_20261103/results/report.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval100_20261103/results/worker.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/run.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/results/analysis.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/results/answer_generation.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/results/cohort_report.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/results/launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/results/long_inputs.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/results/prepare.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/results/preprocessing.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/results/recomp_order.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_eval200_20261110/results/worker.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_order_20261110/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/recomp_order_20261110/run.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_order_20261110/results/analysis.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_order_20261110/results/answer_generation.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_order_20261110/results/preprocessing.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_aspects_20261118/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/recomp_aspects_20261118/run.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_aspects_20261118/results/choose.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_aspects_20261118/results/dev_answers.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_aspects_20261118/results/dev_decomposition.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_aspects_20261118/results/dev_inputs.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_aspects_20261118/results/launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/recomp_aspects_20261118/results/test_answers.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_aspects_20261118/results/test_decomposition.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_aspects_20261118/results/test_inputs.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_aspects_20261118/results/worker.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_long_hybrid_20261118/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/recomp_long_hybrid_20261118/run.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_long_hybrid_20261118/results/answers.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_long_hybrid_20261118/results/assemble.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_long_hybrid_20261118/results/compress.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_long_hybrid_20261118/results/launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/recomp_long_hybrid_20261118/results/recomp_prepare.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/recomp_long_hybrid_20261118/results/worker.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/adaptive_prefix_20261124/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/adaptive_prefix_20261124/run.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/adaptive_prefix_20261124/results/dev.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/adaptive_prefix_20261124/results/launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/adaptive_prefix_20261124/results/test.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/adaptive_prefix_20261124/results/worker.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/adaptive_prefix_20261124/results/smoke_v1/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/adaptive_prefix_20261124/results/smoke_v2/launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/adaptive_prefix_20261124/results/smoke_v2/worker.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/adaptive_prefix_analysis_20261125/sleep_events.txt",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/answer_first_20261125/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/answer_first_20261125/run.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_first_20261125/results/doctor.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_first_20261125/results/launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/answer_first_20261125/results/pilot.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_first_20261125/results/test.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/answer_first_20261125/results/worker.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/citation_ablation_20261128/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/citation_ablation_20261128/run.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/citation_ablation_20261128/results/launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/citation_ablation_20261128/results/worker.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/generation_factors_20261202/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/generation_factors_20261202/run.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/generation_factors_20261202/results/launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/generation_factors_20261202/results/worker.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/generation_transfer_20261204/__pycache__/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/generation_transfer_20261204/run.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/generation_transfer_20261204/results/dev_answers.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/generation_transfer_20261204/results/dev_long.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/generation_transfer_20261204/results/dev_recomp.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/generation_transfer_20261204/results/launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/generation_transfer_20261204/results/test_answers.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/generation_transfer_20261204/results/test_long.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/generation_transfer_20261204/results/test_recomp.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/generation_transfer_20261204/results/worker.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/final_validation_20261205/finish.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/final_validation_20261205/run.lock",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/final_validation_20261205/results/finish.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/final_validation_20261205/results/launcher.json",
+    "reason": "runtime state or private material"
+  },
+  {
+    "path": "experiments/final_validation_20261205/results/worker.log",
+    "reason": "runtime state or downloaded binary"
+  },
+  {
+    "path": "experiments/final_presentation_20261210/build_intermediate/renders/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/final_presentation_20261210/build_intermediate/node_modules/",
+    "reason": "symlink"
+  },
+  {
+    "path": "experiments/final_presentation_20261210/build/renders/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/final_presentation_20261210/build/node_modules/",
+    "reason": "symlink"
+  },
+  {
+    "path": "experiments/final_story_20261213/build/renders/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/final_story_20261213/build/node_modules/",
+    "reason": "symlink"
+  },
+  {
+    "path": "experiments/final_story_20261213/build/demo_preview/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/final_report_20261214/render_final/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/final_report_20261214/render/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/final_report_20261214/render_checked/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/final_report_20261214/render2/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  },
+  {
+    "path": "experiments/final_report_20261214/render3/",
+    "reason": "runtime, model, third-party checkout, or private material"
+  }
+]

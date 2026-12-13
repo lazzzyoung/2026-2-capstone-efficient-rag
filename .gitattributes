@@ -1,0 +1,8 @@
+# Preserve original bytes: manifests include content hashes.
+* -text
+*.gz binary
+*.pdf binary
+*.docx binary
+*.pptx binary
+*.png binary
+*.npz binary
