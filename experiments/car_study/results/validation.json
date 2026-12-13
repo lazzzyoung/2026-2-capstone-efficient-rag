@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "queries": 2189,
+  "paired_rows": 4378,
+  "fixed_k_rows": 87560,
+  "checks": [
+    "frozen protocol and source/input hashes",
+    "all baseline metric rows audited in runner",
+    "64 exact baseline replays",
+    "all evidence rows independently recomputed",
+    "every cutoff reconstructed from labels and boundary formula",
+    "fixed-k monotonicity",
+    "summary count and token recomputation"
+  ],
+  "file_hashes": {
+    "analyze.py": "9947b89843058654c3fc3675d1b6363275471c6fb0c87af5ea5ad9e8e6d29ce1",
+    "validate.py": "07a164d5085cb77f2f1df6b7f4d2c9f0a5bcf152204ad0c033c4f55ee2ed3da8",
+    "summary.json": "44c9e85c8c8f232e75ead191b620924e47d85f4cbbc92575753e0ed2467efdc8",
+    "per_query.csv": "978aec7492d9996db058b0676f3a1c05345186d142373115992d8a2b746af4f2",
+    "fixed_topk.npz": "7b92271c39089ded6c48cae843d642898cdaae4f146eb3f365053c59658a6163"
+  }
+}

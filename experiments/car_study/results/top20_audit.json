@@ -1,0 +1,770 @@
+{
+  "status": "passed",
+  "n": 2189,
+  "distribution": {
+    "20": 2150,
+    "19": 20,
+    "21": 19
+  },
+  "car_tokens_mean": 5745.733211512106,
+  "top20_tokens_mean": 5745.843764275925,
+  "total_token_difference": -242,
+  "car_all_count": 523,
+  "top20_all_count": 523,
+  "paired_outcomes": {
+    "both_failure": 1665,
+    "both_success": 522,
+    "car_only": 1,
+    "top20_only": 1
+  },
+  "all_outcome_differences": 2,
+  "fact_hit_differences": [
+    {
+      "query_id": 1026,
+      "car_cutoff": 21,
+      "car_tokens": 5929,
+      "top20_tokens": 5636,
+      "car_hits": [
+        true,
+        true
+      ],
+      "top20_hits": [
+        true,
+        false
+      ],
+      "car_all": true,
+      "top20_all": false
+    },
+    {
+      "query_id": 2550,
+      "car_cutoff": 19,
+      "car_tokens": 5625,
+      "top20_tokens": 5934,
+      "car_hits": [
+        true,
+        true,
+        false
+      ],
+      "top20_hits": [
+        true,
+        true,
+        true
+      ],
+      "car_all": false,
+      "top20_all": true
+    }
+  ],
+  "car_mean_fact_recall": 0.5309121364397746,
+  "top20_mean_fact_recall": 0.5308359981726816,
+  "changed_rows": [
+    {
+      "query_id": 84,
+      "car_cutoff": 19,
+      "car_tokens": 5558,
+      "top20_tokens": 5858,
+      "car_hits": [
+        false,
+        false
+      ],
+      "top20_hits": [
+        false,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 118,
+      "car_cutoff": 19,
+      "car_tokens": 5411,
+      "top20_tokens": 5712,
+      "car_hits": [
+        false,
+        true
+      ],
+      "top20_hits": [
+        false,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 192,
+      "car_cutoff": 19,
+      "car_tokens": 5202,
+      "top20_tokens": 5351,
+      "car_hits": [
+        false,
+        false,
+        false
+      ],
+      "top20_hits": [
+        false,
+        false,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 239,
+      "car_cutoff": 19,
+      "car_tokens": 5617,
+      "top20_tokens": 5910,
+      "car_hits": [
+        true,
+        false,
+        false
+      ],
+      "top20_hits": [
+        true,
+        false,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 390,
+      "car_cutoff": 19,
+      "car_tokens": 5282,
+      "top20_tokens": 5563,
+      "car_hits": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "top20_hits": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 487,
+      "car_cutoff": 19,
+      "car_tokens": 5268,
+      "top20_tokens": 5548,
+      "car_hits": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "top20_hits": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 565,
+      "car_cutoff": 19,
+      "car_tokens": 5759,
+      "top20_tokens": 6071,
+      "car_hits": [
+        true,
+        true
+      ],
+      "top20_hits": [
+        true,
+        true
+      ],
+      "car_all": true,
+      "top20_all": true
+    },
+    {
+      "query_id": 593,
+      "car_cutoff": 19,
+      "car_tokens": 5262,
+      "top20_tokens": 5567,
+      "car_hits": [
+        true,
+        false,
+        true
+      ],
+      "top20_hits": [
+        true,
+        false,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 595,
+      "car_cutoff": 19,
+      "car_tokens": 5428,
+      "top20_tokens": 5723,
+      "car_hits": [
+        false,
+        true,
+        false
+      ],
+      "top20_hits": [
+        false,
+        true,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 711,
+      "car_cutoff": 19,
+      "car_tokens": 5492,
+      "top20_tokens": 5767,
+      "car_hits": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "top20_hits": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 759,
+      "car_cutoff": 21,
+      "car_tokens": 5861,
+      "top20_tokens": 5586,
+      "car_hits": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "top20_hits": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 773,
+      "car_cutoff": 21,
+      "car_tokens": 6149,
+      "top20_tokens": 5864,
+      "car_hits": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "top20_hits": [
+        false,
+        true,
+        false,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 814,
+      "car_cutoff": 21,
+      "car_tokens": 5863,
+      "top20_tokens": 5576,
+      "car_hits": [
+        false,
+        true,
+        true
+      ],
+      "top20_hits": [
+        false,
+        true,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 858,
+      "car_cutoff": 19,
+      "car_tokens": 5345,
+      "top20_tokens": 5647,
+      "car_hits": [
+        true,
+        true,
+        true
+      ],
+      "top20_hits": [
+        true,
+        true,
+        true
+      ],
+      "car_all": true,
+      "top20_all": true
+    },
+    {
+      "query_id": 994,
+      "car_cutoff": 19,
+      "car_tokens": 5777,
+      "top20_tokens": 5931,
+      "car_hits": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "top20_hits": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 1026,
+      "car_cutoff": 21,
+      "car_tokens": 5929,
+      "top20_tokens": 5636,
+      "car_hits": [
+        true,
+        true
+      ],
+      "top20_hits": [
+        true,
+        false
+      ],
+      "car_all": true,
+      "top20_all": false
+    },
+    {
+      "query_id": 1297,
+      "car_cutoff": 21,
+      "car_tokens": 6178,
+      "top20_tokens": 5887,
+      "car_hits": [
+        false,
+        true,
+        true
+      ],
+      "top20_hits": [
+        false,
+        true,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 1334,
+      "car_cutoff": 21,
+      "car_tokens": 6046,
+      "top20_tokens": 5730,
+      "car_hits": [
+        false,
+        true
+      ],
+      "top20_hits": [
+        false,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 1343,
+      "car_cutoff": 19,
+      "car_tokens": 5356,
+      "top20_tokens": 5639,
+      "car_hits": [
+        false,
+        true,
+        false
+      ],
+      "top20_hits": [
+        false,
+        true,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 1356,
+      "car_cutoff": 21,
+      "car_tokens": 6178,
+      "top20_tokens": 5892,
+      "car_hits": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "top20_hits": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 1358,
+      "car_cutoff": 21,
+      "car_tokens": 5943,
+      "top20_tokens": 5650,
+      "car_hits": [
+        true,
+        true,
+        false
+      ],
+      "top20_hits": [
+        true,
+        true,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 1398,
+      "car_cutoff": 21,
+      "car_tokens": 5885,
+      "top20_tokens": 5736,
+      "car_hits": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "top20_hits": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 1423,
+      "car_cutoff": 21,
+      "car_tokens": 5940,
+      "top20_tokens": 5665,
+      "car_hits": [
+        true,
+        true
+      ],
+      "top20_hits": [
+        true,
+        true
+      ],
+      "car_all": true,
+      "top20_all": true
+    },
+    {
+      "query_id": 1440,
+      "car_cutoff": 21,
+      "car_tokens": 6433,
+      "top20_tokens": 6134,
+      "car_hits": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "top20_hits": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 1507,
+      "car_cutoff": 21,
+      "car_tokens": 6083,
+      "top20_tokens": 5799,
+      "car_hits": [
+        false,
+        false
+      ],
+      "top20_hits": [
+        false,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 1517,
+      "car_cutoff": 19,
+      "car_tokens": 5444,
+      "top20_tokens": 5747,
+      "car_hits": [
+        true,
+        true
+      ],
+      "top20_hits": [
+        true,
+        true
+      ],
+      "car_all": true,
+      "top20_all": true
+    },
+    {
+      "query_id": 1520,
+      "car_cutoff": 21,
+      "car_tokens": 6095,
+      "top20_tokens": 5790,
+      "car_hits": [
+        true,
+        true
+      ],
+      "top20_hits": [
+        true,
+        true
+      ],
+      "car_all": true,
+      "top20_all": true
+    },
+    {
+      "query_id": 1608,
+      "car_cutoff": 21,
+      "car_tokens": 5796,
+      "top20_tokens": 5521,
+      "car_hits": [
+        true,
+        true
+      ],
+      "top20_hits": [
+        true,
+        true
+      ],
+      "car_all": true,
+      "top20_all": true
+    },
+    {
+      "query_id": 1616,
+      "car_cutoff": 19,
+      "car_tokens": 5619,
+      "top20_tokens": 5910,
+      "car_hits": [
+        false,
+        true
+      ],
+      "top20_hits": [
+        false,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 1803,
+      "car_cutoff": 21,
+      "car_tokens": 6395,
+      "top20_tokens": 6096,
+      "car_hits": [
+        false,
+        true,
+        false
+      ],
+      "top20_hits": [
+        false,
+        true,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 1943,
+      "car_cutoff": 19,
+      "car_tokens": 5455,
+      "top20_tokens": 5730,
+      "car_hits": [
+        true,
+        false,
+        true
+      ],
+      "top20_hits": [
+        true,
+        false,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 2035,
+      "car_cutoff": 21,
+      "car_tokens": 5980,
+      "top20_tokens": 5697,
+      "car_hits": [
+        true,
+        false,
+        false
+      ],
+      "top20_hits": [
+        true,
+        false,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 2037,
+      "car_cutoff": 19,
+      "car_tokens": 5442,
+      "top20_tokens": 5755,
+      "car_hits": [
+        true,
+        true
+      ],
+      "top20_hits": [
+        true,
+        true
+      ],
+      "car_all": true,
+      "top20_all": true
+    },
+    {
+      "query_id": 2039,
+      "car_cutoff": 21,
+      "car_tokens": 6019,
+      "top20_tokens": 5716,
+      "car_hits": [
+        true,
+        false,
+        true
+      ],
+      "top20_hits": [
+        true,
+        false,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 2092,
+      "car_cutoff": 21,
+      "car_tokens": 6173,
+      "top20_tokens": 5887,
+      "car_hits": [
+        false,
+        true,
+        true
+      ],
+      "top20_hits": [
+        false,
+        true,
+        true
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 2293,
+      "car_cutoff": 19,
+      "car_tokens": 5410,
+      "top20_tokens": 5705,
+      "car_hits": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "top20_hits": [
+        false,
+        false,
+        true,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 2430,
+      "car_cutoff": 21,
+      "car_tokens": 6065,
+      "top20_tokens": 5780,
+      "car_hits": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "top20_hits": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 2440,
+      "car_cutoff": 19,
+      "car_tokens": 5124,
+      "top20_tokens": 5419,
+      "car_hits": [
+        false,
+        true,
+        false
+      ],
+      "top20_hits": [
+        false,
+        true,
+        false
+      ],
+      "car_all": false,
+      "top20_all": false
+    },
+    {
+      "query_id": 2550,
+      "car_cutoff": 19,
+      "car_tokens": 5625,
+      "top20_tokens": 5934,
+      "car_hits": [
+        true,
+        true,
+        false
+      ],
+      "top20_hits": [
+        true,
+        true,
+        true
+      ],
+      "car_all": false,
+      "top20_all": true
+    }
+  ],
+  "replayed_selectors": 39,
+  "recomputed_prompts": 78,
+  "checks": [
+    "frozen input and implementation hashes",
+    "all questions independently evaluated from source-specific gold evidence",
+    "all 39 differing cutoffs replayed",
+    "all 78 differing prompts reconstructed and tokenized"
+  ],
+  "audit_script_sha256": "ccb896fdbc96fb6b5c5ad76f307e9dadde3581aabe9ade6ab87bb0c21640f64b"
+}

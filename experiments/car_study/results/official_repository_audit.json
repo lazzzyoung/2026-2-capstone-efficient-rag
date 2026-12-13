@@ -1,0 +1,22 @@
+{
+  "checked_at": "2026-10-07T06:57:59.768814+00:00",
+  "repository": "https://github.com/yifan-cb/Cluster-based-Adaptive-Retrieval",
+  "tree": {
+    "sha": "6ff65e210eb8717b636e6205393ba337ca246ed1",
+    "url": "https://api.github.com/repos/yifan-cb/Cluster-based-Adaptive-Retrieval/git/trees/6ff65e210eb8717b636e6205393ba337ca246ed1",
+    "tree": [
+      {
+        "path": "README.md",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "c58784cc15110c8cbf5e56825e2447152e526584",
+        "size": 391,
+        "url": "https://api.github.com/repos/yifan-cb/Cluster-based-Adaptive-Retrieval/git/blobs/c58784cc15110c8cbf5e56825e2447152e526584"
+      }
+    ],
+    "truncated": false
+  },
+  "readme_status": "Code will be released soon.",
+  "prior_local_record": "CAR_논문이해와_구현해설_2026-09-20.md",
+  "conclusion": "Public repository contains README only on the checked main tree; no executable CAR implementation available there."
+}
