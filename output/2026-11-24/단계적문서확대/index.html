@@ -1,0 +1,689 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>필요한 경우에만 문서 범위를 늘리는 RAG</title><style>body{background:#172227;color:#eff5f5;font:16px/1.7 system-ui;margin:0}main{max-width:1150px;margin:auto;padding:40px 24px}h2{margin-top:48px;border-top:1px solid #40545b;padding-top:24px}b,th{color:#60d9c2}td,th{padding:12px;text-align:left;border-bottom:1px solid #40545b}table{border-collapse:collapse;width:100%}.scroll{overflow:auto}details{background:#22353d;padding:18px;margin:14px 0;border-radius:8px}pre{white-space:pre-wrap;overflow-wrap:anywhere}svg{width:100%;max-width:850px}small{color:#b6c8cb}</style><main><small>조건부 문서 확대 실험 · 2026-11-24</small><h1>Top-10으로 시작해 필요한 경우에만<br>Top-20·40으로 확대하면 효율적인가?</h1><p>실행 상태: complete. 기록 시각: 2026-11-25T07:19:55.393985+09:00.</p><h2>가설과 방법</h2><p>질문만 보고 필요한 정보 2~4개를 정리한다. Top-10에서 각 정보의 출처와 인용문을 찾고, 모든 항목이 지원되며 질문 전체에 답할 수 있다고 판단한 경우 종료한다. 인용문이 해당 입력 문서에 있는지 프로그램으로 검사한다. 부족하거나 출력 형식이 잘못되면 Top-20, 이어서 Top-40으로 확대한다. Top-40은 최대 범위이며, 충분한 근거를 보장하지 않는다.</p><p>기존 검색 Top-40의 앞부분을 늘리는 자체 규칙이다. 새 검색, 학습, RECOMP 압축, 공식 Adaptive-RAG 재현은 수행하지 않는다. 정답과 지정 근거는 경로 결정에 사용하지 않고 평가에만 사용한다. 문서의 의미적 관련성과 질문 조건의 완전성은 인용문 존재 검사만으로 보장되지 않는다.</p><h2>평가 조건</h2><p>기존 개발용 30질문으로 실행을 점검하고, 이전 답변 평가 질문을 제외한 새 100질문(비교34·추론33·시간33)에서 규칙을 고정하여 평가한다. 기사·주제는 공유될 수 있으며 완전히 새로운 도메인의 검증은 아니다. 답변 모델은 Llama3.2 3B Q4_K_M, temperature 0, seed 20261029, context 16,384이며 기존 답변 프롬프트를 유지한다.</p><p>인용 검사 결과를 최종 답변 프롬프트에 추가하지 않는다. 동일 질문·동일 범위의 최종 답변 호출은 고정 방식과 공유하여 문서 범위 결정만 비교한다. 시간은 각 단계에서 측정한 값을 합산한 것으로, 실제 서비스 전체를 한 번에 실행한 지연시간과는 구분한다.</p><p>전처리에는 정보 요구 생성, 방문한 범위의 확인 호출, 인용 검증, 입력 구성을 포함한다. 각 모델 호출의 로딩 시간도 포함하며 캐시 초기화 관리 시간은 별도 기록한다. 최초 검색과 오프라인 인덱싱은 기존 결과를 재사용해 측정하지 않았다. 누적 토큰은 중간 판단 호출과 최종 답변을 모두 합산한다.</p><h2>개발용 30질문</h2><p>종료 범위: Top-10 4질문 · Top-20 0질문 · Top-40 26질문. 평균 36.00조각.</p><p>정보 요구 생성 형식 실패 0질문. 근거 확인 형식 실패 0/56호출. 형식 성공률은 의미적 정확도가 아니다.</p><div class="scroll"><table><tr><th>방법</th><th>EM 정답 / 질문</th><th>EM / F1 (%)</th><th>최종 입력 토큰</th><th>누적 입력 / 출력 토큰</th><th>평균 호출 수</th></tr><tr><td>조건부 10→20→40</td><td>10/30</td><td>33.33 / 33.33</td><td>10,446.0</td><td>19,828.1 / 241.1</td><td>3.87</td></tr><tr><td>고정 Top-5</td><td>11/30</td><td>36.67 / 36.67</td><td>1,525.8</td><td>1,525.8 / 4.4</td><td>1.00</td></tr><tr><td>고정 Top-10</td><td>10/30</td><td>33.33 / 33.33</td><td>2,951.0</td><td>2,951.0 / 4.8</td><td>1.00</td></tr><tr><td>고정 Top-20</td><td>11/30</td><td>36.67 / 36.67</td><td>5,819.1</td><td>5,819.1 / 4.0</td><td>1.00</td></tr><tr><td>고정 Top-35</td><td>12/30</td><td>40.00 / 40.00</td><td>10,153.4</td><td>10,153.4 / 5.2</td><td>1.00</td></tr><tr><td>고정 Top-36</td><td>12/30</td><td>40.00 / 40.00</td><td>10,450.5</td><td>10,450.5 / 5.3</td><td>1.00</td></tr><tr><td>고정 Top-40</td><td>10/30</td><td>33.33 / 33.33</td><td>11,583.4</td><td>11,583.4 / 5.0</td><td>1.00</td></tr></table></div><div class="scroll"><table><tr><th>방법</th><th>모든 지정 근거 / 평균 근거 (%)</th><th>전처리 평균 / p95 (초)</th><th>판단·선택만 평균 / p95 (초)</th><th>전처리+생성 평균 / p95 (초)</th></tr><tr><td>조건부 10→20→40</td><td>40.00 / 66.39</td><td>48.207 / 72.652</td><td>48.207 / 72.652</td><td>103.708 / 134.491</td></tr><tr><td>고정 Top-5</td><td>0.00 / 28.89</td><td>0.000 / 0.000</td><td>0.000 / 0.000</td><td>7.794 / 10.211</td></tr><tr><td>고정 Top-10</td><td>20.00 / 46.67</td><td>0.000 / 0.000</td><td>0.000 / 0.000</td><td>13.743 / 18.272</td></tr><tr><td>고정 Top-20</td><td>23.33 / 53.06</td><td>0.000 / 0.000</td><td>0.000 / 0.000</td><td>26.548 / 31.668</td></tr><tr><td>고정 Top-35</td><td>43.33 / 68.33</td><td>0.000 / 0.000</td><td>0.000 / 0.000</td><td>51.359 / 66.155</td></tr><tr><td>고정 Top-36</td><td>43.33 / 68.33</td><td>0.000 / 0.000</td><td>0.000 / 0.000</td><td>53.051 / 66.327</td></tr><tr><td>고정 Top-40</td><td>43.33 / 69.44</td><td>0.000 / 0.000</td><td>0.000 / 0.000</td><td>61.330 / 73.379</td></tr></table></div><svg viewBox="0 0 800 355" role="img" aria-label="판단과 답변 생성 비용을 포함한 시간과 EM"><path d="M65 30V290H750" fill="none" stroke="#92a8b0"/><path d="M65 290.0H750" stroke="#32464e"/><text x="28" y="294.0" fill="#bdcdd2">0</text><path d="M65 227.5H750" stroke="#32464e"/><text x="28" y="231.5" fill="#bdcdd2">25</text><path d="M65 165.0H750" stroke="#32464e"/><text x="28" y="169.0" fill="#bdcdd2">50</text><path d="M65 102.5H750" stroke="#32464e"/><text x="28" y="106.5" fill="#bdcdd2">75</text><path d="M65 40.0H750" stroke="#32464e"/><text x="28" y="44.0" fill="#bdcdd2">100</text><text x="57.0" y="310" fill="#bdcdd2">0</text><text x="224.5" y="310" fill="#bdcdd2">29</text><text x="392.0" y="310" fill="#bdcdd2">58</text><text x="559.5" y="310" fill="#bdcdd2">87</text><text x="727.0" y="310" fill="#bdcdd2">116</text><circle cx="663.2142857142857" cy="206.66666666666669" r="5" fill="#ffb074"/><text x="670.2142857142857" y="198.66666666666669" fill="#ffb074" font-size="12">조건부 10→20→40</text><circle cx="109.95966875286788" cy="198.33333333333334" r="5" fill="#60d9c2"/><text x="116.95966875286788" y="214.33333333333334" fill="#60d9c2" font-size="12">고정 Top-5</text><circle cx="144.2735354048767" cy="206.66666666666669" r="5" fill="#60d9c2"/><text x="151.2735354048767" y="222.66666666666669" fill="#60d9c2" font-size="12">고정 Top-10</text><circle cx="218.13298023080793" cy="198.33333333333334" r="5" fill="#60d9c2"/><text x="225.13298023080793" y="214.33333333333334" fill="#60d9c2" font-size="12">고정 Top-20</text><circle cx="361.25048659703884" cy="190.0" r="5" fill="#60d9c2"/><text x="368.25048659703884" y="206.0" fill="#60d9c2" font-size="12">고정 Top-35</text><circle cx="371.0117680506477" cy="190.0" r="5" fill="#60d9c2"/><text x="378.0117680506477" y="206.0" fill="#60d9c2" font-size="12">고정 Top-36</text><circle cx="418.7651826002247" cy="206.66666666666669" r="5" fill="#60d9c2"/><text x="425.7651826002247" y="222.66666666666669" fill="#60d9c2" font-size="12">고정 Top-40</text><text x="260" y="344" fill="#fff">평균 판단·입력 준비·답변 생성 시간 (초)</text><text x="25" y="18" fill="#fff">EM (%)</text></svg><p>조건부 확대 − 고정 Top-10: EM <b>+0.00%p</b>, 유형별 대응 bootstrap 95% 구간 [-13.33, +13.33]%p. 개선 2질문, 악화 2질문.</p><p>조건부 확대 − 고정 Top-20: EM <b>-3.33%p</b>, 유형별 대응 bootstrap 95% 구간 [-13.33, +6.67]%p. 개선 1질문, 악화 2질문.</p><p>조건부 확대 − 고정 Top-40: EM <b>+0.00%p</b>, 유형별 대응 bootstrap 95% 구간 [+0.00, +0.00]%p. 개선 0질문, 악화 0질문.</p><p>Top-40 대비 최종 입력 절감 9.82%, 판단 호출까지 포함한 누적 입력 절감 -71.18%. 모든 지정 근거 보존 차이 -3.33%p. 음수 절감은 사용량 증가를 뜻한다.</p><p>최종 토큰 기준 비교 구간: {&#x27;value&#x27;: 10445.966666666667, &#x27;lower&#x27;: 35, &#x27;upper&#x27;: 36, &#x27;outside_fixed_range&#x27;: False}. 누적 입력 기준 비교 구간: {&#x27;value&#x27;: 19828.1, &#x27;lower&#x27;: 40, &#x27;upper&#x27;: None, &#x27;outside_fixed_range&#x27;: True}. 누적 입력이 Top-40 범위를 넘으면 같은 비용의 고정 기준선으로 간주하지 않는다.</p><h3>질문 유형별 결과</h3><div class="scroll"><table><tr><th>방법</th><th>비교</th><th>추론</th><th>시간</th></tr><tr><td>조건부 10→20→40</td><td>2/10</td><td>8/10</td><td>0/10</td></tr><tr><td>고정 Top-5</td><td>2/10</td><td>9/10</td><td>0/10</td></tr><tr><td>고정 Top-10</td><td>2/10</td><td>8/10</td><td>0/10</td></tr><tr><td>고정 Top-20</td><td>3/10</td><td>8/10</td><td>0/10</td></tr><tr><td>고정 Top-35</td><td>3/10</td><td>9/10</td><td>0/10</td></tr><tr><td>고정 Top-36</td><td>4/10</td><td>8/10</td><td>0/10</td></tr><tr><td>고정 Top-40</td><td>2/10</td><td>8/10</td><td>0/10</td></tr></table></div><p>조기 종료 4질문 중 선택 범위에서는 오답이고 Top-40에서는 정답인 질문: 0개. 이는 조기 종료의 실패 후보이며, 근거 부족만을 원인으로 확정하지 않는다.</p><h3>판단 기록과 개선·악화 사례</h3><details><summary>Q876 · Top-40 종료 · 답변 OpenAI</summary><p>Which leading AI development company, known as the generative AI poster child behind ChatGPT and mentioned by TechCrunch, is expected to release GPT-4 with vision alongside the launch of GPT-4 Turbo API?</p><p>정답 OpenAI · Top-20 DeepMind · Top-40 OpenAI</p><pre>{
+  &quot;query_id&quot;: 876,
+  &quot;chosen_k&quot;: 40,
+  &quot;requirements&quot;: [
+    &quot;Find the leading AI development company behind ChatGPT.&quot;,
+    &quot;Find the company mentioned by TechCrunch.&quot;,
+    &quot;Find the expected release date of GPT-4 with vision alongside the launch of GPT-4 Turbo API.&quot;
+  ],
+  &quot;requirements_fallback&quot;: null,
+  &quot;visits&quot;: [
+    {
+      &quot;k&quot;: 10,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: false,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 9,
+              &quot;quote&quot;: &quot;OpenAI had been developing GPT (Generative Pre-trained Transformer), the large language model that ChatGPT runs on, since 2016 — unveiling GPT-1 in 2018 and iterating it to GPT-3 by June 2020.&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 9,
+              &quot;quote&quot;: &quot;OpenAI had been developing GPT (Generative Pre-trained Transformer), the large language model that ChatGPT runs on, since 2016 — unveiling GPT-1 in 2018 and iterating it to GPT-3 by June 2020.&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        },
+        {
+          &quot;requirement_id&quot;: 3,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    },
+    {
+      &quot;k&quot;: 20,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: false,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 3,
+              &quot;quote&quot;: &quot;OpenAI unveiled GPT-4 Turbo at its first-ever OpenAI DevDay conference.&quot;,
+              &quot;verbatim_valid&quot;: false
+            }
+          ],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 3,
+              &quot;quote&quot;: &quot;OpenAI unveiled GPT-4 Turbo at its first-ever OpenAI DevDay conference.&quot;,
+              &quot;verbatim_valid&quot;: false
+            }
+          ],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 3,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    }
+  ],
+  &quot;routing_seconds&quot;: 52.97986770805437,
+  &quot;routing_model_seconds&quot;: 52.97832666593604,
+  &quot;packing_seconds&quot;: 0.0011475830106064677,
+  &quot;validation_seconds&quot;: 0.00039345910772681236,
+  &quot;routing_input_tokens&quot;: 10679,
+  &quot;routing_output_tokens&quot;: 322,
+  &quot;routing_calls&quot;: 3,
+  &quot;reset_seconds&quot;: 0.055383209022693336
+}</pre></details><details><summary>Q33 · Top-40 종료 · 답변 Unknown</summary><p>What company, recently reported by TechCrunch to have made significant profitability in the third quarter, has also faced criticism for not adequately preventing incidents and streamlining driver sign-ups, despite being aware of safety concerns since 2014 and introducing new app features to address them?</p><p>정답 Uber · Top-20 Uber · Top-40 Unknown</p><pre>{
+  &quot;query_id&quot;: 33,
+  &quot;chosen_k&quot;: 40,
+  &quot;requirements&quot;: [
+    &quot;Find the company recently reported by TechCrunch to have made significant profitability in the third quarter.&quot;,
+    &quot;Find the company that has faced criticism for not adequately preventing incidents and streamlining driver sign-ups.&quot;,
+    &quot;Find the company that was aware of safety concerns since 2014.&quot;,
+    &quot;Find the company that introduced new app features to address safety concerns.&quot;
+  ],
+  &quot;requirements_fallback&quot;: null,
+  &quot;visits&quot;: [
+    {
+      &quot;k&quot;: 10,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: false,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 10,
+              &quot;quote&quot;: &quot;s meets technology — a holy grail-type goal for carriers, especially these days as their networks become further commoditized.&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 3,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 4,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    },
+    {
+      &quot;k&quot;: 20,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: true,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 4,
+              &quot;quote&quot;: &quot;Google requires apps to use its own first-party billing system, and charges app developers a 15% to 30% commission on the sales it processes.&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 7,
+              &quot;quote&quot;: &quot;Abrams argues that Uber’s safety features are insufficient because they’re all app-based and only potentially useful if a rider has access to their own phone.&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        },
+        {
+          &quot;requirement_id&quot;: 3,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 7,
+              &quot;quote&quot;: &quot;Abrams argues that Uber’s safety features are insufficient because they’re all app-based and only potentially useful if a rider has access to their own phone.&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        },
+        {
+          &quot;requirement_id&quot;: 4,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    }
+  ],
+  &quot;routing_seconds&quot;: 47.15285249904264,
+  &quot;routing_model_seconds&quot;: 47.15133308293298,
+  &quot;packing_seconds&quot;: 0.0011167500633746386,
+  &quot;validation_seconds&quot;: 0.00040266604628413916,
+  &quot;routing_input_tokens&quot;: 10543,
+  &quot;routing_output_tokens&quot;: 347,
+  &quot;routing_calls&quot;: 3,
+  &quot;reset_seconds&quot;: 0.007077582995407283
+}</pre></details><details><summary>Q2141 · Top-40 종료 · 답변 62%</summary><p>Does the TechCrunch article on Vivek Ramaswamy&#x27;s approach to TikTok suggest a different strategy compared to the TechCrunch article on audiences&#x27; reactions to artists like Nicki Minaj trying to trend their songs on TikTok?</p><p>정답 Yes · Top-20 Yes · Top-40 62%</p><pre>{
+  &quot;query_id&quot;: 2141,
+  &quot;chosen_k&quot;: 40,
+  &quot;requirements&quot;: [
+    &quot;Find whether the TechCrunch article on Vivek Ramaswamy&#x27;s approach to TikTok suggests a different strategy.&quot;,
+    &quot;Find whether the TechCrunch article on audiences&#x27; reactions to artists like Nicki Minaj trying to trend their songs on TikTok suggests a different strategy.&quot;
+  ],
+  &quot;requirements_fallback&quot;: null,
+  &quot;visits&quot;: [
+    {
+      &quot;k&quot;: 10,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: false,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 10,
+              &quot;quote&quot;: &quot;50 – Global, the first time ever for a Believe track, as well as being featured on Spotify’s Today’s Top Hits, Spotify’s biggest playlist, and topping Spotify’s Viral 50 and Top 50 playlists around the world.&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    },
+    {
+      &quot;k&quot;: 20,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: false,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 14,
+              &quot;quote&quot;: &quot;Ramaswamy is raking in TikTok engagement — even if it’s not how he intended — but Democrats are still dominating the Republican party in digital strategy.&quot;,
+              &quot;verbatim_valid&quot;: false
+            }
+          ],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    }
+  ],
+  &quot;routing_seconds&quot;: 49.75286904105451,
+  &quot;routing_model_seconds&quot;: 49.75095624907408,
+  &quot;packing_seconds&quot;: 0.0016282090218737721,
+  &quot;validation_seconds&quot;: 0.0002845829585567117,
+  &quot;routing_input_tokens&quot;: 9908,
+  &quot;routing_output_tokens&quot;: 232,
+  &quot;routing_calls&quot;: 3,
+  &quot;reset_seconds&quot;: 0.008311958983540535
+}</pre></details><details><summary>고정 Top-1~40 전체 입력·근거 추세</summary><div class="scroll"><table><tr><th>k</th><th>입력 토큰</th><th>모든 근거 (%)</th><th>평균 근거 (%)</th></tr><tr><td>1</td><td>386.10</td><td>0.00</td><td>8.89</td></tr><tr><td>2</td><td>676.37</td><td>0.00</td><td>16.11</td></tr><tr><td>3</td><td>955.47</td><td>0.00</td><td>21.39</td></tr><tr><td>4</td><td>1233.27</td><td>0.00</td><td>27.22</td></tr><tr><td>5</td><td>1525.83</td><td>0.00</td><td>28.89</td></tr><tr><td>6</td><td>1815.20</td><td>6.67</td><td>35.00</td></tr><tr><td>7</td><td>2101.60</td><td>10.00</td><td>36.67</td></tr><tr><td>8</td><td>2379.53</td><td>13.33</td><td>40.56</td></tr><tr><td>9</td><td>2658.97</td><td>13.33</td><td>40.56</td></tr><tr><td>10</td><td>2951.00</td><td>20.00</td><td>46.67</td></tr><tr><td>11</td><td>3232.47</td><td>20.00</td><td>46.67</td></tr><tr><td>12</td><td>3514.17</td><td>20.00</td><td>46.67</td></tr><tr><td>13</td><td>3800.80</td><td>20.00</td><td>46.67</td></tr><tr><td>14</td><td>4092.33</td><td>20.00</td><td>47.78</td></tr><tr><td>15</td><td>4384.20</td><td>20.00</td><td>47.78</td></tr><tr><td>16</td><td>4655.87</td><td>20.00</td><td>48.89</td></tr><tr><td>17</td><td>4942.20</td><td>23.33</td><td>51.39</td></tr><tr><td>18</td><td>5231.87</td><td>23.33</td><td>53.06</td></tr><tr><td>19</td><td>5524.70</td><td>23.33</td><td>53.06</td></tr><tr><td>20</td><td>5819.07</td><td>23.33</td><td>53.06</td></tr><tr><td>21</td><td>6103.50</td><td>23.33</td><td>53.06</td></tr><tr><td>22</td><td>6388.23</td><td>23.33</td><td>54.17</td></tr><tr><td>23</td><td>6682.73</td><td>26.67</td><td>55.83</td></tr><tr><td>24</td><td>6977.67</td><td>26.67</td><td>57.78</td></tr><tr><td>25</td><td>7259.40</td><td>26.67</td><td>57.78</td></tr><tr><td>26</td><td>7557.33</td><td>26.67</td><td>58.61</td></tr><tr><td>27</td><td>7848.53</td><td>30.00</td><td>60.28</td></tr><tr><td>28</td><td>8138.17</td><td>36.67</td><td>63.61</td></tr><tr><td>29</td><td>8418.83</td><td>36.67</td><td>63.61</td></tr><tr><td>30</td><td>8707.90</td><td>40.00</td><td>65.28</td></tr><tr><td>31</td><td>8993.10</td><td>40.00</td><td>65.28</td></tr><tr><td>32</td><td>9286.70</td><td>43.33</td><td>66.39</td></tr><tr><td>33</td><td>9583.07</td><td>43.33</td><td>68.33</td></tr><tr><td>34</td><td>9879.27</td><td>43.33</td><td>68.33</td></tr><tr><td>35</td><td>10153.43</td><td>43.33</td><td>68.33</td></tr><tr><td>36</td><td>10450.53</td><td>43.33</td><td>68.33</td></tr><tr><td>37</td><td>10737.77</td><td>43.33</td><td>68.33</td></tr><tr><td>38</td><td>11022.63</td><td>43.33</td><td>68.33</td></tr><tr><td>39</td><td>11295.63</td><td>43.33</td><td>68.33</td></tr><tr><td>40</td><td>11583.37</td><td>43.33</td><td>69.44</td></tr></table></div></details><h2>별도 평가용 100질문</h2><p>종료 범위: Top-10 4질문 · Top-20 2질문 · Top-40 94질문. 평균 38.40조각.</p><p>정보 요구 생성 형식 실패 1질문. 근거 확인 형식 실패 0/194호출. 형식 성공률은 의미적 정확도가 아니다.</p><div class="scroll"><table><tr><th>방법</th><th>EM 정답 / 질문</th><th>EM / F1 (%)</th><th>최종 입력 토큰</th><th>누적 입력 / 출력 토큰</th><th>평균 호출 수</th></tr><tr><td>조건부 10→20→40</td><td>41/100</td><td>41.00 / 41.00</td><td>11,100.9</td><td>20,981.2 / 274.0</td><td>3.94</td></tr><tr><td>고정 Top-5</td><td>30/100</td><td>30.00 / 30.00</td><td>1,514.2</td><td>1,514.2 / 3.0</td><td>1.00</td></tr><tr><td>고정 Top-10</td><td>40/100</td><td>40.00 / 40.00</td><td>2,941.4</td><td>2,941.4 / 4.0</td><td>1.00</td></tr><tr><td>고정 Top-20</td><td>31/100</td><td>31.00 / 31.00</td><td>5,831.5</td><td>5,831.5 / 5.3</td><td>1.00</td></tr><tr><td>고정 Top-38</td><td>43/100</td><td>43.00 / 43.00</td><td>10,976.3</td><td>10,976.3 / 4.4</td><td>1.00</td></tr><tr><td>고정 Top-39</td><td>39/100</td><td>39.00 / 39.05</td><td>11,261.0</td><td>11,261.0 / 3.4</td><td>1.00</td></tr><tr><td>고정 Top-40</td><td>42/100</td><td>42.00 / 42.00</td><td>11,552.0</td><td>11,552.0 / 4.5</td><td>1.00</td></tr></table></div><div class="scroll"><table><tr><th>방법</th><th>모든 지정 근거 / 평균 근거 (%)</th><th>전처리 평균 / p95 (초)</th><th>판단·선택만 평균 / p95 (초)</th><th>전처리+생성 평균 / p95 (초)</th></tr><tr><td>조건부 10→20→40</td><td>35.00 / 63.17</td><td>45.353 / 59.979</td><td>45.353 / 59.979</td><td>88.809 / 105.623</td></tr><tr><td>고정 Top-5</td><td>3.00 / 27.92</td><td>0.000 / 0.000</td><td>0.000 / 0.000</td><td>5.523 / 6.791</td></tr><tr><td>고정 Top-10</td><td>10.00 / 39.42</td><td>0.000 / 0.000</td><td>0.000 / 0.000</td><td>10.010 / 11.852</td></tr><tr><td>고정 Top-20</td><td>17.00 / 49.25</td><td>0.000 / 0.000</td><td>0.000 / 0.000</td><td>20.114 / 22.387</td></tr><tr><td>고정 Top-38</td><td>31.00 / 61.83</td><td>0.000 / 0.000</td><td>0.000 / 0.000</td><td>42.655 / 49.436</td></tr><tr><td>고정 Top-39</td><td>33.00 / 62.67</td><td>0.000 / 0.000</td><td>0.000 / 0.000</td><td>44.279 / 52.387</td></tr><tr><td>고정 Top-40</td><td>35.00 / 64.00</td><td>0.000 / 0.000</td><td>0.000 / 0.000</td><td>45.432 / 51.434</td></tr></table></div><svg viewBox="0 0 800 355" role="img" aria-label="판단과 답변 생성 비용을 포함한 시간과 EM"><path d="M65 30V290H750" fill="none" stroke="#92a8b0"/><path d="M65 290.0H750" stroke="#32464e"/><text x="28" y="294.0" fill="#bdcdd2">0</text><path d="M65 227.5H750" stroke="#32464e"/><text x="28" y="231.5" fill="#bdcdd2">25</text><path d="M65 165.0H750" stroke="#32464e"/><text x="28" y="169.0" fill="#bdcdd2">50</text><path d="M65 102.5H750" stroke="#32464e"/><text x="28" y="106.5" fill="#bdcdd2">75</text><path d="M65 40.0H750" stroke="#32464e"/><text x="28" y="44.0" fill="#bdcdd2">100</text><text x="57.0" y="310" fill="#bdcdd2">0</text><text x="224.5" y="310" fill="#bdcdd2">25</text><text x="392.0" y="310" fill="#bdcdd2">50</text><text x="559.5" y="310" fill="#bdcdd2">75</text><text x="727.0" y="310" fill="#bdcdd2">99</text><circle cx="663.2142857142857" cy="187.5" r="5" fill="#ffb074"/><text x="670.2142857142857" y="179.5" fill="#ffb074" font-size="12">조건부 10→20→40</text><circle cx="102.2007996371328" cy="215.0" r="5" fill="#60d9c2"/><text x="109.2007996371328" y="231.0" fill="#60d9c2" font-size="12">고정 Top-5</text><circle cx="132.42597858847807" cy="190.0" r="5" fill="#60d9c2"/><text x="139.42597858847807" y="206.0" fill="#60d9c2" font-size="12">고정 Top-10</text><circle cx="200.489980444324" cy="212.5" r="5" fill="#60d9c2"/><text x="207.489980444324" y="228.5" fill="#60d9c2" font-size="12">고정 Top-20</text><circle cx="352.3256277244667" cy="182.5" r="5" fill="#60d9c2"/><text x="359.3256277244667" y="198.5" fill="#60d9c2" font-size="12">고정 Top-38</text><circle cx="363.2588580483519" cy="192.5" r="5" fill="#60d9c2"/><text x="370.2588580483519" y="208.5" fill="#60d9c2" font-size="12">고정 Top-39</text><circle cx="371.0248194806998" cy="185.0" r="5" fill="#60d9c2"/><text x="378.0248194806998" y="201.0" fill="#60d9c2" font-size="12">고정 Top-40</text><text x="260" y="344" fill="#fff">평균 판단·입력 준비·답변 생성 시간 (초)</text><text x="25" y="18" fill="#fff">EM (%)</text></svg><p>조건부 확대 − 고정 Top-10: EM <b>+1.00%p</b>, 유형별 대응 bootstrap 95% 구간 [-6.00, +8.00]%p. 개선 7질문, 악화 6질문.</p><p>조건부 확대 − 고정 Top-20: EM <b>+10.00%p</b>, 유형별 대응 bootstrap 95% 구간 [+2.00, +19.00]%p. 개선 15질문, 악화 5질문.</p><p>조건부 확대 − 고정 Top-40: EM <b>-1.00%p</b>, 유형별 대응 bootstrap 95% 구간 [-3.00, +0.00]%p. 개선 0질문, 악화 1질문.</p><p>Top-40 대비 최종 입력 절감 3.91%, 판단 호출까지 포함한 누적 입력 절감 -81.62%. 모든 지정 근거 보존 차이 +0.00%p. 음수 절감은 사용량 증가를 뜻한다.</p><p>최종 토큰 기준 비교 구간: {&#x27;value&#x27;: 11100.86, &#x27;lower&#x27;: 38, &#x27;upper&#x27;: 39, &#x27;outside_fixed_range&#x27;: False}. 누적 입력 기준 비교 구간: {&#x27;value&#x27;: 20981.22, &#x27;lower&#x27;: 40, &#x27;upper&#x27;: None, &#x27;outside_fixed_range&#x27;: True}. 누적 입력이 Top-40 범위를 넘으면 같은 비용의 고정 기준선으로 간주하지 않는다.</p><h3>질문 유형별 결과</h3><div class="scroll"><table><tr><th>방법</th><th>비교</th><th>추론</th><th>시간</th></tr><tr><td>조건부 10→20→40</td><td>11/34</td><td>28/33</td><td>2/33</td></tr><tr><td>고정 Top-5</td><td>2/34</td><td>26/33</td><td>2/33</td></tr><tr><td>고정 Top-10</td><td>6/34</td><td>29/33</td><td>5/33</td></tr><tr><td>고정 Top-20</td><td>5/34</td><td>23/33</td><td>3/33</td></tr><tr><td>고정 Top-38</td><td>12/34</td><td>29/33</td><td>2/33</td></tr><tr><td>고정 Top-39</td><td>9/34</td><td>27/33</td><td>3/33</td></tr><tr><td>고정 Top-40</td><td>11/34</td><td>29/33</td><td>2/33</td></tr></table></div><p>조기 종료 6질문 중 선택 범위에서는 오답이고 Top-40에서는 정답인 질문: 1개. 이는 조기 종료의 실패 후보이며, 근거 부족만을 원인으로 확정하지 않는다.</p><h3>판단 기록과 개선·악화 사례</h3><details><summary>Q15 · Top-40 종료 · 답변 The European Commission.</summary><p>Which entity is currently engaged with Amazon to address competition concerns, facilitating dialogue with consumer groups against Meta, deploying staff within its AI Office for future regulations, and has previously focused on illegal content and disinformation issues related to the Israel-Hamas war, as reported by TechCrunch?</p><p>정답 European Commission · Top-20 X · Top-40 The European Commission.</p><pre>{
+  &quot;query_id&quot;: 15,
+  &quot;chosen_k&quot;: 40,
+  &quot;requirements&quot;: [
+    &quot;Find the entity currently engaged with Amazon to address competition concerns.&quot;,
+    &quot;Find the entity facilitating dialogue with consumer groups against Meta.&quot;,
+    &quot;Find the entity deploying staff within its AI Office for future regulations.&quot;,
+    &quot;Find the entity previously focused on illegal content and disinformation issues related to the Israel-Hamas war as reported by TechCrunch.&quot;
+  ],
+  &quot;requirements_fallback&quot;: null,
+  &quot;visits&quot;: [
+    {
+      &quot;k&quot;: 10,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: true,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 4,
+              &quot;quote&quot;: &quot;European Union regulators have sent Amazon a formal statement of objections setting out competition concerns over its proposed acquisition of robot vacuum maker, iRobot.&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 3,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 4,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 4,
+              &quot;quote&quot;: &quot;European Union regulators have sent Amazon a formal statement of objections setting out competition concerns over its proposed acquisition of robot vacuum maker, iRobot.&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    },
+    {
+      &quot;k&quot;: 20,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: true,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 19,
+              &quot;quote&quot;: &quot;The Commission is also worried Amazon may have the incentive to foreclose iRobot’s rivals because it may be economically profitable for it to do so.&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 16,
+              &quot;quote&quot;: &quot;The EU says its concerns focus on whether the deal will give Amazon the ability and incentive to foreclose iRobot’s rivals.&quot;,
+              &quot;verbatim_valid&quot;: false
+            }
+          ],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 3,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 4,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 11,
+              &quot;quote&quot;: &quot;The digital rights nonprofit Electronic Frontier Foundation (EFF) described Meta’s actions in 2021 as “systemic censorship of Palestinian voices.”&quot;,
+              &quot;verbatim_valid&quot;: false
+            }
+          ],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    }
+  ],
+  &quot;routing_seconds&quot;: 46.67315954098012,
+  &quot;routing_model_seconds&quot;: 46.6721861239057,
+  &quot;packing_seconds&quot;: 0.000669000088237226,
+  &quot;validation_seconds&quot;: 0.00030441698618233204,
+  &quot;routing_input_tokens&quot;: 9654,
+  &quot;routing_output_tokens&quot;: 373,
+  &quot;routing_calls&quot;: 3,
+  &quot;reset_seconds&quot;: 0.006208332953974605
+}</pre></details><details><summary>Q194 · Top-40 종료 · 답변 Yes</summary><p>Does the &#x27;Fortune&#x27; article suggest a different perspective on Sam Bankman-Fried&#x27;s knowledge and intent regarding his actions compared to the &#x27;TechCrunch&#x27; article, with &#x27;Fortune&#x27; focusing on the jury&#x27;s determination of truth and contrasting stories, while &#x27;TechCrunch&#x27; alleges knowing fraud?</p><p>정답 Yes · Top-20 Unknown · Top-40 Yes</p><pre>{
+  &quot;query_id&quot;: 194,
+  &quot;chosen_k&quot;: 40,
+  &quot;requirements&quot;: [
+    &quot;Find the article that suggests a different perspective on Sam Bankman-Fried&#x27;s knowledge and intent regarding his actions.&quot;,
+    &quot;Find the article that focuses on the jury&#x27;s determination of truth.&quot;,
+    &quot;Find the article that alleges knowing fraud.&quot;
+  ],
+  &quot;requirements_fallback&quot;: null,
+  &quot;visits&quot;: [
+    {
+      &quot;k&quot;: 10,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: false,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 3,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    },
+    {
+      &quot;k&quot;: 20,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: false,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 3,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    }
+  ],
+  &quot;routing_seconds&quot;: 37.01919183402788,
+  &quot;routing_model_seconds&quot;: 37.01811137597542,
+  &quot;packing_seconds&quot;: 0.0009309580782428384,
+  &quot;validation_seconds&quot;: 0.00014949997421354055,
+  &quot;routing_input_tokens&quot;: 9947,
+  &quot;routing_output_tokens&quot;: 156,
+  &quot;routing_calls&quot;: 3,
+  &quot;reset_seconds&quot;: 0.007959707989357412
+}</pre></details><details><summary>Q91 · Top-40 종료 · 답변 No</summary><p>Does the Polygon Diablo 4 guide for Sorcerer builds in season 2 provide simplified versions of the builds in a similar manner to how the Polygon Diablo 4 guide for Barbarian builds does for the same season?</p><p>정답 Yes · Top-20 Yes · Top-40 No</p><pre>{
+  &quot;query_id&quot;: 91,
+  &quot;chosen_k&quot;: 40,
+  &quot;requirements&quot;: [
+    &quot;Find whether the Polygon Diablo 4 guide for Sorcerer builds in season 2 provides simplified versions of the builds.&quot;,
+    &quot;Find whether the Polygon Diablo 4 guide for Barbarian builds provides simplified versions of the builds for the same season.&quot;
+  ],
+  &quot;requirements_fallback&quot;: null,
+  &quot;visits&quot;: [
+    {
+      &quot;k&quot;: 10,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: false,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    },
+    {
+      &quot;k&quot;: 20,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: false,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    }
+  ],
+  &quot;routing_seconds&quot;: 35.215705960057676,
+  &quot;routing_model_seconds&quot;: 35.21475154312793,
+  &quot;packing_seconds&quot;: 0.0007852510316297412,
+  &quot;validation_seconds&quot;: 0.00016916589811444283,
+  &quot;routing_input_tokens&quot;: 9174,
+  &quot;routing_output_tokens&quot;: 129,
+  &quot;routing_calls&quot;: 3,
+  &quot;reset_seconds&quot;: 0.007352626998908818
+}</pre></details><details><summary>Q396 · Top-40 종료 · 답변 Adam Yedidia</summary><p>Who is the individual that persuaded Adam Yedidia to leave Jane Street and join both Alameda and FTX, and is also accused by the prosecution of committing fraud for personal gain, as reported by Fortune and TechCrunch?</p><p>정답 Sam Bankman-Fried · Top-20 Sam Bankman-Fried · Top-40 Adam Yedidia</p><pre>{
+  &quot;query_id&quot;: 396,
+  &quot;chosen_k&quot;: 40,
+  &quot;requirements&quot;: [
+    &quot;Find the individual who persuaded Adam Yedidia to leave Jane Street and join both Alameda and FTX.&quot;,
+    &quot;Find the individual accused by the prosecution of committing fraud for personal gain.&quot;,
+    &quot;Find the individual reported by Fortune and TechCrunch.&quot;
+  ],
+  &quot;requirements_fallback&quot;: null,
+  &quot;visits&quot;: [
+    {
+      &quot;k&quot;: 10,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: false,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 3,
+          &quot;supported&quot;: false,
+          &quot;citations&quot;: [],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    },
+    {
+      &quot;k&quot;: 20,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: false,
+      &quot;model_sufficient&quot;: true,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 16,
+              &quot;quote&quot;: &quot;Bankman-Fried directed Ellison to repay Alameda’s lenders, because he thought Alameda was good for it.&quot;,
+              &quot;verbatim_valid&quot;: false
+            }
+          ],
+          &quot;verified&quot;: false
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 20,
+              &quot;quote&quot;: &quot;That was all done by Bankman-Fried, he testified.&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        },
+        {
+          &quot;requirement_id&quot;: 3,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 16,
+              &quot;quote&quot;: &quot;Bankman-Fried directed Ellison to repay Alameda’s lenders, because he thought Alameda was good for it.&quot;,
+              &quot;verbatim_valid&quot;: false
+            },
+            {
+              &quot;document&quot;: 20,
+              &quot;quote&quot;: &quot;That was all done by Bankman-Fried, he testified.&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: false
+        }
+      ],
+      &quot;reason&quot;: &quot;missing_or_unverified_support&quot;
+    }
+  ],
+  &quot;routing_seconds&quot;: 39.92576675082091,
+  &quot;routing_model_seconds&quot;: 39.92382900090888,
+  &quot;packing_seconds&quot;: 0.0016592919128015637,
+  &quot;validation_seconds&quot;: 0.00027845799922943115,
+  &quot;routing_input_tokens&quot;: 10091,
+  &quot;routing_output_tokens&quot;: 258,
+  &quot;routing_calls&quot;: 3,
+  &quot;reset_seconds&quot;: 0.0061565840151160955
+}</pre></details><details><summary>Q2173 · Top-10 종료 · 답변 Apple</summary><p>Which company, recently discussed in articles from The Verge and TechCrunch, is involved in making deals to be the default search engine on various platforms, has showcased new hardware developments at an annual event, and is accused of anticompetitively impacting news publishers&#x27; content and revenue?</p><p>정답 Google · Top-20 Google · Top-40 Google</p><pre>{
+  &quot;query_id&quot;: 2173,
+  &quot;chosen_k&quot;: 10,
+  &quot;requirements&quot;: [
+    &quot;Find a company that is involved in making deals to be the default search engine on various platforms.&quot;,
+    &quot;Find a company that has showcased new hardware developments at an annual event.&quot;,
+    &quot;Find a company that is accused of anticompetitively impacting news publishers&#x27; content and revenue.&quot;
+  ],
+  &quot;requirements_fallback&quot;: null,
+  &quot;visits&quot;: [
+    {
+      &quot;k&quot;: 10,
+      &quot;parse_valid&quot;: true,
+      &quot;ready&quot;: true,
+      &quot;model_sufficient&quot;: true,
+      &quot;checks&quot;: [
+        {
+          &quot;requirement_id&quot;: 1,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 10,
+              &quot;quote&quot;: &quot;Certainly there wasn’t a valid alternative to Google at the time,&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        },
+        {
+          &quot;requirement_id&quot;: 2,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 10,
+              &quot;quote&quot;: &quot;“I always felt like it was in Google’s best interest, and our best interest, to get a deal done.”&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        },
+        {
+          &quot;requirement_id&quot;: 3,
+          &quot;supported&quot;: true,
+          &quot;citations&quot;: [
+            {
+              &quot;document&quot;: 10,
+              &quot;quote&quot;: &quot;“I always felt like it was in Google’s best interest, and our best interest, to get a deal done.”&quot;,
+              &quot;verbatim_valid&quot;: true
+            }
+          ],
+          &quot;verified&quot;: true
+        }
+      ],
+      &quot;reason&quot;: &quot;source_backed_stop&quot;
+    }
+  ],
+  &quot;routing_seconds&quot;: 20.026998874847777,
+  &quot;routing_model_seconds&quot;: 20.02555424987804,
+  &quot;packing_seconds&quot;: 0.001287457998842001,
+  &quot;validation_seconds&quot;: 0.00015716697089374065,
+  &quot;routing_input_tokens&quot;: 3977,
+  &quot;routing_output_tokens&quot;: 194,
+  &quot;routing_calls&quot;: 2,
+  &quot;reset_seconds&quot;: 0.005878499825485051
+}</pre></details><details><summary>고정 Top-1~40 전체 입력·근거 추세</summary><div class="scroll"><table><tr><th>k</th><th>입력 토큰</th><th>모든 근거 (%)</th><th>평균 근거 (%)</th></tr><tr><td>1</td><td>385.67</td><td>0.00</td><td>11.25</td></tr><tr><td>2</td><td>667.24</td><td>1.00</td><td>16.50</td></tr><tr><td>3</td><td>944.97</td><td>1.00</td><td>19.92</td></tr><tr><td>4</td><td>1227.87</td><td>2.00</td><td>24.17</td></tr><tr><td>5</td><td>1514.16</td><td>3.00</td><td>27.92</td></tr><tr><td>6</td><td>1803.97</td><td>4.00</td><td>29.58</td></tr><tr><td>7</td><td>2095.58</td><td>7.00</td><td>33.33</td></tr><tr><td>8</td><td>2374.46</td><td>8.00</td><td>35.67</td></tr><tr><td>9</td><td>2660.39</td><td>10.00</td><td>37.83</td></tr><tr><td>10</td><td>2941.36</td><td>10.00</td><td>39.42</td></tr><tr><td>11</td><td>3229.89</td><td>10.00</td><td>40.25</td></tr><tr><td>12</td><td>3514.15</td><td>11.00</td><td>40.75</td></tr><tr><td>13</td><td>3808.38</td><td>11.00</td><td>42.42</td></tr><tr><td>14</td><td>4093.41</td><td>11.00</td><td>43.00</td></tr><tr><td>15</td><td>4384.36</td><td>13.00</td><td>45.08</td></tr><tr><td>16</td><td>4671.90</td><td>15.00</td><td>47.17</td></tr><tr><td>17</td><td>4957.20</td><td>15.00</td><td>47.67</td></tr><tr><td>18</td><td>5244.08</td><td>15.00</td><td>48.00</td></tr><tr><td>19</td><td>5537.50</td><td>16.00</td><td>48.75</td></tr><tr><td>20</td><td>5831.52</td><td>17.00</td><td>49.25</td></tr><tr><td>21</td><td>6118.80</td><td>18.00</td><td>50.58</td></tr><tr><td>22</td><td>6400.38</td><td>21.00</td><td>51.92</td></tr><tr><td>23</td><td>6686.11</td><td>21.00</td><td>51.92</td></tr><tr><td>24</td><td>6976.05</td><td>21.00</td><td>52.50</td></tr><tr><td>25</td><td>7262.97</td><td>21.00</td><td>53.25</td></tr><tr><td>26</td><td>7544.51</td><td>24.00</td><td>55.17</td></tr><tr><td>27</td><td>7834.85</td><td>25.00</td><td>56.25</td></tr><tr><td>28</td><td>8119.16</td><td>26.00</td><td>57.08</td></tr><tr><td>29</td><td>8399.72</td><td>28.00</td><td>58.25</td></tr><tr><td>30</td><td>8683.13</td><td>28.00</td><td>58.92</td></tr><tr><td>31</td><td>8969.88</td><td>28.00</td><td>59.25</td></tr><tr><td>32</td><td>9259.66</td><td>28.00</td><td>59.75</td></tr><tr><td>33</td><td>9551.10</td><td>28.00</td><td>59.75</td></tr><tr><td>34</td><td>9843.17</td><td>28.00</td><td>60.25</td></tr><tr><td>35</td><td>10126.56</td><td>28.00</td><td>60.25</td></tr><tr><td>36</td><td>10405.70</td><td>29.00</td><td>60.75</td></tr><tr><td>37</td><td>10687.98</td><td>29.00</td><td>60.75</td></tr><tr><td>38</td><td>10976.27</td><td>31.00</td><td>61.83</td></tr><tr><td>39</td><td>11260.98</td><td>33.00</td><td>62.67</td></tr><tr><td>40</td><td>11551.97</td><td>35.00</td><td>64.00</td></tr></table></div></details><p>단일 실행·소규모 표본 결과이며, 입력 절감만으로 개선이라고 판정하지 않는다. 비슷한 입력량의 고정 방식, 누적 처리 부담, 답변 EM/F1 및 근거 보존을 함께 비교한다.</p></main></html>

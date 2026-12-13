@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "checks": [
+    "rank distances contract exactly 1/39",
+    "real query 2 cutoffs 20 and 16",
+    "all five controls in the modification results table",
+    "all three figures included",
+    "normalized mode 18 verified"
+  ],
+  "source": "existing frozen experiment results; no new selection experiment"
+}

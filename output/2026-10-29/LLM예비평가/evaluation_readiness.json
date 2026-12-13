@@ -1,0 +1,106 @@
+{
+  "scope": "Input-length readiness only; no evaluation-set answers generated",
+  "questions": 24,
+  "num_ctx": 16384,
+  "reserved_output_tokens": 64,
+  "all_fit": true,
+  "max_top40_tokens": 12690,
+  "rows": [
+    {
+      "query_id": 57,
+      "top40_llama_input_tokens": 12014
+    },
+    {
+      "query_id": 93,
+      "top40_llama_input_tokens": 11803
+    },
+    {
+      "query_id": 190,
+      "top40_llama_input_tokens": 12429
+    },
+    {
+      "query_id": 271,
+      "top40_llama_input_tokens": 12142
+    },
+    {
+      "query_id": 328,
+      "top40_llama_input_tokens": 10850
+    },
+    {
+      "query_id": 582,
+      "top40_llama_input_tokens": 11201
+    },
+    {
+      "query_id": 606,
+      "top40_llama_input_tokens": 11815
+    },
+    {
+      "query_id": 670,
+      "top40_llama_input_tokens": 11253
+    },
+    {
+      "query_id": 735,
+      "top40_llama_input_tokens": 12258
+    },
+    {
+      "query_id": 861,
+      "top40_llama_input_tokens": 12690
+    },
+    {
+      "query_id": 952,
+      "top40_llama_input_tokens": 12254
+    },
+    {
+      "query_id": 1087,
+      "top40_llama_input_tokens": 11009
+    },
+    {
+      "query_id": 1178,
+      "top40_llama_input_tokens": 11960
+    },
+    {
+      "query_id": 1343,
+      "top40_llama_input_tokens": 11370
+    },
+    {
+      "query_id": 1461,
+      "top40_llama_input_tokens": 11347
+    },
+    {
+      "query_id": 1516,
+      "top40_llama_input_tokens": 11596
+    },
+    {
+      "query_id": 1522,
+      "top40_llama_input_tokens": 11404
+    },
+    {
+      "query_id": 1598,
+      "top40_llama_input_tokens": 11405
+    },
+    {
+      "query_id": 1646,
+      "top40_llama_input_tokens": 11529
+    },
+    {
+      "query_id": 1722,
+      "top40_llama_input_tokens": 12365
+    },
+    {
+      "query_id": 1901,
+      "top40_llama_input_tokens": 11468
+    },
+    {
+      "query_id": 2451,
+      "top40_llama_input_tokens": 11460
+    },
+    {
+      "query_id": 2488,
+      "top40_llama_input_tokens": 11556
+    },
+    {
+      "query_id": 2537,
+      "top40_llama_input_tokens": 11628
+    }
+  ]
+}

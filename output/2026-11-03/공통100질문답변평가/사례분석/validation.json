@@ -1,0 +1,64 @@
+{
+  "cases": [
+    836,
+    1961,
+    557
+  ],
+  "comparison_counts": {
+    "recomp_dedup5746_vs_top20": {
+      "a_only": [
+        303,
+        328,
+        418,
+        468,
+        773,
+        836,
+        1093,
+        1516,
+        2013,
+        2411
+      ],
+      "b_only": [
+        557,
+        582,
+        1009,
+        1740,
+        1961
+      ],
+      "both_correct": 32,
+      "both_incorrect": 53
+    },
+    "top20_vs_top40": {
+      "a_only": [
+        182,
+        557,
+        582,
+        670,
+        703,
+        1740,
+        2212
+      ],
+      "b_only": [
+        136,
+        282,
+        303,
+        468,
+        1628,
+        2020
+      ],
+      "both_correct": 30,
+      "both_incorrect": 57
+    }
+  },
+  "prompt_hashes_verified": true,
+  "excerpts_verified_in_selected_input": true,
+  "all_case_outputs_untruncated": true,
+  "fresh_model_calls": 0,
+  "source_sha256": {
+    "experiments/answer_eval100_20261103/results/logical_results.jsonl": "4774eb25ffc569d6d6563e6452800f2f63749655040b1a740d794988a64feb61",
+    "experiments/answer_eval100_20261103/results/requests.jsonl": "530b856ead885f37e669b8eeae98acb322374ae6633d276615fd303d81c51ff2",
+    "experiments/car/results/multihop_top40/retrievals.jsonl": "95f350d1c8615215d19d4dc124ac2245d15c7074f9b98d961cd6ef019cf1bc6c",
+    "experiments/recomp/cache/sentences.jsonl": "2bf4991f6727dad6e0946229f9b3076c6b13025b5cf684b40151f67f535463bb",
+    "experiments/answer_case_audit_20261108/cases.json": "b53845e628709f0b6275494dfacdbb101a61999b2539d4373bc62e8f5686de01"
+  }
+}

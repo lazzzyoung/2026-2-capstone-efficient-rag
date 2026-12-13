@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-15",
+  "status": "reproduction_deferred",
+  "paper": "https://arxiv.org/abs/2508.09497",
+  "author_homepage": "https://dw2283.github.io/wangding.github.io/",
+  "candidate_model": "https://huggingface.co/mellomeng/DPS",
+  "candidate_revision": "b0945c47ba8afe5829725a3ebda34d1c342c366b",
+  "found": "LoRA adapter metadata for Qwen2.5-7B-Instruct; public account name matches first author name",
+  "unverified": [
+    "Author-endorsed repository and complete inference pipeline",
+    "Whether this adapter is the final paper checkpoint",
+    "Full training-data recipe alignment and exact evaluation prompt"
+  ],
+  "execution": "not run",
+  "benchmark_metrics": null
+}

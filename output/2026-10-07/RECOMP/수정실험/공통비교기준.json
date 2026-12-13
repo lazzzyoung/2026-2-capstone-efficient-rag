@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-07",
+  "status": "Exploratory reanalysis of existing inspected results, plus common timing benchmark; not preregistration of unseen outcomes",
+  "scope": "Apply user's common quality-cost tradeoff framework to all six methods; no answer generation until six method cycles complete",
+  "queries": 2189,
+  "candidates": 40,
+  "mandatory_fixed_k": [40,20,10,5],
+  "mean_count_reference": "round mean selected chunks to nearest integer, .5 up, clipped 1..40. Also retain floor/ceil as descriptive references. Mean is observed on existing evaluation; not an out-of-sample tuned parameter.",
+  "token_reference": "Report adjacent measured fixed-k points bracketing actual mean prompt tokens. Interpolated curve is descriptive only, not an executed method.",
+  "quality": ["all specified gold evidence retained", "mean per-question fact recall", "fraction of the 869 Top40-success queries retained"],
+  "cost": ["same-format prompt tokens", "mean and p95 selector latency", "offline preparation separately"],
+  "comparison": ["absolute metrics", "token saving and quality loss vs Top40", "quality delta and token delta vs matched fixed-k", "paired question-bootstrap 95% interval", "fixed-k curve and adjacent marginal tradeoffs"],
+  "decision": "Do not declare failure solely for lower quality than Top40. Report cost saved and evidence lost. Prefer a method only when its measured cost-quality tradeoff beats alternatives at the required quality/budget; no universal weighting without user requirements. Mark unclear advantages as unconfirmed. Report scenarios preserving 50/60/80/90% of Top40-success queries; these are illustrative acceptance thresholds, not official project requirements. Judge time separately until end-to-end generation measured.",
+  "timing": {"questions":32,"seed":20261007,"repeats":3,"aggregate":"per-question median then mean/p95 across sample","threads":1,"fixed_k_inner_repeats":1000,"includes":"selection from already ranked candidates; no retrieval, prompt serialization, tokenization or generation","order":"rotate methods across queries","check":"selected cutoffs equal existing records"},
+  "compression_methods": "Sentence counts must not be equated with chunk counts. Still show fixed document 40/20/10/5, matched source-chunk count as unit-qualified diagnostic, and prioritize actual prompt-token matched fixed document baselines; report sentence-count controls within RECOMP.",
+  "adaptive_rag": "Do not force a fixed candidate-pool fiction: include matched-budget fixed retrieval/route controls and count all retrieval/LLM calls; path selection can require LLM calls, requiring explicit phase scoping.",
+  "limitations": "Evidence retention is not answer correctness. More fixed prefix documents monotonically preserve known evidence but do not guarantee higher answer accuracy. Bootstrap assumes independent question sampling and does not remove topic dependence or data reuse. Token counts are estimates, not API bills. Pareto curves cannot alone define acceptable application quality."
+}

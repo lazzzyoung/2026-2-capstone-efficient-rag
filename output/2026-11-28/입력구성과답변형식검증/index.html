@@ -1,0 +1,943 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>입력 구성과 답변 형식 검증</title><style>body{margin:0;background:#172227;color:#edf4f5;font:16px/1.7 system-ui}main{max-width:1220px;margin:auto;padding:36px 24px}h1,h2{line-height:1.4}h2{border-top:1px solid #40545b;margin-top:42px;padding-top:26px}th,b,a{color:#60d9c2}table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:12px;border-bottom:1px solid #40545b;white-space:nowrap}.scroll{overflow:auto}details{background:#22353d;margin:12px 0;padding:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere}img{max-width:100%}.note{border-left:4px solid #ffad76;padding:12px 18px;background:#22353d}small{color:#b4c6cc}</style></head><body><main><small>연구 진행 보고</small><h1>문서의 양을 늘리지 않고 답변 정확도를 높일 수 있는가?</h1><p>진행 상태: complete / 집계 시각: 2026-12-01T23:17:32.920176+09:00</p><p class="note">과거 30질문에서 직접 답변은 13개, 답변과 근거 번호를 함께 출력한 방식은 23개를 맞혔다. 여러 조건이 동시에 바뀐 탐색 결과이므로 개선 원인과 별도 질문에서의 재현 여부를 확인한다.</p><h2>실험 가설과 비교 방법</h2><div class="scroll"><table><thead><tr><th>비교</th><th>변경하는 내용</th><th>확인할 가설</th></tr></thead><tbody><tr><td>출력 한도</td><td>같은 입력과 지시에서 64 → 640 토큰</td><td>기존 출력 잘림이 차이를 만들었는가</td></tr><tr><td>문장 번호</td><td>원문을 유지하고 번호만 추가</td><td>문장 경계 표시가 답변에 영향을 주는가</td></tr><tr><td>JSON 형식</td><td>짧은 답을 answer 필드로 제한</td><td>형식 준수만으로 EM이 달라지는가</td></tr><tr><td>질문 조건 지시</td><td>답해야 할 대상과 관계를 명시</td><td>질문 해석 오류를 줄일 수 있는가</td></tr><tr><td>기사 정보</td><td>원자료의 출처와 발행 시각 제공</td><td>매체와 시점 혼동을 줄일 수 있는가</td></tr><tr><td>키워드 결합</td><td>Top-40 내부에서 BM25 순위와 기존 순위 결합 후 10개 선택</td><td>질문의 고유명사와 조건에 맞는 자료를 찾는가</td></tr><tr><td>근거 먼저 출력</td><td>같은 한 호출에서 근거, 누락, 답변 순서</td><td>최종 답변 전에 사실을 확인하면 달라지는가</td></tr></tbody></table></div><p>기존 30질문은 개발 전용이다. 단순 변경군과 신규 후보군에서 EM, F1, 출력 토큰 순으로 각 하나를 고른다. 선택은 평가 전에 고정한다. 기존 근거 번호 방식은 성적과 무관하게 유지한다. 이전 평가 564질문과 ID가 겹치지 않는 새 200질문을 두 블록으로 평가하며, 첫 100질문의 결과로 설정을 바꾸지 않는다.</p><p>동일 Llama3.2 3B Q4_K_M과 고정 검색 Top-40을 사용한다. 정답과 지정 근거는 입력 구성이나 문서 선택에 사용하지 않는다. 신규 규칙은 자체 구현이며 ALCE나 Contextual Retrieval 전체 시스템의 재현이 아니다. 기사 메타데이터는 원래 corpus.json에서 가져오고, 발행 시각을 사건 발생 시각과 구분한다. 키워드 재정렬은 새로운 검색을 수행하지 않는다.</p><p>모든 후보는 한 번의 LLM 호출을 사용한다. BM25 색인 구성은 오프라인 시작 비용으로 별도 기록하며, 질의별 재정렬 비용은 전처리에 포함한다. 고정 Top-5, 10, 20, 40 및 실제 평균 입력 토큰을 양쪽에서 감싸는 고정 k를 비교한다. 문장 번호와 JSON의 비용도 실제 토큰에 포함한다.</p><h2>개발 30질문: 변경 요소 분리</h2><p>모든 비교 방식이 완료된 공통 30질문. 계획된 표본의 집계.</p><div class="scroll"><table><thead><tr><th>방법</th><th>정답 수 / 질문 수</th><th>EM (%)</th><th>F1 (%)</th><th>입력 토큰</th><th>출력 토큰</th><th>평균 / p95 초</th></tr></thead><tbody><tr><td>고정 Top-10</td><td>13/30</td><td>43.33</td><td>43.33</td><td>2,915.8</td><td>3.3</td><td>12.60 / 13.93</td></tr><tr><td>Top-10, 출력 한도만 640</td><td>13/30</td><td>43.33</td><td>43.33</td><td>2,915.8</td><td>3.3</td><td>12.60 / 14.79</td></tr><tr><td>문장 번호만 추가</td><td>15/30</td><td>50.00</td><td>50.00</td><td>3,479.4</td><td>4.6</td><td>14.77 / 16.37</td></tr><tr><td>답만 JSON으로 출력</td><td>9/30</td><td>30.00</td><td>30.00</td><td>2,928.8</td><td>7.6</td><td>12.40 / 14.39</td></tr><tr><td>문장 번호와 JSON</td><td>12/30</td><td>40.00</td><td>40.00</td><td>3,492.4</td><td>7.8</td><td>14.52 / 16.35</td></tr><tr><td>질문 조건 지시와 JSON</td><td>20/30</td><td>66.67</td><td>66.67</td><td>2,982.8</td><td>6.5</td><td>12.39 / 14.39</td></tr><tr><td>답변 후 근거 번호</td><td>23/30</td><td>76.67</td><td>76.67</td><td>3,735.4</td><td>128.9</td><td>21.38 / 26.60</td></tr><tr><td>근거 번호와 기사 정보</td><td>22/30</td><td>73.33</td><td>73.33</td><td>4,036.2</td><td>141.3</td><td>23.82 / 28.07</td></tr><tr><td>키워드 결합 재정렬</td><td>21/30</td><td>70.00</td><td>70.00</td><td>3,839.6</td><td>134.9</td><td>22.09 / 26.17</td></tr><tr><td>근거 정리 후 답변</td><td>20/30</td><td>66.67</td><td>66.67</td><td>3,746.4</td><td>145.7</td><td>22.22 / 25.40</td></tr></tbody></table></div><p>시간 비교 제외 질문: []. 답변 평가는 제외하지 않는다. 시간은 선택, 입력 구성, 출력 해석, 모델 로딩과 생성 요청을 포함한다. 최초 검색과 기존 문장 분할은 측정하지 않았다.</p><div class="scroll"><table><thead><tr><th>방법</th><th>모든 근거 보존 (%)</th><th>평균 근거 보존 (%)</th><th>전처리 평균 / p95 초</th><th>선택 평균 / p95 초</th><th>잘린 출력 또는 형식 실패</th></tr></thead><tbody><tr><td>고정 Top-10</td><td>16.67</td><td>42.78</td><td>0.00011 / 0.00030</td><td>0.000033 / 0.000097</td><td>0</td></tr><tr><td>Top-10, 출력 한도만 640</td><td>16.67</td><td>42.78</td><td>0.00013 / 0.00035</td><td>0.000035 / 0.000110</td><td>0</td></tr><tr><td>문장 번호만 추가</td><td>16.67</td><td>42.78</td><td>0.00132 / 0.00226</td><td>0.000044 / 0.000097</td><td>1</td></tr><tr><td>답만 JSON으로 출력</td><td>16.67</td><td>42.78</td><td>0.00018 / 0.00048</td><td>0.000043 / 0.000116</td><td>0</td></tr><tr><td>문장 번호와 JSON</td><td>16.67</td><td>42.78</td><td>0.00113 / 0.00199</td><td>0.000032 / 0.000093</td><td>0</td></tr><tr><td>질문 조건 지시와 JSON</td><td>16.67</td><td>42.78</td><td>0.00012 / 0.00027</td><td>0.000027 / 0.000065</td><td>0</td></tr><tr><td>답변 후 근거 번호</td><td>16.67</td><td>42.78</td><td>0.00165 / 0.00376</td><td>0.000059 / 0.000144</td><td>0</td></tr><tr><td>근거 번호와 기사 정보</td><td>16.67</td><td>42.78</td><td>0.00120 / 0.00218</td><td>0.000030 / 0.000079</td><td>0</td></tr><tr><td>키워드 결합 재정렬</td><td>23.33</td><td>47.78</td><td>0.00312 / 0.00710</td><td>0.001548 / 0.003780</td><td>0</td></tr><tr><td>근거 정리 후 답변</td><td>16.67</td><td>42.78</td><td>0.00121 / 0.00222</td><td>0.000032 / 0.000110</td><td>0</td></tr></tbody></table></div><div class="scroll"><table><thead><tr><th>방법</th><th>비교 질문</th><th>추론 질문</th><th>시간 질문</th></tr></thead><tbody><tr><td>고정 Top-10</td><td>4/10</td><td>8/10</td><td>1/10</td></tr><tr><td>Top-10, 출력 한도만 640</td><td>4/10</td><td>8/10</td><td>1/10</td></tr><tr><td>문장 번호만 추가</td><td>5/10</td><td>9/10</td><td>1/10</td></tr><tr><td>답만 JSON으로 출력</td><td>0/10</td><td>9/10</td><td>0/10</td></tr><tr><td>문장 번호와 JSON</td><td>1/10</td><td>10/10</td><td>1/10</td></tr><tr><td>질문 조건 지시와 JSON</td><td>7/10</td><td>9/10</td><td>4/10</td></tr><tr><td>답변 후 근거 번호</td><td>8/10</td><td>10/10</td><td>5/10</td></tr><tr><td>근거 번호와 기사 정보</td><td>7/10</td><td>10/10</td><td>5/10</td></tr><tr><td>키워드 결합 재정렬</td><td>8/10</td><td>9/10</td><td>4/10</td></tr><tr><td>근거 정리 후 답변</td><td>6/10</td><td>10/10</td><td>4/10</td></tr></tbody></table></div><img src="development.png" alt="정답률과 전체 처리 시간 비교"><div class="scroll"><table><thead><tr><th>비교</th><th>EM 차이 (%p)</th><th>대응 95% 구간</th><th>개선 / 악화 질문</th><th>McNemar p / Holm p</th></tr></thead><tbody><tr><td>numbered10 / top10</td><td>6.67</td><td>+0.00 ~ +16.67</td><td>2 / 0</td><td>0.5000 / 1.0000</td></tr><tr><td>json10 / top10</td><td>-13.33</td><td>-26.67 ~ +0.00</td><td>1 / 5</td><td>0.2188 / 1.0000</td></tr><tr><td>numbered_json10 / json10</td><td>10.00</td><td>+0.00 ~ +23.33</td><td>3 / 0</td><td>0.2500 / 1.0000</td></tr><tr><td>long_limit10 / top10</td><td>0.00</td><td>+0.00 ~ +0.00</td><td>0 / 0</td><td>1.0000 / 1.0000</td></tr><tr><td>task_json10 / json10</td><td>36.67</td><td>+20.00 ~ +53.33</td><td>12 / 1</td><td>0.0034 / 0.0273</td></tr><tr><td>citation10 / numbered_json10</td><td>36.67</td><td>+23.33 ~ +50.00</td><td>11 / 0</td><td>0.0010 / 0.0088</td></tr><tr><td>citation_meta10 / citation10</td><td>-3.33</td><td>-13.33 ~ +6.67</td><td>1 / 2</td><td>1.0000 / 1.0000</td></tr><tr><td>citation_rrf10 / citation10</td><td>-6.67</td><td>-23.33 ~ +13.33</td><td>3 / 5</td><td>0.7266 / 1.0000</td></tr><tr><td>facts_first10 / citation10</td><td>-10.00</td><td>-23.33 ~ +3.33</td><td>1 / 4</td><td>0.3750 / 1.0000</td></tr></tbody></table></div><p>질문 유형별 대응 bootstrap 4,000회. 개발 표본의 검정은 탐색용이며 최종 효과를 입증하지 않는다. 최종 200질문의 세 가지 사전 지정 비교에는 Holm 보정을 적용한다. 같은 기사나 주제를 공유하는 질문의 의존성은 반영하지 못한다.</p><details><summary>Q581: 고정 Top-10 → 문장 번호만 추가 (개선)</summary><p>Which company, covered by both Engadget and Polygon, is set to release an updated version of their hardware with numerous improvements and immediate availability starting November 16th?</p><p>정답: Valve<br>기존 답변: Steam Deck OLED<br>비교 답변: Valve</p></details><details><summary>Q2231: 고정 Top-10 → 문장 번호만 추가 (개선)</summary><p>Does the TechCrunch article claim that Google&#x27;s release of the Gemini Pro model was incomplete compared to the full Gemini Ultra model, while the same TechCrunch article accuses Google of anticompetitive behavior towards news publishers, and does The Verge article also discuss Google&#x27;s dominance but in the context of there being no valid alternative search engine according to Eddy Cue?</p><p>정답: Yes<br>기존 답변: Gemini Pro<br>비교 답변: Yes</p></details><details><summary>Q2307: 고정 Top-10 → 답만 JSON으로 출력 (개선)</summary><p>Who is the individual associated with FTX and Alameda Research that allegedly used customer funds to secure personal gains and simultaneously expressed to Paradigm a desire to establish an expert board for FTX while admitting challenges in managing the rapid expansion of both companies, as reported by Cnbc | World Business News Leader, The Verge, and TechCrunch?</p><p>정답: Sam Bankman-Fried<br>기존 답변: Matt Huang<br>비교 답변: Sam Bankman-Fried</p></details><details><summary>Q46: 고정 Top-10 → 답만 JSON으로 출력 (악화)</summary><p>Does the article from The Verge suggest that Google&#x27;s influence on the internet&#x27;s appearance is a different aspect of its impact compared to the financial influence on platforms described in the TechCrunch article about Google&#x27;s spending, and is the anticompetitive behavior towards news publishers mentioned in another TechCrunch article a separate issue from these influences?</p><p>정답: Yes<br>기존 답변: Yes<br>비교 답변: unknown</p></details><details><summary>Q1482: 고정 Top-10 → 답만 JSON으로 출력 (악화)</summary><p>Does &#x27;The Independent - Life and Style&#x27; article suggest that Britney Spears&#x27; memoir &quot;The Woman in Me&quot; will cover different aspects of her life compared to the control over her career discussed in relation to her parents in &#x27;The Guardian&#x27; article?</p><p>정답: Yes<br>기존 답변: Yes<br>비교 답변: unknown</p></details><details><summary>Q1857: 고정 Top-10 → 답만 JSON으로 출력 (악화)</summary><p>Does the Polygon article on &#x27;Spider-Man: Across the Spider-Verse&#x27; suggest the presence of a multiverse of Spider-themed characters, as does the Polygon article on &#x27;Spider-Man 2 (game)&#x27; imply the inclusion of multiple Spider-Men stories?</p><p>정답: Yes<br>기존 답변: Yes<br>비교 답변: true</p></details><details><summary>Q46: 답만 JSON으로 출력 → 문장 번호와 JSON (개선)</summary><p>Does the article from The Verge suggest that Google&#x27;s influence on the internet&#x27;s appearance is a different aspect of its impact compared to the financial influence on platforms described in the TechCrunch article about Google&#x27;s spending, and is the anticompetitive behavior towards news publishers mentioned in another TechCrunch article a separate issue from these influences?</p><p>정답: Yes<br>기존 답변: unknown<br>비교 답변: yes</p></details><details><summary>Q581: 답만 JSON으로 출력 → 문장 번호와 JSON (개선)</summary><p>Which company, covered by both Engadget and Polygon, is set to release an updated version of their hardware with numerous improvements and immediate availability starting November 16th?</p><p>정답: Valve<br>기존 답변: Steam Deck OLED<br>비교 답변: Valve</p></details><details><summary>Q2226: 답만 JSON으로 출력 → 문장 번호와 JSON (개선)</summary><p>Between the report from CBSSports.com published on October 12, 2023, regarding Taylor Swift and Travis Kelce&#x27;s rumored romance, and the report from The Independent - Life and Style published on December 6, 2023, about Taylor Swift&#x27;s relationship status with Travis Kelce, was there a change in the reporting of their relationship status?</p><p>정답: Yes<br>기존 답변: unknown<br>비교 답변: Yes</p></details><details><summary>Q46: 답만 JSON으로 출력 → 질문 조건 지시와 JSON (개선)</summary><p>Does the article from The Verge suggest that Google&#x27;s influence on the internet&#x27;s appearance is a different aspect of its impact compared to the financial influence on platforms described in the TechCrunch article about Google&#x27;s spending, and is the anticompetitive behavior towards news publishers mentioned in another TechCrunch article a separate issue from these influences?</p><p>정답: Yes<br>기존 답변: unknown<br>비교 답변: Yes</p></details><details><summary>Q581: 답만 JSON으로 출력 → 질문 조건 지시와 JSON (개선)</summary><p>Which company, covered by both Engadget and Polygon, is set to release an updated version of their hardware with numerous improvements and immediate availability starting November 16th?</p><p>정답: Valve<br>기존 답변: Steam Deck OLED<br>비교 답변: Valve</p></details><details><summary>Q1482: 답만 JSON으로 출력 → 질문 조건 지시와 JSON (개선)</summary><p>Does &#x27;The Independent - Life and Style&#x27; article suggest that Britney Spears&#x27; memoir &quot;The Woman in Me&quot; will cover different aspects of her life compared to the control over her career discussed in relation to her parents in &#x27;The Guardian&#x27; article?</p><p>정답: Yes<br>기존 답변: unknown<br>비교 답변: Yes</p></details><details><summary>Q2307: 답만 JSON으로 출력 → 질문 조건 지시와 JSON (악화)</summary><p>Who is the individual associated with FTX and Alameda Research that allegedly used customer funds to secure personal gains and simultaneously expressed to Paradigm a desire to establish an expert board for FTX while admitting challenges in managing the rapid expansion of both companies, as reported by Cnbc | World Business News Leader, The Verge, and TechCrunch?</p><p>정답: Sam Bankman-Fried<br>기존 답변: Sam Bankman-Fried<br>비교 답변: Matt Huang</p></details><details><summary>Q1204: 문장 번호와 JSON → 답변 후 근거 번호 (개선)</summary><p>Does the TechCrunch article suggest that Sam Bankman-Fried&#x27;s use of wealth was primarily for personal gain, while The Verge article focuses on the ethicality of his financial practices, and does the second TechCrunch article imply that his actions were driven by fraudulent intentions?</p><p>정답: no<br>기존 답변: unknown<br>비교 답변: No</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The first TechCrunch article suggests that Sam Bankman-Fried&#x27;s use of wealth was primarily for personal gain, while The Verge article focuses on the ethicality of his financial practices&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D1S1&quot;,
+        &quot;text&quot;: &quot;The former CEO of FTX oversaw a supposedly thriving crypto exchange, jetted between international locales, and hobnobbed with celebrities like Tom Brady and Larry David. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D3S9&quot;,
+        &quot;text&quot;: &quot;Alameda was not subterranean or shady. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S6&quot;,
+        &quot;text&quot;: &quot;“In the end, Sam started and built two billion-dollar businesses,” he concluded. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The second TechCrunch article implies that his actions were driven by fraudulent intentions&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D7S7&quot;,
+        &quot;text&quot;: &quot;And it was all vastly outweighed by his investments — the places where he could prove he was very smart by investing in the right companies early.\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1482: 문장 번호와 JSON → 답변 후 근거 번호 (개선)</summary><p>Does &#x27;The Independent - Life and Style&#x27; article suggest that Britney Spears&#x27; memoir &quot;The Woman in Me&quot; will cover different aspects of her life compared to the control over her career discussed in relation to her parents in &#x27;The Guardian&#x27; article?</p><p>정답: Yes<br>기존 답변: unknown<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The article mentions that The Woman in Me is being released a week before Halloween, and that it is a horror story about Britney&#x27;s life under the conservatorship.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D5S8&quot;,
+        &quot;text&quot;: &quot;No matter how much we already know about the 13 years that Britney lived under a conservatorship, her recounting of its imposition, life under it and her inability to escape it is nothing short of a horror story. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D6S8&quot;,
+        &quot;text&quot;: &quot;Her father won’t let her remove her IUD to start a family with her new boyfriend, later husband, Sam Ashgari (they have divorced since Britney completed the memoir). &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The article mentions that Britney&#x27;s life under the conservatorship is a horror story, and that she was not allowed to be a real child or a real adult.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S3&quot;,
+        &quot;text&quot;: &quot;“The insanity of this system kept me from finding basic companionship, having a fun night out or making new friends – let alone falling in love,” Britney writes. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S3&quot;,
+        &quot;text&quot;: &quot;Her 2001 single I’m Not a Girl, Not Yet a Woman may be her most prescient recording; she is painfully conscious of this divide. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The article mentions that Britney&#x27;s memoir will cover her relationship with her second husband, Kevin Federline, and that fans are anticipating new details about their co-parenting struggles.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D8S6&quot;,
+        &quot;text&quot;: &quot;Ahead of the release of the pop star’s memoir, The Woman in Me, which is due for release on 24 October, fans are anticipating Spears will share new details about her relationship with her second husband, Federline.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D8S7&quot;,
+        &quot;text&quot;: &quot;Spears has previously been open about her co-parenting struggles with Federline. &quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1668: 문장 번호와 JSON → 답변 후 근거 번호 (개선)</summary><p>Between the TechCrunch report on Sam Bankman-Fried&#x27;s trial published on October 1, 2023, and the TechCrunch report on the allegations against Sam Bankman-Fried published on October 7, 2023, was there consistency in the portrayal of the accusations against Sam Bankman-Fried?</p><p>정답: Yes<br>기존 답변: unknown<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The TechCrunch report on Sam Bankman-Fried&#x27;s trial published on October 1, 2023, portrayed the accusations against Sam Bankman-Fried as including wire fraud, securities fraud, and money laundering.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S4&quot;,
+        &quot;text&quot;: &quot;There’s an answer for this: the prosecution has put together a strong, comprehensive indictment of Bankman-Fried’s behavior at FTX and Alameda. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D10S7&quot;,
+        &quot;text&quot;: &quot;Bankman-Fried faces seven federal charges, including wire fraud, securities fraud and money laundering, that could put him in prison for the rest of his life. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The TechCrunch report on the allegations against Sam Bankman-Fried published on October 7, 2023, also portrayed the accusations against Sam Bankman-Fried as including wire fraud, securities fraud, and money laundering.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D8S7&quot;,
+        &quot;text&quot;: &quot;“You can imagine some of these founders, CEOs, people of that echelon talk to each other somewhat informally about what’s going on,” she says. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;Both reports portrayed the accusations against Sam Bankman-Fried as including wire fraud, securities fraud, and money laundering.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S4&quot;,
+        &quot;text&quot;: &quot;There’s an answer for this: the prosecution has put together a strong, comprehensive indictment of Bankman-Fried’s behavior at FTX and Alameda. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D8S7&quot;,
+        &quot;text&quot;: &quot;“You can imagine some of these founders, CEOs, people of that echelon talk to each other somewhat informally about what’s going on,” she says. &quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1891: 답변 후 근거 번호 → 근거 번호와 기사 정보 (개선)</summary><p>Has the focus on the impact of sleep on the immune system decreased in the reports from &#x27;The Independent - Life and Style&#x27; after the article discussing the lives of insomniacs published on October 1, 2023, compared to the article about the clock change published on October 24, 2023?</p><p>정답: no<br>기존 답변: Unknown<br>비교 답변: No</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The focus on the impact of sleep on the immune system has not decreased in the reports from &#x27;The Independent - Life and Style&#x27; after the article discussing the lives of insomniacs published on October 1, 2023, compared to the article about the clock change published on October 24, 2023.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D1S6&quot;,
+        &quot;text&quot;: &quot;Getting a good night’s sleep during the winter months is essential in protecting us against the seasonal increase in colds and flu. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D2S2&quot;,
+        &quot;text&quot;: &quot;Conversely, the switch from winter to summer time was found to have no effect.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S3&quot;,
+        &quot;text&quot;: &quot;“At this point, you’re no longer worried about the traumatic incident; you’re now worried about not being able to sleep.” &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The focus on the impact of sleep on the immune system has not decreased in the reports from &#x27;The Independent - Life and Style&#x27; after the article discussing the lives of insomniacs published on October 1, 2023, compared to the article about the clock change published on October 24, 2023.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D3S5&quot;,
+        &quot;text&quot;: &quot;Fewer depressive episodes\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S3&quot;,
+        &quot;text&quot;: &quot;“At this point, you’re no longer worried about the traumatic incident; you’re now worried about not being able to sleep.” &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D6S9&quot;,
+        &quot;text&quot;: &quot;The symptoms of insomnia can last a long time; a longitudinal study conducted in the UK found that 69 per cent of respondents affected by the sleep disorder at the start of the study still had insomnia 12 months later.\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1204: 답변 후 근거 번호 → 근거 번호와 기사 정보 (악화)</summary><p>Does the TechCrunch article suggest that Sam Bankman-Fried&#x27;s use of wealth was primarily for personal gain, while The Verge article focuses on the ethicality of his financial practices, and does the second TechCrunch article imply that his actions were driven by fraudulent intentions?</p><p>정답: no<br>기존 답변: No<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The Verge article suggests that Sam Bankman-Fried&#x27;s use of wealth was primarily for personal gain&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S1&quot;,
+        &quot;text&quot;: &quot;ties with Alameda yet publicly holding it at arm’s length. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D6S2&quot;,
+        &quot;text&quot;: &quot;On January 14th, 2022, Bankman-Fried tweeted, “We’re launching a $2b venture fund: FTX Ventures!” &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D6S3&quot;,
+        &quot;text&quot;: &quot;Those funds came from Alameda, Ellison testified. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The Verge article focuses on the ethicality of his financial practices&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S4&quot;,
+        &quot;text&quot;: &quot;But Bankman-Fried didn’t want to go public with the source of the funds. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D6S5&quot;,
+        &quot;text&quot;: &quot;He said he thought Alameda’s brand was less good, and he didn’t want his name associated with it. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D6S6&quot;,
+        &quot;text&quot;: &quot;Alameda also bought Robinhood shares for Bankman-Fried, who moved them to a vehicle called “Emergent Fidelity Technologies” to avoid association with Alameda.\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The second TechCrunch article implies that his actions were driven by fraudulent intentions&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D10S5&quot;,
+        &quot;text&quot;: &quot;She listed off the crimes she’d already pleaded guilty to and added that Bankman-Fried “directed me to commit these crimes,” Ellison said. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D10S6&quot;,
+        &quot;text&quot;: &quot;(Fraud, conspiracy to commit fraud, and money laundering, in case you were wondering.) “We ultimately took about $14 billion, some of which we were not able to pay back.” &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D10S7&quot;,
+        &quot;text&quot;: &quot;She tilted her head down to answer the questions, then lifted her head when she’d finished her answer.\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1780: 답변 후 근거 번호 → 근거 번호와 기사 정보 (악화)</summary><p>Has the Sporting News&#x27; approach to reporting on opportunities for bettors before the Chiefs-Jets Week 4 game on September 28, 2023, remained consistent with their coverage of bonus offers for bettors before the NFL Monday Night Football Eagles vs. Seahawks game?</p><p>정답: Yes<br>기존 답변: Yes<br>비교 답변: No</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The Sporting News&#x27; approach to reporting on opportunities for bettors before the Chiefs-Jets Week 4 game on September 28, 2023, has not been mentioned in the provided documents.&quot;,
+    &quot;sentences&quot;: []
+  },
+  {
+    &quot;condition&quot;: &quot;The provided documents do not mention the Sporting News&#x27; approach to reporting on opportunities for bettors before the Chiefs-Jets Week 4 game on September 28, 2023.&quot;,
+    &quot;sentences&quot;: []
+  },
+  {
+    &quot;condition&quot;: &quot;The Sporting News&#x27; coverage of bonus offers for bettors before the NFL Monday Night Football Eagles vs. Seahawks game has not been compared to their coverage of the Chiefs-Jets Week 4 game.&quot;,
+    &quot;sentences&quot;: []
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q72: 답변 후 근거 번호 → 키워드 결합 재정렬 (개선)</summary><p>Did the Yardbarker article describe Alex Verdugo&#x27;s offensive performance as league-average, while the Sporting News article reported the San Francisco 49ers&#x27; offensive performance as strong, despite Christian McCaffrey not scoring?</p><p>정답: Yes<br>기존 답변: No<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The Yardbarker article described Alex Verdugo&#x27;s offensive performance as league-average, while the Sporting News article reported the San Francisco 49ers&#x27; offensive performance as strong, despite Christian McCaffrey not scoring.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S1&quot;,
+        &quot;text&quot;: &quot;yards and his only run for more than 10 yards came with a holding penalty.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S5&quot;,
+        &quot;text&quot;: &quot;FGA Dist Rookies Veterans &lt;33 Yds 97% [31-32] 94% [330-351] 34-44 Yds 75% [21-28] 82% [230-279] 45-50 Yds 78% [7-9] 73% [121-165] 51-55 Yds 100% [8-8] 59% [33-56] 56+ Yds 0% [0-1] 55% [6-11] Totals 86% [67-78] 84% [720-862]\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The Sporting News article reported the San Francisco 49ers&#x27; offensive performance as strong, despite Christian McCaffrey not scoring.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D4S5&quot;,
+        &quot;text&quot;: &quot;FGA Dist Rookies Veterans &lt;33 Yds 97% [31-32] 94% [330-351] 34-44 Yds 75% [21-28] 82% [230-279] 45-50 Yds 78% [7-9] 73% [121-165] 51-55 Yds 100% [8-8] 59% [33-56] 56+ Yds 0% [0-1] 55% [6-11] Totals 86% [67-78] 84% [720-862]\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D6S4&quot;,
+        &quot;text&quot;: &quot;HERE COME THE 49ERS: On the year they&#x27;ve held enemy running backs to 3.7 yards per carry with an explosive run rate of 1.7% (which somehow is only second-best in football). &quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1809: 답변 후 근거 번호 → 키워드 결합 재정렬 (개선)</summary><p>After TechCrunch reported on October 31, 2023, that Google paid billions to secure its default search engine position, and then on December 15, 2023, reported a class action antitrust suit against Google by a news publisher, was the news source&#x27;s portrayal of Google&#x27;s competitive practices consistent?</p><p>정답: Yes<br>기존 답변: No<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The news source&#x27;s portrayal of Google&#x27;s competitive practices was consistent&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D2S2&quot;,
+        &quot;text&quot;: &quot;The case, filed by Arkansas-based publisher Helena World Chronicle, argues that Google “siphons off” news publishers’ content, their readers and ad revenue through anticompetitive means. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S2&quot;,
+        &quot;text&quot;: &quot;A Google spokesperson offered a statement on the lawsuit, saying “This lawsuit is meritless. People have many ways to access information and news content today – through publishers’ websites, dedicated apps, social media platforms, print papers and more. Google links people to publishers’ websites more than 24 billion times each month – at no cost to them.”\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D5S2&quot;,
+        &quot;text&quot;: &quot;Under the terms of the deal, Google will provide $73.5 million (100 million Canadian dollars) every year to news organizations in the country, with funds distributed based on the news outlets’ headcount. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The news source&#x27;s portrayal of Google&#x27;s competitive practices was consistent&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D3S2&quot;,
+        &quot;text&quot;: &quot;The executive defended Google’s business tactics, including its deal with Apple and other partners to make Google the default search engine.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D6S2&quot;,
+        &quot;text&quot;: &quot;Google paid $26 billion in 2021 to be everyone’s default search engine\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D7S2&quot;,
+        &quot;text&quot;: &quot;This could have a major impact on publishers’ traffic going forward, as Google today drives nearly 40% of their traffic, according to data from Similarweb.\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1891: 답변 후 근거 번호 → 키워드 결합 재정렬 (개선)</summary><p>Has the focus on the impact of sleep on the immune system decreased in the reports from &#x27;The Independent - Life and Style&#x27; after the article discussing the lives of insomniacs published on October 1, 2023, compared to the article about the clock change published on October 24, 2023?</p><p>정답: no<br>기존 답변: Unknown<br>비교 답변: No</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The focus on the impact of sleep on the immune system has not decreased in the reports from &#x27;The Independent - Life and Style&#x27; after the article discussing the lives of insomniacs published on October 1, 2023, compared to the article about the clock change published on October 24, 2023.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S6&quot;,
+        &quot;text&quot;: &quot;Millions of people struggle with insomnia in the UK alone. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D7S6&quot;,
+        &quot;text&quot;: &quot;A drop in heart attacks\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The reports from &#x27;The Independent - Life and Style&#x27; have not changed their focus on the impact of sleep on the immune system.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D7S6&quot;,
+        &quot;text&quot;: &quot;A drop in heart attacks\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q462: 답변 후 근거 번호 → 키워드 결합 재정렬 (악화)</summary><p>Which social media platform, mentioned in articles from &#x27;The Guardian&#x27; and &#x27;TechCrunch&#x27;, has been used for both the indirect delivery of pills and as a source of firsthand information regarding events in Gaza due to trust issues with other platforms?</p><p>정답: Snapchat<br>기존 답변: Snapchat<br>비교 답변: Snap</p><pre>[
+  {
+    &quot;condition&quot;: &quot;Snap has been used for both the indirect delivery of pills and as a source of firsthand information regarding events in Gaza&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D1S1&quot;,
+        &quot;text&quot;: &quot;The world is watching the humanitarian crisis in Gaza unfold in real time through firsthand accounts documented on, of all places, Snapchat.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D5S1&quot;,
+        &quot;text&quot;: &quot;ated feed” of public Stories.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D5S2&quot;,
+        &quot;text&quot;: &quot;A spokesperson for Snap told TechCrunch that Snap Map will stay live to allow users to continue sharing their experiences during the crisis, and that the company is monitoring hot spots for content that may spread misinformation or incite violence. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;Trust issues with other platforms&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D1S5&quot;,
+        &quot;text&quot;: &quot;Amid calls for a ceasefire, TikTok and X (formerly Twitter) users are urging followers to view the devastation of Gaza for themselves on Snap Maps, which has displayed hot spots throughout northern Gaza since the Israeli airstrikes started last month. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D5S5&quot;,
+        &quot;text&quot;: &quot;Snap Map has served as an alternative source of eyewitness accounts during times of social unrest, as young people increasingly perceive news media reporting as “biased.” &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The platform is mentioned in articles from &#x27;The Guardian&#x27; and &#x27;TechCrunch&#x27;&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D1S1&quot;,
+        &quot;text&quot;: &quot;The world is watching the humanitarian crisis in Gaza unfold in real time through firsthand accounts documented on, of all places, Snapchat.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D2S1&quot;,
+        &quot;text&quot;: &quot;Snapchat isn’t immune to misinformation, it’s worth noting that spreading fake content via Our Story isn’t as easy as reposting a video on X or TikTok. &quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1204: 답변 후 근거 번호 → 키워드 결합 재정렬 (악화)</summary><p>Does the TechCrunch article suggest that Sam Bankman-Fried&#x27;s use of wealth was primarily for personal gain, while The Verge article focuses on the ethicality of his financial practices, and does the second TechCrunch article imply that his actions were driven by fraudulent intentions?</p><p>정답: no<br>기존 답변: No<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The TechCrunch article suggests that Sam Bankman-Fried&#x27;s use of wealth was primarily for personal gain&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D5S3&quot;,
+        &quot;text&quot;: &quot;But “all of that, all of it, was built on lies,” Rehn declared to the jury. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The Verge article focuses on the ethicality of his financial practices&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D4S6&quot;,
+        &quot;text&quot;: &quot;A conscious criminal…\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The second TechCrunch article implies that his actions were driven by fraudulent intentions&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D5S3&quot;,
+        &quot;text&quot;: &quot;But “all of that, all of it, was built on lies,” Rehn declared to the jury. &quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1692: 답변 후 근거 번호 → 키워드 결합 재정렬 (악화)</summary><p>After the TechCrunch report on November 18, 2023, suggesting that Sam Altman was not being fully truthful with the board, and the subsequent Fortune article on the same day accusing the board of going rogue in firing Altman, did the TechCrunch report published later on November 18, 2023, maintain consistency in the narrative regarding Sam Altman&#x27;s future plans?</p><p>정답: Yes<br>기존 답변: Yes<br>비교 답변: No</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The TechCrunch report published later on November 18, 2023, maintained consistency in the narrative regarding Sam Altman&#x27;s future plans.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D4S10&quot;,
+        &quot;text&quot;: &quot;Investors — furious at the turn of events — are reportedly exerting pressure on OpenAI’s board to reinstate Altman, going so far as to recruit Microsoft. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S11&quot;,
+        &quot;text&quot;: &quot;Nadella is said to be sympathetic.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S12&quot;,
+        &quot;text&quot;: &quot;Board agrees to reverse course — in principle\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The TechCrunch report published later on November 18, 2023, maintained consistency in the narrative regarding Sam Altman&#x27;s future plans.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D4S10&quot;,
+        &quot;text&quot;: &quot;Investors — furious at the turn of events — are reportedly exerting pressure on OpenAI’s board to reinstate Altman, going so far as to recruit Microsoft. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S11&quot;,
+        &quot;text&quot;: &quot;Nadella is said to be sympathetic.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S12&quot;,
+        &quot;text&quot;: &quot;Board agrees to reverse course — in principle\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The TechCrunch report published later on November 18, 2023, maintained consistency in the narrative regarding Sam Altman&#x27;s future plans.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D4S10&quot;,
+        &quot;text&quot;: &quot;Investors — furious at the turn of events — are reportedly exerting pressure on OpenAI’s board to reinstate Altman, going so far as to recruit Microsoft. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S11&quot;,
+        &quot;text&quot;: &quot;Nadella is said to be sympathetic.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S12&quot;,
+        &quot;text&quot;: &quot;Board agrees to reverse course — in principle\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1891: 답변 후 근거 번호 → 근거 정리 후 답변 (개선)</summary><p>Has the focus on the impact of sleep on the immune system decreased in the reports from &#x27;The Independent - Life and Style&#x27; after the article discussing the lives of insomniacs published on October 1, 2023, compared to the article about the clock change published on October 24, 2023?</p><p>정답: no<br>기존 답변: Unknown<br>비교 답변: No</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The focus on the immune system has decreased in the reports from &#x27;The Independent - Life and Style&#x27; after the article discussing the lives of insomniacs published on October 1, 2023, compared to the article about the clock change published on October 24, 2023.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D1S1&quot;,
+        &quot;text&quot;: &quot;, potentially saving many lives.&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D2S1&quot;,
+        &quot;text&quot;: &quot;15 years found that the transition from summer time to standard time was associated with an 11 per cent rise in depressive episodes. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D3S1&quot;,
+        &quot;text&quot;: &quot;of a good night’s sleep (Getty)\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The focus on the immune system has not decreased in the reports from &#x27;The Independent - Life and Style&#x27; after the article discussing the lives of insomniacs published on October 1, 2023, compared to the article about the clock change published on October 24, 2023.&quot;,
+    &quot;sentences&quot;: []
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1204: 답변 후 근거 번호 → 근거 정리 후 답변 (악화)</summary><p>Does the TechCrunch article suggest that Sam Bankman-Fried&#x27;s use of wealth was primarily for personal gain, while The Verge article focuses on the ethicality of his financial practices, and does the second TechCrunch article imply that his actions were driven by fraudulent intentions?</p><p>정답: no<br>기존 답변: No<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The first TechCrunch article suggests that Sam Bankman-Fried&#x27;s use of wealth was primarily for personal gain, while The Verge article focuses on the ethicality of his financial practices.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D1S1&quot;,
+        &quot;text&quot;: &quot;The former CEO of FTX oversaw a supposedly thriving crypto exchange, jetted between international locales, and hobnobbed with celebrities like Tom Brady and Larry David. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D3S7&quot;,
+        &quot;text&quot;: &quot;“Sam didn’t defraud anyone,” he said early on in his opening statement.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S6&quot;,
+        &quot;text&quot;: &quot;“In the end, Sam started and built two billion-dollar businesses,” he concluded. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The second TechCrunch article implies that his actions were driven by fraudulent intentions.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D2S12&quot;,
+        &quot;text&quot;: &quot;Using the effectively unlimited funds “allowed us to make profitable trades we couldn’t have made otherwise”\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D7S7&quot;,
+        &quot;text&quot;: &quot;And it was all vastly outweighed by his investments — the places where he could prove he was very smart by investing in the right companies early.\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The first TechCrunch article suggests that Sam Bankman-Fried&#x27;s use of wealth was primarily for personal gain, while The Verge article focuses on the ethicality of his financial practices.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D1S1&quot;,
+        &quot;text&quot;: &quot;The former CEO of FTX oversaw a supposedly thriving crypto exchange, jetted between international locales, and hobnobbed with celebrities like Tom Brady and Larry David. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D3S7&quot;,
+        &quot;text&quot;: &quot;“Sam didn’t defraud anyone,” he said early on in his opening statement.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S6&quot;,
+        &quot;text&quot;: &quot;“In the end, Sam started and built two billion-dollar businesses,” he concluded. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The second TechCrunch article implies that his actions were driven by fraudulent intentions.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D2S12&quot;,
+        &quot;text&quot;: &quot;Using the effectively unlimited funds “allowed us to make profitable trades we couldn’t have made otherwise”\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D7S7&quot;,
+        &quot;text&quot;: &quot;And it was all vastly outweighed by his investments — the places where he could prove he was very smart by investing in the right companies early.\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1482: 답변 후 근거 번호 → 근거 정리 후 답변 (악화)</summary><p>Does &#x27;The Independent - Life and Style&#x27; article suggest that Britney Spears&#x27; memoir &quot;The Woman in Me&quot; will cover different aspects of her life compared to the control over her career discussed in relation to her parents in &#x27;The Guardian&#x27; article?</p><p>정답: Yes<br>기존 답변: Yes<br>비교 답변: Unknown</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The Independent - Life and Style article mentions Britney Spears&#x27; memoir &#x27;The Woman in Me&#x27; being released on 24 October, while &#x27;The Guardian&#x27; article discusses the control over her career by her parents.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S1&quot;,
+        &quot;text&quot;: &quot;illed. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D8S5&quot;,
+        &quot;text&quot;: &quot;It may be over a decade since Britney Spears and Kevin Federline ended their marriage, but the former couple continue to have their ups and downs when it comes to co-parenting their two teenage sons, Sean Preston and Jayden.\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The Independent - Life and Style article does not explicitly state that &#x27;The Woman in Me&#x27; will cover different aspects of her life compared to the control over her career discussed in relation to her parents in &#x27;The Guardian&#x27; article.&quot;,
+    &quot;sentences&quot;: []
+  },
+  {
+    &quot;condition&quot;: &quot;The Guardian article does not discuss the release date of &#x27;The Woman in Me&#x27;.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D8S3&quot;,
+        &quot;text&quot;: &quot;Lifestyle Edit email {{ #verifyErrors }} {{ message }} {{ /verifyErrors }} {{ ^verifyErrors }} Something went wrong. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D8S4&quot;,
+        &quot;text&quot;: &quot;Please try again later {{ /verifyErrors }}\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The Guardian article does not explicitly state that &#x27;The Woman in Me&#x27; will cover different aspects of her life compared to the control over her career discussed in relation to her parents in &#x27;The Independent&#x27; article.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D9S1&quot;,
+        &quot;text&quot;: &quot;maybe music would help, so he got his guitar and he lay there with me, strumming it,” she writes. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D9S2&quot;,
+        &quot;text&quot;: &quot;Almost as embarrassing is husband Kevin Federline’s attempt to start a music career. &quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1692: 답변 후 근거 번호 → 근거 정리 후 답변 (악화)</summary><p>After the TechCrunch report on November 18, 2023, suggesting that Sam Altman was not being fully truthful with the board, and the subsequent Fortune article on the same day accusing the board of going rogue in firing Altman, did the TechCrunch report published later on November 18, 2023, maintain consistency in the narrative regarding Sam Altman&#x27;s future plans?</p><p>정답: Yes<br>기존 답변: Yes<br>비교 답변: No</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The TechCrunch report published later on November 18, 2023, maintained consistency in the narrative regarding Sam Altman&#x27;s future plans.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D2S8&quot;,
+        &quot;text&quot;: &quot;— Sam Altman (@sama) November 18, 2023\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D6S5&quot;,
+        &quot;text&quot;: &quot;1. Did Altman circumvent the board in a major deal?\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D8S6&quot;,
+        &quot;text&quot;: &quot;That’s according to Bloomberg, which in a brief — citing sources close to the matter — said that discussions are happening between Quora CEO Adam D’Angelo, one current member of the OpenAI board, and Altman — and possibly other board members as well.\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The TechCrunch report published later on November 18, 2023, did not maintain consistency in the narrative regarding Sam Altman&#x27;s future plans.&quot;,
+    &quot;sentences&quot;: []
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><p>평가 전에 고정한 단순 변경: <b>질문 조건 지시와 JSON</b>. 신규 후보: <b>근거 번호와 기사 정보</b>.</p><h2>독립 평가 블록 1: 100질문</h2><p>모든 비교 방식이 완료된 공통 100질문. 중간 집계로, 최종 결론에 사용하지 않는다.</p><div class="scroll"><table><thead><tr><th>방법</th><th>정답 수 / 질문 수</th><th>EM (%)</th><th>F1 (%)</th><th>입력 토큰</th><th>출력 토큰</th><th>평균 / p95 초</th></tr></thead><tbody><tr><td>고정 Top-5</td><td>34/100</td><td>34.00</td><td>34.83</td><td>1,524.3</td><td>3.5</td><td>5.90 / 7.54</td></tr><tr><td>고정 Top-10</td><td>40/100</td><td>40.00</td><td>40.50</td><td>2,943.2</td><td>4.1</td><td>10.25 / 12.07</td></tr><tr><td>고정 Top-11</td><td>43/100</td><td>43.00</td><td>43.50</td><td>3,225.2</td><td>3.4</td><td>11.15 / 13.73</td></tr><tr><td>고정 Top-12</td><td>42/100</td><td>42.00</td><td>42.50</td><td>3,518.4</td><td>3.4</td><td>11.99 / 14.19</td></tr><tr><td>고정 Top-13</td><td>39/100</td><td>39.00</td><td>39.50</td><td>3,801.7</td><td>3.3</td><td>13.00 / 15.40</td></tr><tr><td>고정 Top-14</td><td>42/100</td><td>42.00</td><td>42.50</td><td>4,088.3</td><td>4.2</td><td>14.19 / 16.67</td></tr><tr><td>고정 Top-20</td><td>38/100</td><td>38.00</td><td>38.50</td><td>5,802.0</td><td>3.5</td><td>20.59 / 23.96</td></tr><tr><td>고정 Top-40</td><td>45/100</td><td>45.00</td><td>45.50</td><td>11,542.5</td><td>4.2</td><td>47.71 / 56.38</td></tr><tr><td>답변 후 근거 번호</td><td>73/100</td><td>73.00</td><td>73.50</td><td>3,786.9</td><td>135.8</td><td>18.37 / 23.51</td></tr><tr><td>질문 조건 지시와 JSON</td><td>61/100</td><td>61.00</td><td>61.83</td><td>3,010.2</td><td>7.1</td><td>11.26 / 13.49</td></tr><tr><td>근거 번호와 기사 정보</td><td>66/100</td><td>66.00</td><td>66.50</td><td>4,087.2</td><td>137.5</td><td>19.54 / 25.83</td></tr></tbody></table></div><p>시간 비교 제외 질문: [98, 730, 739, 754]. 답변 평가는 제외하지 않는다. 시간은 선택, 입력 구성, 출력 해석, 모델 로딩과 생성 요청을 포함한다. 최초 검색과 기존 문장 분할은 측정하지 않았다.</p><div class="scroll"><table><thead><tr><th>방법</th><th>모든 근거 보존 (%)</th><th>평균 근거 보존 (%)</th><th>전처리 평균 / p95 초</th><th>선택 평균 / p95 초</th><th>잘린 출력 또는 형식 실패</th></tr></thead><tbody><tr><td>고정 Top-5</td><td>6.00</td><td>30.67</td><td>0.00006 / 0.00018</td><td>0.000022 / 0.000070</td><td>0</td></tr><tr><td>고정 Top-10</td><td>15.00</td><td>40.83</td><td>0.00012 / 0.00034</td><td>0.000031 / 0.000099</td><td>1</td></tr><tr><td>고정 Top-11</td><td>16.00</td><td>42.42</td><td>0.00014 / 0.00036</td><td>0.000044 / 0.000108</td><td>0</td></tr><tr><td>고정 Top-12</td><td>17.00</td><td>44.25</td><td>0.00015 / 0.00052</td><td>0.000045 / 0.000151</td><td>0</td></tr><tr><td>고정 Top-13</td><td>18.00</td><td>45.58</td><td>0.00013 / 0.00043</td><td>0.000032 / 0.000101</td><td>0</td></tr><tr><td>고정 Top-14</td><td>20.00</td><td>46.58</td><td>0.00014 / 0.00046</td><td>0.000040 / 0.000096</td><td>1</td></tr><tr><td>고정 Top-20</td><td>27.00</td><td>54.17</td><td>0.00024 / 0.00066</td><td>0.000062 / 0.000130</td><td>0</td></tr><tr><td>고정 Top-40</td><td>49.00</td><td>70.58</td><td>0.00062 / 0.00252</td><td>0.000140 / 0.000476</td><td>2</td></tr><tr><td>답변 후 근거 번호</td><td>15.00</td><td>40.83</td><td>0.00237 / 0.00663</td><td>0.000034 / 0.000092</td><td>0</td></tr><tr><td>질문 조건 지시와 JSON</td><td>15.00</td><td>40.83</td><td>0.00012 / 0.00034</td><td>0.000027 / 0.000086</td><td>0</td></tr><tr><td>근거 번호와 기사 정보</td><td>15.00</td><td>40.83</td><td>0.00139 / 0.00291</td><td>0.000029 / 0.000075</td><td>0</td></tr></tbody></table></div><div class="scroll"><table><thead><tr><th>방법</th><th>비교 질문</th><th>추론 질문</th><th>시간 질문</th></tr></thead><tbody><tr><td>고정 Top-5</td><td>4/34</td><td>25/33</td><td>5/33</td></tr><tr><td>고정 Top-10</td><td>10/34</td><td>26/33</td><td>4/33</td></tr><tr><td>고정 Top-11</td><td>12/34</td><td>28/33</td><td>3/33</td></tr><tr><td>고정 Top-12</td><td>12/34</td><td>27/33</td><td>3/33</td></tr><tr><td>고정 Top-13</td><td>10/34</td><td>26/33</td><td>3/33</td></tr><tr><td>고정 Top-14</td><td>13/34</td><td>26/33</td><td>3/33</td></tr><tr><td>고정 Top-20</td><td>10/34</td><td>27/33</td><td>1/33</td></tr><tr><td>고정 Top-40</td><td>14/34</td><td>28/33</td><td>3/33</td></tr><tr><td>답변 후 근거 번호</td><td>23/34</td><td>30/33</td><td>20/33</td></tr><tr><td>질문 조건 지시와 JSON</td><td>22/34</td><td>28/33</td><td>11/33</td></tr><tr><td>근거 번호와 기사 정보</td><td>20/34</td><td>30/33</td><td>16/33</td></tr></tbody></table></div><img src="block1.png" alt="정답률과 전체 처리 시간 비교"><h3>Top-40 대비 입력 절감과 근거 손실</h3><div class="scroll"><table><thead><tr><th>방법</th><th>입력 토큰 절감 (%)</th><th>모든 근거 보존 차이 (%p)</th></tr></thead><tbody><tr><td>고정 Top-5</td><td>86.79</td><td>-43.00</td></tr><tr><td>고정 Top-10</td><td>74.50</td><td>-34.00</td></tr><tr><td>고정 Top-11</td><td>72.06</td><td>-33.00</td></tr><tr><td>고정 Top-12</td><td>69.52</td><td>-32.00</td></tr><tr><td>고정 Top-13</td><td>67.06</td><td>-31.00</td></tr><tr><td>고정 Top-14</td><td>64.58</td><td>-29.00</td></tr><tr><td>고정 Top-20</td><td>49.73</td><td>-22.00</td></tr><tr><td>고정 Top-40</td><td>0.00</td><td>0.00</td></tr><tr><td>답변 후 근거 번호</td><td>67.19</td><td>-34.00</td></tr><tr><td>질문 조건 지시와 JSON</td><td>73.92</td><td>-34.00</td></tr><tr><td>근거 번호와 기사 정보</td><td>64.59</td><td>-34.00</td></tr></tbody></table></div><h2>독립 평가 블록 2: 100질문</h2><p>모든 비교 방식이 완료된 공통 100질문. 중간 집계로, 최종 결론에 사용하지 않는다.</p><div class="scroll"><table><thead><tr><th>방법</th><th>정답 수 / 질문 수</th><th>EM (%)</th><th>F1 (%)</th><th>입력 토큰</th><th>출력 토큰</th><th>평균 / p95 초</th></tr></thead><tbody><tr><td>고정 Top-5</td><td>34/100</td><td>34.00</td><td>35.17</td><td>1,493.6</td><td>2.6</td><td>6.43 / 8.39</td></tr><tr><td>고정 Top-10</td><td>35/100</td><td>35.00</td><td>35.67</td><td>2,920.0</td><td>2.5</td><td>11.05 / 13.29</td></tr><tr><td>고정 Top-11</td><td>39/100</td><td>39.00</td><td>39.00</td><td>3,208.1</td><td>2.8</td><td>12.09 / 15.42</td></tr><tr><td>고정 Top-12</td><td>42/100</td><td>42.00</td><td>42.33</td><td>3,501.2</td><td>2.7</td><td>13.14 / 15.90</td></tr><tr><td>고정 Top-13</td><td>39/100</td><td>39.00</td><td>39.33</td><td>3,790.3</td><td>2.7</td><td>14.12 / 16.33</td></tr><tr><td>고정 Top-14</td><td>37/100</td><td>37.00</td><td>37.33</td><td>4,067.8</td><td>2.7</td><td>15.39 / 18.17</td></tr><tr><td>고정 Top-20</td><td>36/100</td><td>36.00</td><td>36.33</td><td>5,772.4</td><td>2.7</td><td>22.55 / 27.29</td></tr><tr><td>고정 Top-40</td><td>32/100</td><td>32.00</td><td>32.95</td><td>11,469.1</td><td>3.1</td><td>51.75 / 63.10</td></tr><tr><td>답변 후 근거 번호</td><td>70/100</td><td>70.00</td><td>70.67</td><td>3,748.2</td><td>136.7</td><td>20.50 / 28.31</td></tr><tr><td>질문 조건 지시와 JSON</td><td>64/100</td><td>64.00</td><td>64.67</td><td>2,986.9</td><td>6.7</td><td>12.01 / 14.56</td></tr><tr><td>근거 번호와 기사 정보</td><td>72/100</td><td>72.00</td><td>72.67</td><td>4,050.3</td><td>138.9</td><td>21.09 / 28.07</td></tr></tbody></table></div><p>시간 비교 제외 질문: [372, 393]. 답변 평가는 제외하지 않는다. 시간은 선택, 입력 구성, 출력 해석, 모델 로딩과 생성 요청을 포함한다. 최초 검색과 기존 문장 분할은 측정하지 않았다.</p><div class="scroll"><table><thead><tr><th>방법</th><th>모든 근거 보존 (%)</th><th>평균 근거 보존 (%)</th><th>전처리 평균 / p95 초</th><th>선택 평균 / p95 초</th><th>잘린 출력 또는 형식 실패</th></tr></thead><tbody><tr><td>고정 Top-5</td><td>3.00</td><td>22.58</td><td>0.00011 / 0.00025</td><td>0.000044 / 0.000105</td><td>0</td></tr><tr><td>고정 Top-10</td><td>9.00</td><td>35.33</td><td>0.00013 / 0.00032</td><td>0.000041 / 0.000073</td><td>0</td></tr><tr><td>고정 Top-11</td><td>10.00</td><td>37.17</td><td>0.00021 / 0.00057</td><td>0.000059 / 0.000264</td><td>0</td></tr><tr><td>고정 Top-12</td><td>13.00</td><td>40.67</td><td>0.00016 / 0.00048</td><td>0.000045 / 0.000114</td><td>0</td></tr><tr><td>고정 Top-13</td><td>13.00</td><td>41.83</td><td>0.00022 / 0.00053</td><td>0.000071 / 0.000127</td><td>0</td></tr><tr><td>고정 Top-14</td><td>13.00</td><td>42.67</td><td>0.00020 / 0.00054</td><td>0.000058 / 0.000106</td><td>0</td></tr><tr><td>고정 Top-20</td><td>19.00</td><td>49.58</td><td>0.00042 / 0.00168</td><td>0.000097 / 0.000347</td><td>0</td></tr><tr><td>고정 Top-40</td><td>39.00</td><td>68.00</td><td>0.00066 / 0.00217</td><td>0.000099 / 0.000195</td><td>0</td></tr><tr><td>답변 후 근거 번호</td><td>9.00</td><td>35.33</td><td>0.00262 / 0.00639</td><td>0.000059 / 0.000143</td><td>0</td></tr><tr><td>질문 조건 지시와 JSON</td><td>9.00</td><td>35.33</td><td>0.00019 / 0.00034</td><td>0.000042 / 0.000095</td><td>0</td></tr><tr><td>근거 번호와 기사 정보</td><td>9.00</td><td>35.33</td><td>0.00186 / 0.00370</td><td>0.000040 / 0.000091</td><td>0</td></tr></tbody></table></div><div class="scroll"><table><thead><tr><th>방법</th><th>비교 질문</th><th>추론 질문</th><th>시간 질문</th></tr></thead><tbody><tr><td>고정 Top-5</td><td>5/33</td><td>27/34</td><td>2/33</td></tr><tr><td>고정 Top-10</td><td>8/33</td><td>25/34</td><td>2/33</td></tr><tr><td>고정 Top-11</td><td>8/33</td><td>28/34</td><td>3/33</td></tr><tr><td>고정 Top-12</td><td>9/33</td><td>29/34</td><td>4/33</td></tr><tr><td>고정 Top-13</td><td>6/33</td><td>29/34</td><td>4/33</td></tr><tr><td>고정 Top-14</td><td>7/33</td><td>27/34</td><td>3/33</td></tr><tr><td>고정 Top-20</td><td>5/33</td><td>29/34</td><td>2/33</td></tr><tr><td>고정 Top-40</td><td>5/33</td><td>25/34</td><td>2/33</td></tr><tr><td>답변 후 근거 번호</td><td>22/33</td><td>30/34</td><td>18/33</td></tr><tr><td>질문 조건 지시와 JSON</td><td>18/33</td><td>27/34</td><td>19/33</td></tr><tr><td>근거 번호와 기사 정보</td><td>23/33</td><td>30/34</td><td>19/33</td></tr></tbody></table></div><img src="block2.png" alt="정답률과 전체 처리 시간 비교"><h3>Top-40 대비 입력 절감과 근거 손실</h3><div class="scroll"><table><thead><tr><th>방법</th><th>입력 토큰 절감 (%)</th><th>모든 근거 보존 차이 (%p)</th></tr></thead><tbody><tr><td>고정 Top-5</td><td>86.98</td><td>-36.00</td></tr><tr><td>고정 Top-10</td><td>74.54</td><td>-30.00</td></tr><tr><td>고정 Top-11</td><td>72.03</td><td>-29.00</td></tr><tr><td>고정 Top-12</td><td>69.47</td><td>-26.00</td></tr><tr><td>고정 Top-13</td><td>66.95</td><td>-26.00</td></tr><tr><td>고정 Top-14</td><td>64.53</td><td>-26.00</td></tr><tr><td>고정 Top-20</td><td>49.67</td><td>-20.00</td></tr><tr><td>고정 Top-40</td><td>0.00</td><td>0.00</td></tr><tr><td>답변 후 근거 번호</td><td>67.32</td><td>-30.00</td></tr><tr><td>질문 조건 지시와 JSON</td><td>73.96</td><td>-30.00</td></tr><tr><td>근거 번호와 기사 정보</td><td>64.69</td><td>-30.00</td></tr></tbody></table></div><h2>독립 평가 전체: 200질문</h2><p>모든 비교 방식이 완료된 공통 200질문. 계획된 표본의 집계.</p><div class="scroll"><table><thead><tr><th>방법</th><th>정답 수 / 질문 수</th><th>EM (%)</th><th>F1 (%)</th><th>입력 토큰</th><th>출력 토큰</th><th>평균 / p95 초</th></tr></thead><tbody><tr><td>고정 Top-5</td><td>68/200</td><td>34.00</td><td>35.00</td><td>1,508.9</td><td>3.0</td><td>6.17 / 8.00</td></tr><tr><td>고정 Top-10</td><td>75/200</td><td>37.50</td><td>38.08</td><td>2,931.6</td><td>3.3</td><td>10.66 / 12.93</td></tr><tr><td>고정 Top-11</td><td>82/200</td><td>41.00</td><td>41.25</td><td>3,216.7</td><td>3.1</td><td>11.62 / 14.15</td></tr><tr><td>고정 Top-12</td><td>84/200</td><td>42.00</td><td>42.42</td><td>3,509.8</td><td>3.0</td><td>12.57 / 14.88</td></tr><tr><td>고정 Top-13</td><td>78/200</td><td>39.00</td><td>39.42</td><td>3,796.0</td><td>3.0</td><td>13.57 / 16.22</td></tr><tr><td>고정 Top-14</td><td>79/200</td><td>39.50</td><td>39.92</td><td>4,078.1</td><td>3.4</td><td>14.80 / 17.74</td></tr><tr><td>고정 Top-20</td><td>74/200</td><td>37.00</td><td>37.42</td><td>5,787.2</td><td>3.1</td><td>21.58 / 25.95</td></tr><tr><td>고정 Top-40</td><td>77/200</td><td>38.50</td><td>39.23</td><td>11,505.8</td><td>3.7</td><td>49.75 / 60.24</td></tr><tr><td>답변 후 근거 번호</td><td>143/200</td><td>71.50</td><td>72.08</td><td>3,767.6</td><td>136.2</td><td>19.45 / 25.92</td></tr><tr><td>질문 조건 지시와 JSON</td><td>125/200</td><td>62.50</td><td>63.25</td><td>2,998.5</td><td>6.9</td><td>11.64 / 14.33</td></tr><tr><td>근거 번호와 기사 정보</td><td>138/200</td><td>69.00</td><td>69.58</td><td>4,068.8</td><td>138.2</td><td>20.32 / 27.68</td></tr></tbody></table></div><p>시간 비교 제외 질문: [98, 372, 393, 730, 739, 754]. 답변 평가는 제외하지 않는다. 시간은 선택, 입력 구성, 출력 해석, 모델 로딩과 생성 요청을 포함한다. 최초 검색과 기존 문장 분할은 측정하지 않았다.</p><div class="scroll"><table><thead><tr><th>방법</th><th>모든 근거 보존 (%)</th><th>평균 근거 보존 (%)</th><th>전처리 평균 / p95 초</th><th>선택 평균 / p95 초</th><th>잘린 출력 또는 형식 실패</th></tr></thead><tbody><tr><td>고정 Top-5</td><td>4.50</td><td>26.62</td><td>0.00009 / 0.00022</td><td>0.000033 / 0.000080</td><td>0</td></tr><tr><td>고정 Top-10</td><td>12.00</td><td>38.08</td><td>0.00013 / 0.00032</td><td>0.000036 / 0.000095</td><td>1</td></tr><tr><td>고정 Top-11</td><td>13.00</td><td>39.79</td><td>0.00017 / 0.00050</td><td>0.000052 / 0.000145</td><td>0</td></tr><tr><td>고정 Top-12</td><td>15.00</td><td>42.46</td><td>0.00016 / 0.00049</td><td>0.000045 / 0.000145</td><td>0</td></tr><tr><td>고정 Top-13</td><td>15.50</td><td>43.71</td><td>0.00018 / 0.00047</td><td>0.000051 / 0.000116</td><td>0</td></tr><tr><td>고정 Top-14</td><td>16.50</td><td>44.62</td><td>0.00017 / 0.00053</td><td>0.000049 / 0.000100</td><td>1</td></tr><tr><td>고정 Top-20</td><td>23.00</td><td>51.88</td><td>0.00033 / 0.00114</td><td>0.000080 / 0.000201</td><td>0</td></tr><tr><td>고정 Top-40</td><td>44.00</td><td>69.29</td><td>0.00064 / 0.00239</td><td>0.000120 / 0.000303</td><td>2</td></tr><tr><td>답변 후 근거 번호</td><td>12.00</td><td>38.08</td><td>0.00249 / 0.00664</td><td>0.000046 / 0.000128</td><td>0</td></tr><tr><td>질문 조건 지시와 JSON</td><td>12.00</td><td>38.08</td><td>0.00015 / 0.00035</td><td>0.000034 / 0.000091</td><td>0</td></tr><tr><td>근거 번호와 기사 정보</td><td>12.00</td><td>38.08</td><td>0.00163 / 0.00341</td><td>0.000035 / 0.000080</td><td>0</td></tr></tbody></table></div><div class="scroll"><table><thead><tr><th>방법</th><th>비교 질문</th><th>추론 질문</th><th>시간 질문</th></tr></thead><tbody><tr><td>고정 Top-5</td><td>9/67</td><td>52/67</td><td>7/66</td></tr><tr><td>고정 Top-10</td><td>18/67</td><td>51/67</td><td>6/66</td></tr><tr><td>고정 Top-11</td><td>20/67</td><td>56/67</td><td>6/66</td></tr><tr><td>고정 Top-12</td><td>21/67</td><td>56/67</td><td>7/66</td></tr><tr><td>고정 Top-13</td><td>16/67</td><td>55/67</td><td>7/66</td></tr><tr><td>고정 Top-14</td><td>20/67</td><td>53/67</td><td>6/66</td></tr><tr><td>고정 Top-20</td><td>15/67</td><td>56/67</td><td>3/66</td></tr><tr><td>고정 Top-40</td><td>19/67</td><td>53/67</td><td>5/66</td></tr><tr><td>답변 후 근거 번호</td><td>45/67</td><td>60/67</td><td>38/66</td></tr><tr><td>질문 조건 지시와 JSON</td><td>40/67</td><td>55/67</td><td>30/66</td></tr><tr><td>근거 번호와 기사 정보</td><td>43/67</td><td>60/67</td><td>35/66</td></tr></tbody></table></div><img src="evaluation.png" alt="정답률과 전체 처리 시간 비교"><div class="scroll"><table><thead><tr><th>비교</th><th>EM 차이 (%p)</th><th>대응 95% 구간</th><th>개선 / 악화 질문</th><th>McNemar p / Holm p</th></tr></thead><tbody><tr><td>citation10 / top10</td><td>34.00</td><td>+27.00 ~ +40.50</td><td>70 / 2</td><td>0.0000 / 0.0000</td></tr><tr><td>task_json10 / top10</td><td>25.00</td><td>+18.00 ~ +32.00</td><td>57 / 7</td><td>0.0000 / 0.0000</td></tr><tr><td>citation_meta10 / citation10</td><td>-2.50</td><td>-7.50 ~ +3.00</td><td>12 / 17</td><td>0.4583 / 0.4583</td></tr></tbody></table></div><p>질문 유형별 대응 bootstrap 4,000회. 개발 표본의 검정은 탐색용이며 최종 효과를 입증하지 않는다. 최종 200질문의 세 가지 사전 지정 비교에는 Holm 보정을 적용한다. 같은 기사나 주제를 공유하는 질문의 의존성은 반영하지 못한다.</p><details><summary>Q29: 고정 Top-10 → 답변 후 근거 번호 (개선)</summary><p>Did the coverage of ski resorts by &#x27;The Independent - Travel&#x27; change after their report on the &#x27;Swiss slopes of Zermatt and pistes of Vail in Colorado&#x27; on October 13th, 2023, compared to their subsequent report on &#x27;Tremblant Ski Resort&#x27; on October 25th, 2023?</p><p>정답: no<br>기존 답변: Unknown<br>비교 답변: No</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The coverage of ski resorts by &#x27;The Independent - Travel&#x27; did not change after their report on the &#x27;Swiss slopes of Zermatt and pistes of Vail in Colorado&#x27; on October 13th, 2023, compared to their subsequent report on &#x27;Tremblant Ski Resort&#x27; on October 25th, 2023.&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D3S1&quot;,
+        &quot;text&quot;: &quot;Sign up to Simon Calder’s free travel email for expert advice and money-saving discounts Get Simon Calder’s Travel email Please enter a valid email address Please enter a valid email address SIGN UP I would like to be emailed about offers, events and updates from The Independent. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D3S2&quot;,
+        &quot;text&quot;: &quot;Read our privacy notice Thanks for signing up to the\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D7S1&quot;,
+        &quot;text&quot;: &quot;Sign up to Simon Calder’s free travel email for expert advice and money-saving discounts Get Simon Calder’s Travel email Please enter a valid email address Please enter a valid email address SIGN UP I would like to be emailed about offers, events and updates from The Independent. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The coverage of ski resorts by &#x27;The Independent - Travel&#x27; did not change after their report on the &#x27;Swiss slopes of Zermatt and pistes of Vail in Colorado&#x27; on October 13th, 2023, compared to their subsequent report on &#x27;Tremblant Ski Resort&#x27; on October 25th, 2023.&quot;,
+    &quot;sentences&quot;: []
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q61: 고정 Top-10 → 답변 후 근거 번호 (개선)</summary><p>Which individual, associated with both the beginning of a criminal trial reported by TechCrunch and the persuasion of a former Jane Street colleague as detailed by Fortune, is the same person who has entered a not-guilty plea to charges as covered by TechCrunch and is alleged by the prosecution in another TechCrunch article to have sought wealth, power, and influence through fraud?</p><p>정답: Sam Bankman-Fried<br>기존 답변: Caroline Ellison<br>비교 답변: Sam Bankman-Fried</p><pre>[
+  {
+    &quot;condition&quot;: &quot;Sam Bankman-Fried is the individual associated with both the beginning of a criminal trial reported by TechCrunch and the persuasion of a former Jane Street colleague as detailed by Fortune&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D4S1&quot;,
+        &quot;text&quot;: &quot;I’ve got some shitty ex-boyfriends, but none of them made me the CEO of their sin-eater hedge fund while refusing to give me equity and bragging about how there was a 5 percent chance they’d become the president of the United States, you know? &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D5S2&quot;,
+        &quot;text&quot;: &quot;The full breakdown of his testimony on his relationship with FTX, stretching back to 2019, can be found right here.\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;Sam Bankman-Fried has entered a not-guilty plea to charges as covered by TechCrunch&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D4S3&quot;,
+        &quot;text&quot;: &quot;I wonder how many of the nine women on the jury are doing the same.\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;Sam Bankman-Fried is alleged by the prosecution in another TechCrunch article to have sought wealth, power, and influence through fraud&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D5S3&quot;,
+        &quot;text&quot;: &quot;We also got a look at the composition of the SBF trial’s jury, which ranges from a train conductor to a retired investment banker who attended Stanford University. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;Sam Bankman-Fried is the same person who has entered a not-guilty plea to charges as covered by TechCrunch and is alleged by the prosecution in another TechCrunch article to have sought wealth, power, and influence through fraud&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D4S3&quot;,
+        &quot;text&quot;: &quot;I wonder how many of the nine women on the jury are doing the same.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D5S3&quot;,
+        &quot;text&quot;: &quot;We also got a look at the composition of the SBF trial’s jury, which ranges from a train conductor to a retired investment banker who attended Stanford University. &quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q81: 고정 Top-10 → 답변 후 근거 번호 (개선)</summary><p>Between the report from Sporting News on September 26, 2023, and the report from CBSSports.com, was there consistency in the promotional offers reported for new customers at Caesars Sportsbook?</p><p>정답: Yes<br>기존 답변: Unknown<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;Caesars Sportsbook promo code NEWS1000 for $1,000 First Bet on Caesars for Volunteers vs. Tar Heels&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D9S7&quot;,
+        &quot;text&quot;: &quot;Caesars Sportsbook promo code NEWS1000 gives new users a First Bet up to $1,000 on Caesars!\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;Caesars Sportsbook promo code NEWS1000 gives new users a First Bet up to $1,000 on Caesars&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D9S8&quot;,
+        &quot;text&quot;: &quot;Start by clicking our Caesars Sportsbook promo code link and sign up for a new account. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;Caesars Sportsbook promo code NEWS1000 for $1K on Caesars&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D9S10&quot;,
+        &quot;text&quot;: &quot;Click to claim: Caesars Sportsbook promo code NEWS1000 for First Bet up to $1K on Caesars\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1894: 고정 Top-10 → 답변 후 근거 번호 (악화)</summary><p>Does the TechCrunch article suggest that Sam Altman&#x27;s involvement with a teen&#x27;s AI startup is a positive endorsement, while the Fortune article implies a conflict within OpenAI&#x27;s board regarding Sam Altman&#x27;s role, and does another TechCrunch piece question Sam Altman&#x27;s honesty with the board?</p><p>정답: Yes<br>기존 답변: Yes<br>비교 답변: No</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The TechCrunch article suggests that Sam Altman&#x27;s involvement with a teen&#x27;s AI startup is a positive endorsement&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D2S5&quot;,
+        &quot;text&quot;: &quot;Do you work at OpenAI and know more about Sam Altman’s departure?\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D2S10&quot;,
+        &quot;text&quot;: &quot;i loved my time at openai. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The Fortune article implies a conflict within OpenAI&#x27;s board regarding Sam Altman&#x27;s role&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D3S8&quot;,
+        &quot;text&quot;: &quot;The New York Times reports that, before his ousting, Sam Altman made a move to push out board member Helen Toner because he thought a paper she had co-written was overly critical of OpenAI. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The TechCrunch piece questions Sam Altman&#x27;s honesty with the board&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D2S3&quot;,
+        &quot;text&quot;: &quot;In a post on OpenAI’s official blog, the company writes that Altman’s departure follows a “deliberative review process by the board” that concluded that Altman “wasn’t consistently candid in his communications” with other board members, “hindering its ability to exercise its responsibilities.”\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q2481: 고정 Top-10 → 답변 후 근거 번호 (악화)</summary><p>Did the article from FOX News - Entertainment indicate that Craig Morgan was unaware of Lainey Wilson&#x27;s potential for success before it was widely recognized, and did the Essentially Sports article confirm CM Punk&#x27;s return to WWE based on a statement from CM Punk himself?</p><p>정답: no<br>기존 답변: No<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;Craig Morgan was unaware of Lainey Wilson&#x27;s potential for success before it was widely recognized&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D1S8&quot;,
+        &quot;text&quot;: &quot;\&quot;We actually wrote together. I knew Lainey before anyone knew who Lainey Wilson was, because we were on the same label we wrote together.\&quot;\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D1S7&quot;,
+        &quot;text&quot;: &quot;\&quot;I&#x27;ve known since the very beginning,\&quot; he said of her potential success. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;CM Punk&#x27;s return to WWE was confirmed based on a statement from CM Punk himself&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D2S11&quot;,
+        &quot;text&quot;: &quot;존재하지 않는 번호&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D2S10&quot;,
+        &quot;text&quot;: &quot;If CM Punk returns to WWE at Survivor Series, fans might get to see a minor confrontation or possibly a verbal confrontation between the two given the very real&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q29: 고정 Top-10 → 질문 조건 지시와 JSON (개선)</summary><p>Did the coverage of ski resorts by &#x27;The Independent - Travel&#x27; change after their report on the &#x27;Swiss slopes of Zermatt and pistes of Vail in Colorado&#x27; on October 13th, 2023, compared to their subsequent report on &#x27;Tremblant Ski Resort&#x27; on October 25th, 2023?</p><p>정답: no<br>기존 답변: Unknown<br>비교 답변: No</p></details><details><summary>Q61: 고정 Top-10 → 질문 조건 지시와 JSON (개선)</summary><p>Which individual, associated with both the beginning of a criminal trial reported by TechCrunch and the persuasion of a former Jane Street colleague as detailed by Fortune, is the same person who has entered a not-guilty plea to charges as covered by TechCrunch and is alleged by the prosecution in another TechCrunch article to have sought wealth, power, and influence through fraud?</p><p>정답: Sam Bankman-Fried<br>기존 답변: Caroline Ellison<br>비교 답변: Sam Bankman-Fried</p></details><details><summary>Q81: 고정 Top-10 → 질문 조건 지시와 JSON (개선)</summary><p>Between the report from Sporting News on September 26, 2023, and the report from CBSSports.com, was there consistency in the promotional offers reported for new customers at Caesars Sportsbook?</p><p>정답: Yes<br>기존 답변: Unknown<br>비교 답변: Yes</p></details><details><summary>Q85: 고정 Top-10 → 질문 조건 지시와 JSON (악화)</summary><p>Does &#x27;The Age&#x27; article suggest that the co-founders of Anthropic made no attempt to remove Sam Altman from OpenAI, while the &#x27;Fortune&#x27; article implies that Sam Altman&#x27;s departure from OpenAI was unexpected and not initiated by him?</p><p>정답: Yes<br>기존 답변: Yes<br>비교 답변: No</p></details><details><summary>Q775: 고정 Top-10 → 질문 조건 지시와 JSON (악화)</summary><p>Did &#x27;The Guardian&#x27; report on Eintracht Frankfurt&#x27;s historic Bundesliga achievement against Bayern Munich before &#x27;The Independent - Sports&#x27; mentioned Joelinton&#x27;s powerful goal for Newcastle?</p><p>정답: Yes<br>기존 답변: Yes<br>비교 답변: No</p></details><details><summary>Q874: 고정 Top-10 → 질문 조건 지시와 JSON (악화)</summary><p>Which company, reported by TechCrunch to have invested billions to maintain its status as the default search engine and criticized by The Verge for altering the internet&#x27;s landscape, is also accused in a TechCrunch article of harming news publishers&#x27; revenue and content through its business practices?</p><p>정답: Google<br>기존 답변: Google<br>비교 답변: Google LLC and Alphabet Inc</p></details><details><summary>Q7: 답변 후 근거 번호 → 근거 번호와 기사 정보 (개선)</summary><p>Does &#x27;The New York Times&#x27; article attribute the success of the Buffalo Bills&#x27; defense to the contributions of Jordan Poyer, while the &#x27;Sporting News&#x27; article suggests that the Baltimore Ravens&#x27; defense needs to improve before their game against the Cincinnati Bengals?</p><p>정답: Yes<br>기존 답변: No<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The New York Times article attributes the success of the Buffalo Bills&#x27; defense to Jordan Poyer&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S7&quot;,
+        &quot;text&quot;: &quot;What he has done, according to former Bills defensive coordinator Les Frazier, now an analyst for NFL Network, is enable his defense to be the best it can by lifting others through versatility, sacrifice, toughness and communication. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The Sporting News article suggests that the Baltimore Ravens&#x27; defense needs to improve before their game against the Cincinnati Bengals&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D8S3&quot;,
+        &quot;text&quot;: &quot;9:30 p.m.: Huge sack by the Bengals as BJ Hill gets to Allen at the Bills&#x27; 8. &quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q242: 답변 후 근거 번호 → 근거 번호와 기사 정보 (개선)</summary><p>Did TechCrunch report on Flipboard&#x27;s integration of the ActivityPub protocol before The Verge discussed the structure of the ActivityPub protocol in social media contexts?</p><p>정답: Yes<br>기존 답변: No<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The Verge discussed the structure of the ActivityPub protocol in social media contexts before TechCrunch reported on Flipboard&#x27;s integration of the ActivityPub protocol&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D7S1&quot;,
+        &quot;text&quot;: &quot;en by the World Wide Web Consortium (also known as the group more or less in charge of how the internet works). &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D10S7&quot;,
+        &quot;text&quot;: &quot;In the world of ActivityPub, every post everywhere is made up of a sender, a message, and a URL. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The Verge discussed the structure of the ActivityPub protocol in social media contexts before TechCrunch reported on Flipboard&#x27;s integration of the ActivityPub protocol&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D10S7&quot;,
+        &quot;text&quot;: &quot;In the world of ActivityPub, every post everywhere is made up of a sender, a message, and a URL. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D7S1&quot;,
+        &quot;text&quot;: &quot;en by the World Wide Web Consortium (also known as the group more or less in charge of how the internet works). &quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q272: 답변 후 근거 번호 → 근거 번호와 기사 정보 (개선)</summary><p>Did the Sporting News report on FC Cincinnati&#x27;s achievement before The Roar | Sports Writers Blog mentioned Aston Villa&#x27;s victory over Fulham?</p><p>정답: Yes<br>기존 답변: No<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The Sporting News reported on FC Cincinnati&#x27;s achievement before The Roar | Sports Writers Blog mentioned Aston Villa&#x27;s victory over Fulham&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S6&quot;,
+        &quot;text&quot;: &quot;FC Cincinnati won the Supporters&#x27; Shield as the regular season champion, confirmed on Wednesday despite suffering defeat. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D9S10&quot;,
+        &quot;text&quot;: &quot;Aston Villa moved to fifth, three points off the top, with their 3-1 win over Fulham at Villa Park, courtsey of an own goal from Antonee Robinson before strikes from John McGinn and Ollie Watkins.\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The Sporting News reported on FC Cincinnati&#x27;s achievement before The Roar | Sports Writers Blog mentioned Aston Villa&#x27;s victory over Fulham&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S6&quot;,
+        &quot;text&quot;: &quot;FC Cincinnati won the Supporters&#x27; Shield as the regular season champion, confirmed on Wednesday despite suffering defeat. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D9S10&quot;,
+        &quot;text&quot;: &quot;Aston Villa moved to fifth, three points off the top, with their 3-1 win over Fulham at Villa Park, courtsey of an own goal from Antonee Robinson before strikes from John McGinn and Ollie Watkins.\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q359: 답변 후 근거 번호 → 근거 번호와 기사 정보 (악화)</summary><p>After TechCrunch reported on November 6, 2023, that Google provided extensive evidence to counter Epic Games&#x27; claims in their antitrust battle, did the consistency of Google&#x27;s stance on antitrust issues remain unchanged according to a later report by TechCrunch on December 15, 2023, regarding a class action lawsuit filed by a news publisher against Google?</p><p>정답: Yes<br>기존 답변: Yes<br>비교 답변: No</p><pre>[
+  {
+    &quot;condition&quot;: &quot;Google provided extensive evidence to counter Epic Games&#x27; claims in their antitrust battle&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S1&quot;,
+        &quot;text&quot;: &quot;says Google’s Bard AI was trained on a dataset that included “news, magazine and digital publications,” citing both a 2023 report from the News Media Alliance and a Washington Post article about AI training data for reference. &quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;A class action lawsuit filed by a news publisher against Google on December 15, 2023, regarding a class action lawsuit filed by a news publisher against Google&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D6S2&quot;,
+        &quot;text&quot;: &quot;(The Post, which worked with researchers at the Allen Institute for AI, had found that News and Media sites were the third largest category of AI training data.)\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q839: 답변 후 근거 번호 → 근거 번호와 기사 정보 (악화)</summary><p>Was there no change in the focus of reporting on Uber from safety concerns to financial outcomes between the TechCrunch report on Uber&#x27;s safety measures published on October 13, 2023, and the TechCrunch report on Uber&#x27;s financial performance in the third quarter published on November 7, 2023?</p><p>정답: no<br>기존 답변: No<br>비교 답변: Yes</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The TechCrunch report on Uber&#x27;s safety measures published on October 13, 2023, focused on safety concerns, while the TechCrunch report on Uber&#x27;s financial performance in the third quarter published on November 7, 2023, focused on financial outcomes&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D3S1&quot;,
+        &quot;text&quot;: &quot;records are incomplete and often lack information about whether a person has been convicted of a crime.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D5S1&quot;,
+        &quot;text&quot;: &quot;nuance to the revenue figures that we need to consider as the rule-changes in question do affect startups that operate in related categories. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D6S1&quot;,
+        &quot;text&quot;: &quot;forced to shut down with its assets gobbled up by Flexport.\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The focus of reporting on Uber shifted from safety concerns to financial outcomes between the two reports&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D3S1&quot;,
+        &quot;text&quot;: &quot;records are incomplete and often lack information about whether a person has been convicted of a crime.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D5S1&quot;,
+        &quot;text&quot;: &quot;nuance to the revenue figures that we need to consider as the rule-changes in question do affect startups that operate in related categories. &quot;
+      },
+      {
+        &quot;id&quot;: &quot;D6S1&quot;,
+        &quot;text&quot;: &quot;forced to shut down with its assets gobbled up by Flexport.\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><details><summary>Q1217: 답변 후 근거 번호 → 근거 번호와 기사 정보 (악화)</summary><p>After TechCrunch reported on Biden&#x27;s AI Executive Order as broad but lacking depth without corresponding legislation on October 31, 2023, and Music Business Worldwide shared concerns from the National Music Publishers Association about generative AI being a significant risk to the human creative class on November 30, 2023, is the stance of these two news sources on the need for regulatory measures for AI consistent or inconsistent?</p><p>정답: Consistent<br>기존 답변: consistent<br>비교 답변: Inconsistent</p><pre>[
+  {
+    &quot;condition&quot;: &quot;The two news sources have different stances on the need for regulatory measures for AI&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D1S3&quot;,
+        &quot;text&quot;: &quot;Given the state of the legislature and the fact that an incredibly contentious election period is upcoming, it will be a miracle if any substantive law whatsoever is passed in the near future, let alone a potentially divisive and complex bill like AI rules.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S9&quot;,
+        &quot;text&quot;: &quot;The NMPA’s submission, dated October 30, 2023, pulls no punches.\n\n&quot;
+      }
+    ]
+  },
+  {
+    &quot;condition&quot;: &quot;The two news sources have different stances on the need for regulatory measures for AI&quot;,
+    &quot;sentences&quot;: [
+      {
+        &quot;id&quot;: &quot;D1S3&quot;,
+        &quot;text&quot;: &quot;Given the state of the legislature and the fact that an incredibly contentious election period is upcoming, it will be a miracle if any substantive law whatsoever is passed in the near future, let alone a potentially divisive and complex bill like AI rules.\n\n&quot;
+      },
+      {
+        &quot;id&quot;: &quot;D4S9&quot;,
+        &quot;text&quot;: &quot;The NMPA’s submission, dated October 30, 2023, pulls no punches.\n\n&quot;
+      }
+    ]
+  }
+]</pre><p>위 문장은 모델이 제시한 근거이다. 문장 번호 존재 여부와 실제 조건을 뒷받침하는지는 구분해야 한다.</p></details><h3>Top-40 대비 입력 절감과 근거 손실</h3><div class="scroll"><table><thead><tr><th>방법</th><th>입력 토큰 절감 (%)</th><th>모든 근거 보존 차이 (%p)</th></tr></thead><tbody><tr><td>고정 Top-5</td><td>86.89</td><td>-39.50</td></tr><tr><td>고정 Top-10</td><td>74.52</td><td>-32.00</td></tr><tr><td>고정 Top-11</td><td>72.04</td><td>-31.00</td></tr><tr><td>고정 Top-12</td><td>69.50</td><td>-29.00</td></tr><tr><td>고정 Top-13</td><td>67.01</td><td>-28.50</td></tr><tr><td>고정 Top-14</td><td>64.56</td><td>-27.50</td></tr><tr><td>고정 Top-20</td><td>49.70</td><td>-21.00</td></tr><tr><td>고정 Top-40</td><td>0.00</td><td>0.00</td></tr><tr><td>답변 후 근거 번호</td><td>67.26</td><td>-32.00</td></tr><tr><td>질문 조건 지시와 JSON</td><td>73.94</td><td>-32.00</td></tr><tr><td>근거 번호와 기사 정보</td><td>64.64</td><td>-32.00</td></tr></tbody></table></div><details><summary>같은 입력량의 고정 기준선</summary><pre>{
+  &quot;fixed_k&quot;: [
+    5,
+    10,
+    11,
+    12,
+    13,
+    14,
+    20,
+    40
+  ],
+  &quot;brackets&quot;: {
+    &quot;citation10&quot;: {
+      &quot;mean_tokens&quot;: 3767.57,
+      &quot;lower_k&quot;: 12,
+      &quot;upper_k&quot;: 13,
+      &quot;mean_chunk_count&quot;: 10
+    },
+    &quot;task_json10&quot;: {
+      &quot;mean_tokens&quot;: 2998.545,
+      &quot;lower_k&quot;: 10,
+      &quot;upper_k&quot;: 11,
+      &quot;mean_chunk_count&quot;: 10
+    },
+    &quot;citation_meta10&quot;: {
+      &quot;mean_tokens&quot;: 4068.75,
+      &quot;lower_k&quot;: 13,
+      &quot;upper_k&quot;: 14,
+      &quot;mean_chunk_count&quot;: 10
+    }
+  },
+  &quot;means&quot;: {
+    &quot;1&quot;: 382.98,
+    &quot;2&quot;: 660.51,
+    &quot;3&quot;: 938.435,
+    &quot;4&quot;: 1218.7,
+    &quot;5&quot;: 1508.915,
+    &quot;6&quot;: 1793.28,
+    &quot;7&quot;: 2077.535,
+    &quot;8&quot;: 2362.2,
+    &quot;9&quot;: 2647.605,
+    &quot;10&quot;: 2931.58,
+    &quot;11&quot;: 3216.66,
+    &quot;12&quot;: 3509.785,
+    &quot;13&quot;: 3795.985,
+    &quot;14&quot;: 4078.05,
+    &quot;15&quot;: 4360.925,
+    &quot;16&quot;: 4645.515,
+    &quot;17&quot;: 4933.795,
+    &quot;18&quot;: 5217.21,
+    &quot;19&quot;: 5498.535,
+    &quot;20&quot;: 5787.2,
+    &quot;21&quot;: 6074.16,
+    &quot;22&quot;: 6364.32,
+    &quot;23&quot;: 6649.465,
+    &quot;24&quot;: 6935.59,
+    &quot;25&quot;: 7218.43,
+    &quot;26&quot;: 7503.505,
+    &quot;27&quot;: 7790.61,
+    &quot;28&quot;: 8079.15,
+    &quot;29&quot;: 8364.2,
+    &quot;30&quot;: 8647.33,
+    &quot;31&quot;: 8930.5,
+    &quot;32&quot;: 9216.42,
+    &quot;33&quot;: 9501.27,
+    &quot;34&quot;: 9786.765,
+    &quot;35&quot;: 10070.635,
+    &quot;36&quot;: 10360.81,
+    &quot;37&quot;: 10648.92,
+    &quot;38&quot;: 10934.855,
+    &quot;39&quot;: 11220.825,
+    &quot;40&quot;: 11505.795
+  }
+}</pre></details><details><summary>고정 Top-1~40 토큰과 근거 보존 전체 추세</summary><div class="scroll"><table><thead><tr><th>k</th><th>평균 토큰</th><th>모든 근거 (%)</th><th>평균 근거 (%)</th></tr></thead><tbody><tr><td>1</td><td>383.0</td><td>0.00</td><td>10.33</td></tr><tr><td>2</td><td>660.5</td><td>0.50</td><td>14.50</td></tr><tr><td>3</td><td>938.4</td><td>1.50</td><td>19.54</td></tr><tr><td>4</td><td>1,218.7</td><td>3.00</td><td>23.00</td></tr><tr><td>5</td><td>1,508.9</td><td>4.50</td><td>26.62</td></tr><tr><td>6</td><td>1,793.3</td><td>5.50</td><td>28.71</td></tr><tr><td>7</td><td>2,077.5</td><td>9.00</td><td>32.25</td></tr><tr><td>8</td><td>2,362.2</td><td>9.50</td><td>33.75</td></tr><tr><td>9</td><td>2,647.6</td><td>10.50</td><td>35.75</td></tr><tr><td>10</td><td>2,931.6</td><td>12.00</td><td>38.08</td></tr><tr><td>11</td><td>3,216.7</td><td>13.00</td><td>39.79</td></tr><tr><td>12</td><td>3,509.8</td><td>15.00</td><td>42.46</td></tr><tr><td>13</td><td>3,796.0</td><td>15.50</td><td>43.71</td></tr><tr><td>14</td><td>4,078.1</td><td>16.50</td><td>44.62</td></tr><tr><td>15</td><td>4,360.9</td><td>17.50</td><td>45.71</td></tr><tr><td>16</td><td>4,645.5</td><td>19.50</td><td>46.79</td></tr><tr><td>17</td><td>4,933.8</td><td>20.50</td><td>47.62</td></tr><tr><td>18</td><td>5,217.2</td><td>21.50</td><td>49.67</td></tr><tr><td>19</td><td>5,498.5</td><td>22.50</td><td>51.08</td></tr><tr><td>20</td><td>5,787.2</td><td>23.00</td><td>51.88</td></tr><tr><td>21</td><td>6,074.2</td><td>24.00</td><td>52.92</td></tr><tr><td>22</td><td>6,364.3</td><td>26.50</td><td>55.00</td></tr><tr><td>23</td><td>6,649.5</td><td>28.00</td><td>56.50</td></tr><tr><td>24</td><td>6,935.6</td><td>29.50</td><td>58.63</td></tr><tr><td>25</td><td>7,218.4</td><td>29.50</td><td>59.17</td></tr><tr><td>26</td><td>7,503.5</td><td>31.50</td><td>60.12</td></tr><tr><td>27</td><td>7,790.6</td><td>33.00</td><td>61.25</td></tr><tr><td>28</td><td>8,079.1</td><td>34.00</td><td>61.83</td></tr><tr><td>29</td><td>8,364.2</td><td>36.00</td><td>62.96</td></tr><tr><td>30</td><td>8,647.3</td><td>37.00</td><td>63.79</td></tr><tr><td>31</td><td>8,930.5</td><td>37.50</td><td>64.38</td></tr><tr><td>32</td><td>9,216.4</td><td>38.00</td><td>64.83</td></tr><tr><td>33</td><td>9,501.3</td><td>39.00</td><td>65.58</td></tr><tr><td>34</td><td>9,786.8</td><td>40.00</td><td>66.25</td></tr><tr><td>35</td><td>10,070.6</td><td>41.00</td><td>66.67</td></tr><tr><td>36</td><td>10,360.8</td><td>41.00</td><td>66.67</td></tr><tr><td>37</td><td>10,648.9</td><td>42.00</td><td>67.29</td></tr><tr><td>38</td><td>10,934.9</td><td>42.50</td><td>67.79</td></tr><tr><td>39</td><td>11,220.8</td><td>43.50</td><td>68.67</td></tr><tr><td>40</td><td>11,505.8</td><td>44.00</td><td>69.29</td></tr></tbody></table></div></details><h2>해석 범위</h2><p>EM 상승만으로 근거를 올바르게 연결했다고 단정하지 않는다. unknown 감소, Yes/No 편향, 답변 형식 개선을 구분하고 실제 근거 문장과 답변을 대조한다. 문장 번호가 유효하다는 사실은 의미상 지지를 보장하지 않는다. 동일한 정답 수라도 개선된 질문과 악화된 질문을 따로 기록한다. 이번 실험은 한 모델과 한 데이터셋에서의 결과이며, 새 200질문도 기존 질문과 기사나 주제를 공유할 수 있다.</p><p>오프라인 시작 비용: {&quot;input_cache_load_seconds&quot;: 0.45068445801734924, &quot;bm25_offline_index_seconds&quot;: 0.32112374994903803, &quot;recorded_at&quot;: &quot;2026-12-01T18:33:36.698683+09:00&quot;}</p><h2>관련 연구</h2><ul><li><a href="https://data-scientist-jeong.tistory.com/55">https://data-scientist-jeong.tistory.com/55</a></li><li><a href="https://arxiv.org/html/2312.10997v5">https://arxiv.org/html/2312.10997v5</a></li><li><a href="https://aclanthology.org/2023.emnlp-main.398/">https://aclanthology.org/2023.emnlp-main.398/</a></li><li><a href="https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf">https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf</a></li><li><a href="https://www.anthropic.com/research/contextual-retrieval">https://www.anthropic.com/research/contextual-retrieval</a></li><li><a href="https://arxiv.org/abs/2307.03172">https://arxiv.org/abs/2307.03172</a></li></ul></main></body></html>

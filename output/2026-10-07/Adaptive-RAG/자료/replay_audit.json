@@ -1,0 +1,200 @@
+[
+  {
+    "dataset": "2wikimultihopqa",
+    "route": "A",
+    "em": 0.26,
+    "f1": 0.2969202353202354,
+    "steps": 0.0,
+    "official_em": 0.26,
+    "official_f1": 0.297,
+    "em_matches_round3": true,
+    "f1_matches_round3": true
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "route": "B",
+    "em": 0.4,
+    "f1": 0.45700908149821196,
+    "steps": 1.0,
+    "official_em": 0.4,
+    "official_f1": 0.459,
+    "em_matches_round3": true,
+    "f1_matches_round3": false
+  },
+  {
+    "dataset": "2wikimultihopqa",
+    "route": "C",
+    "em": 0.47,
+    "f1": 0.558271352560483,
+    "steps": 4.166,
+    "official_em": 0.474,
+    "official_f1": 0.564,
+    "em_matches_round3": false,
+    "f1_matches_round3": false
+  },
+  {
+    "dataset": "hotpotqa",
+    "route": "A",
+    "em": 0.166,
+    "f1": 0.2270882395382396,
+    "steps": 0.0,
+    "official_em": 0.168,
+    "official_f1": 0.223,
+    "em_matches_round3": false,
+    "f1_matches_round3": false
+  },
+  {
+    "dataset": "hotpotqa",
+    "route": "B",
+    "em": 0.344,
+    "f1": 0.4615068431568434,
+    "steps": 1.0,
+    "official_em": 0.344,
+    "official_f1": 0.451,
+    "em_matches_round3": true,
+    "f1_matches_round3": false
+  },
+  {
+    "dataset": "hotpotqa",
+    "route": "C",
+    "em": 0.446,
+    "f1": 0.5654266955266957,
+    "steps": 5.532,
+    "official_em": 0.448,
+    "official_f1": 0.558,
+    "em_matches_round3": false,
+    "f1_matches_round3": false
+  },
+  {
+    "dataset": "musique",
+    "route": "A",
+    "em": 0.024,
+    "f1": 0.10372738927738923,
+    "steps": 0.0,
+    "official_em": 0.024,
+    "official_f1": 0.097,
+    "em_matches_round3": true,
+    "f1_matches_round3": false
+  },
+  {
+    "dataset": "musique",
+    "route": "B",
+    "em": 0.118,
+    "f1": 0.21501104409866037,
+    "steps": 1.0,
+    "official_em": 0.118,
+    "official_f1": 0.215,
+    "em_matches_round3": true,
+    "f1_matches_round3": true
+  },
+  {
+    "dataset": "musique",
+    "route": "C",
+    "em": 0.206,
+    "f1": 0.3060566547831254,
+    "steps": 3.6,
+    "official_em": 0.208,
+    "official_f1": 0.305,
+    "em_matches_round3": false,
+    "f1_matches_round3": false
+  },
+  {
+    "dataset": "nq",
+    "route": "A",
+    "em": 0.142,
+    "f1": 0.1902747474747475,
+    "steps": 0.0,
+    "official_em": 0.142,
+    "official_f1": 0.19,
+    "em_matches_round3": true,
+    "f1_matches_round3": true
+  },
+  {
+    "dataset": "nq",
+    "route": "B",
+    "em": 0.378,
+    "f1": 0.4728230044539984,
+    "steps": 1.0,
+    "official_em": 0.378,
+    "official_f1": 0.473,
+    "em_matches_round3": true,
+    "f1_matches_round3": true
+  },
+  {
+    "dataset": "nq",
+    "route": "C",
+    "em": 0.386,
+    "f1": 0.47818936043316845,
+    "steps": 5.044,
+    "official_em": 0.386,
+    "official_f1": 0.478,
+    "em_matches_round3": true,
+    "f1_matches_round3": true
+  },
+  {
+    "dataset": "squad",
+    "route": "A",
+    "em": 0.036,
+    "f1": 0.10465712900192636,
+    "steps": 0.0,
+    "official_em": 0.036,
+    "official_f1": 0.105,
+    "em_matches_round3": true,
+    "f1_matches_round3": true
+  },
+  {
+    "dataset": "squad",
+    "route": "B",
+    "em": 0.278,
+    "f1": 0.39275881497587395,
+    "steps": 1.0,
+    "official_em": 0.278,
+    "official_f1": 0.393,
+    "em_matches_round3": true,
+    "f1_matches_round3": true
+  },
+  {
+    "dataset": "squad",
+    "route": "C",
+    "em": 0.244,
+    "f1": 0.35586151024447704,
+    "steps": 4.522,
+    "official_em": 0.244,
+    "official_f1": 0.356,
+    "em_matches_round3": true,
+    "f1_matches_round3": true
+  },
+  {
+    "dataset": "trivia",
+    "route": "A",
+    "em": 0.25,
+    "f1": 0.31752637268073386,
+    "steps": 0.0,
+    "official_em": 0.25,
+    "official_f1": 0.318,
+    "em_matches_round3": true,
+    "f1_matches_round3": true
+  },
+  {
+    "dataset": "trivia",
+    "route": "B",
+    "em": 0.536,
+    "f1": 0.6240817182817182,
+    "steps": 1.0,
+    "official_em": 0.536,
+    "official_f1": 0.624,
+    "em_matches_round3": true,
+    "f1_matches_round3": true
+  },
+  {
+    "dataset": "trivia",
+    "route": "C",
+    "em": 0.538,
+    "f1": 0.6243068709068705,
+    "steps": 5.28,
+    "official_em": 0.538,
+    "official_f1": 0.624,
+    "em_matches_round3": true,
+    "f1_matches_round3": true
+  }
+]

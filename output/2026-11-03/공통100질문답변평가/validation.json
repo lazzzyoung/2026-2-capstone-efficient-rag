@@ -1,0 +1,30 @@
+{
+  "logical_results": 1200,
+  "unique_generation_calls": 1083,
+  "complete_questions": 100,
+  "source_hashes_match": true,
+  "token_parity_all": true,
+  "cache_empty_all": true,
+  "selection_and_compression_parity_all": true,
+  "preprocessing_records": 1200,
+  "truncated_outputs": 19,
+  "shared_results": 117,
+  "timing_anomaly_calls": 1,
+  "timing_excluded_question_ids": [
+    1598
+  ],
+  "matched_timing_questions": 99,
+  "script_hashes": {
+    "experiments/answer_eval100_20261103/run.py": "cced2b427e9266aa35d469e2ab03bf2a81da018da70c4678798401f1a7ab40c2",
+    "experiments/answer_eval100_20261103/benchmark.py": "5a7db69cb3a441a257bbe4ea516520b0d2478a42d5234727a132eb33458d781b",
+    "experiments/answer_eval100_20261103/stop.py": "0039bf9c293d0be4831e17b07bdae03c9bb64033755acd84dda76a809c2ce728",
+    "experiments/answer_eval100_20261103/launch.py": "239f77a204f43c396ff98ef187a625a1d56b9078ca7d9a5d53922d3560209bb6",
+    "experiments/answer_eval100_20261103/pipeline.py": "01900d3b31b7e217e7a95883b31337a677714720d2143db0621ac3621fef7fab",
+    "experiments/answer_eval100_20261103/long_inputs.py": "76440b827c7678af56a20d980747f3884614ce2f537d693db575b8919f7e42c3",
+    "experiments/answer_eval100_20261103/doctor.py": "313b4567e772ef2295229a6be6716f2512b4ff5404764e7c501acf7ef2b3ce56",
+    "experiments/answer_eval100_20261103/report.py": "68a5312c987cf3d4aebda16b03dd653820b2f5ed03933b47b5eb7c2ca6e1e8a4",
+    "experiments/answer_eval100_20261103/prepare.py": "a61aa08e53bc04721e45180b164f73a9557fab1ee2668b6fb97251262ce7625d",
+    "experiments/answer_eval100_20261103/analyze.py": "df26fb96d99415d354f5e598f13465f48dfa0f845e25d902a9c08a9ade9693c4",
+    "experiments/answer_eval100_20261103/status.py": "14e77d4066567042aa2bc808bc1ec0687c69ba3b3ccf019036f5c471c20575a5"
+  }
+}

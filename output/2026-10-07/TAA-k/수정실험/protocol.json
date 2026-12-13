@@ -1,0 +1,65 @@
+{
+  "id": "TAA-k-full-window-2026-10-07",
+  "created_at": "2026-10-07T06:14:06.391562+00:00",
+  "status": "Exploratory: previously inspected 2189 queries; not fresh-test confirmation or official paper reproduction.",
+  "scope": "TAA-k only; original implementation audit, one change, hypothesis assessment, project implication; no LLM answer generation, new retrieval, further variants or combinations.",
+  "observation": "Original knee=1 for 1531/2189 queries; radius=8 permits cutoff 1..9. All evidence 257/2189 versus Top10 281/2189 at almost identical mean tokens.",
+  "question1": "Does expanding the cutoff search recover gold evidence that was outside the original window?",
+  "question2": "Does any gain remain useful after accounting for extra prompt tokens and selector computation?",
+  "intervention": {
+    "only_change": "candidate cutoff search bounds",
+    "original": "knee +/- floor(sqrt(N*log10(N)))",
+    "variant": "full legal range 1..N-5 (1..35 for N=40)",
+    "unchanged": [
+      "knee helper retained",
+      "same official evtCvmWindowTruncation function",
+      "same raw scores and ranking",
+      "same genpareto.fit(loc=0) call: loc is an initial value, not fixed",
+      "same sample-scaled CvM statistic",
+      "same first strict-minimum tie and exception fallback",
+      "same n>=5 tail requirement",
+      "same prefix output"
+    ]
+  },
+  "expected": "A wider window can reach later evidence and may recover losses; fitting more candidates must cost more. It may also choose earlier cutoffs and lose previously kept evidence.",
+  "fixed": {
+    "queries": 2189,
+    "topN": 40,
+    "retriever": "MiniLM cosine",
+    "chunk_tokens": 256,
+    "overlap_tokens": 32,
+    "precision": "stored float32 scores converted to float64",
+    "threads": 1,
+    "seed": 20261007,
+    "bootstrap": 10000
+  },
+  "controls": {
+    "fixed_topk": "reuse audited CAR study Top1..40 exact prompt/evidence arrays",
+    "raw": "reconstruct unchanged local-window selection from same full-window fit trace for all queries; direct replay on a seeded sample",
+    "timing": "32 seeded questions, two methods, three repeats, per-query median, alternated order, warmed; inference/LLM excluded"
+  },
+  "decisions": {
+    "question1": "Recovery mechanism observed if >=1 query with all gold in Top40 has required cutoff beyond original effective max, within expanded max, and becomes fully retained; report count, denominator and net wins/losses, not universal proof.",
+    "retention_gain": "Gain supported in this sample only if paired 95% bootstrap lower bound on all-evidence difference is >0; otherwise report uncertainty/no gain.",
+    "practical": "Use fixed-k curve to bracket expanded mean prompt tokens. Predefined conservative comparison is nearest fixed-k with mean tokens <= expanded method. If paired 95% lower bound of retention difference vs this cheaper fixed-k is <=0, do not claim an efficiency advantage. Time is separately reported, no hidden waiver.",
+    "interpolation": "Adjacent fixed-k interpolation is descriptive, not an executed method.",
+    "stop": "One variant only. Preserve negative outcomes; do not modify knee orientation, GPD location, score statistic, minimum cutoff, tail size or retrieval after seeing results."
+  },
+  "limitations": [
+    "Top40 all-gold ceiling 869/2189; cutoff<=35 additionally limits recoverability",
+    "Need distinguish candidate-window reachability from chosen-cutoff success",
+    "Original dataset/encoder/relevance labels differ",
+    "Gold retention is not answer accuracy; copied news topics are not independent",
+    "Wider-window variant removes TAA-k localization benefit and is a diagnostic ablation, not author-endorsed improvement"
+  ],
+  "provenance": {
+    "taak/taak.py": "dfb960ca444e10373d11186d6fdb1dff1cd2fb07f25836d55c8a7ffa10b1a95f",
+    "taak/sources/official/TAA-k.py": "224a23392dde513f880889a2b23ed61c8fc323aeb0ea2046fd809ddfca2bcf97",
+    "taak/sources/official/reranker.py": "799a82a6c9b6326372652329cd78d6b8efa4dec645f248432799608d21908310",
+    "taak/results/full/per_query.csv": "a22230ad23275b8cc5d13b23efd21e136ec53624576eb7b34aba4c4ba949193e",
+    "taak/results/full/details.jsonl": "7adaa283ae6297f01815852e99894e3c9b48ba0a889da4df55e706bb039c204a",
+    "car/results/multihop_top40/retrievals.jsonl": "95f350d1c8615215d19d4dc124ac2245d15c7074f9b98d961cd6ef019cf1bc6c",
+    "car/multihop_data/cache/chunks.jsonl": "bd2f6df30a48156ab35b0466fb64d85583c5705b0b9a5be355da97155fc57f82",
+    "car_study/results/fixed_topk.npz": "7b92271c39089ded6c48cae843d642898cdaae4f146eb3f365053c59658a6163"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "completed_at": "2026-10-29T11:22:32.497193+09:00",
+  "requests": 14,
+  "generation_scope": "development smoke only",
+  "model_unloaded": true
+}

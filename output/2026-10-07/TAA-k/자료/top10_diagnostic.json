@@ -1,0 +1,14 @@
+{
+  "n": 2189,
+  "top10_all": 281,
+  "top10_all_rate": 0.12836911831886708,
+  "top10_fact_recall": 0.39873610476625554,
+  "top10_tokens": 2906.5650982183647,
+  "taak_wins_top10": 98,
+  "taak_loses_top10": 122,
+  "knee1_n": 1531,
+  "knee1_all": 107,
+  "top40_success_need_more_than10": 588,
+  "top40_success_need_more_than20": 346,
+  "top40_success_need_more_than35": 76
+}

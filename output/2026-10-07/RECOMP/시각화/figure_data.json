@@ -1,0 +1,171 @@
+{
+  "n": 2189,
+  "transitions": {
+    "dedup_s108": [
+      [
+        468,
+        0
+      ],
+      [
+        1,
+        1720
+      ]
+    ],
+    "dedup_budget2905": [
+      [
+        246,
+        0
+      ],
+      [
+        6,
+        1937
+      ]
+    ],
+    "dedup_budget5746": [
+      [
+        462,
+        0
+      ],
+      [
+        3,
+        1724
+      ]
+    ]
+  },
+  "evidence_loss_counts": {
+    "Top-40": [
+      869,
+      0,
+      1320
+    ],
+    "Top-20": [
+      523,
+      346,
+      1320
+    ],
+    "Top-10": [
+      281,
+      588,
+      1320
+    ],
+    "Top-5": [
+      122,
+      747,
+      1320
+    ],
+    "RECOMP · 중복 허용 108문장": [
+      468,
+      401,
+      1320
+    ],
+    "RECOMP · 중복 제거 108문장": [
+      469,
+      400,
+      1320
+    ]
+  },
+  "count_comparisons": {
+    "2": {
+      "wins": 2,
+      "losses": 0,
+      "delta_pp": 0.09136592051164916,
+      "ci95_pp": [
+        0.0,
+        0.22841480127912286
+      ]
+    },
+    "4": {
+      "wins": 0,
+      "losses": 0,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "8": {
+      "wins": 0,
+      "losses": 0,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "16": {
+      "wins": 1,
+      "losses": 0,
+      "delta_pp": 0.04568296025582458,
+      "ci95_pp": [
+        0.0,
+        0.13704888076747374
+      ]
+    },
+    "32": {
+      "wins": 3,
+      "losses": 0,
+      "delta_pp": 0.13704888076747374,
+      "ci95_pp": [
+        0.0,
+        0.31978072179077205
+      ]
+    },
+    "53": {
+      "wins": 8,
+      "losses": 0,
+      "delta_pp": 0.3654636820465966,
+      "ci95_pp": [
+        0.13704888076747374,
+        0.6395614435815441
+      ]
+    },
+    "64": {
+      "wins": 3,
+      "losses": 0,
+      "delta_pp": 0.13704888076747374,
+      "ci95_pp": [
+        0.0,
+        0.31978072179077205
+      ]
+    },
+    "108": {
+      "wins": 1,
+      "losses": 0,
+      "delta_pp": 0.04568296025582458,
+      "ci95_pp": [
+        0.0,
+        0.13704888076747374
+      ]
+    },
+    "128": {
+      "wins": 4,
+      "losses": 0,
+      "delta_pp": 0.1827318410232983,
+      "ci95_pp": [
+        0.04568296025582458,
+        0.3654636820465966
+      ]
+    }
+  },
+  "timing_108": {
+    "raw_s108": {
+      "mean_ms": 34.352873625,
+      "p95_ms": 40.44767485
+    },
+    "dedup_s108": {
+      "mean_ms": 34.9337526875,
+      "p95_ms": 44.637054649999996
+    },
+    "top20": {
+      "mean_ms": 0.00012721884375,
+      "p95_ms": 0.0001373186
+    }
+  },
+  "paper_source": "https://arxiv.org/html/2310.04408v1#S5.T2",
+  "source_sha256": {
+    "experiments/recomp_count_study/results/per_query.csv": "7da126173251f49f10af60d0dfa34e6dc3e988a2d51733f5dcbf1b98f4b8fb8b",
+    "experiments/recomp_study/results/per_query.csv": "d93c04879a14f6530cb0e1aa6f5e25fc5e2e0c9c6f06fa0eb8bd8ea972dbb0ae",
+    "experiments/car_study/results/fixed_topk.npz": "7b92271c39089ded6c48cae843d642898cdaae4f146eb3f365053c59658a6163",
+    "experiments/recomp_count_study/results/timing.json": "a063c43fd8469701aee8aad5aade04a934a75664533b2f6021f5586bf321f1fa"
+  }
+}

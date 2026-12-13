@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "pages": [
+    "index.html",
+    "종합비교/index.html",
+    "CAR/index.html",
+    "TAA-k/index.html",
+    "공통기준/index.html",
+    "RECOMP/index.html",
+    "DPS/index.html",
+    "LongLLMLingua/index.html",
+    "Adaptive-RAG/index.html"
+  ],
+  "all_local_links_exist": true,
+  "CAR_reading_order": "technology → paper → our experiment → comparison → modification → meaning",
+  "check_scope": "report structure and links; does not execute experiments"
+}

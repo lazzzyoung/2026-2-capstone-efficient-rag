@@ -1,0 +1,17 @@
+{
+  "model": "llama3.2:latest",
+  "created_at": "2026-10-29T02:15:51.818434Z",
+  "response": "OK.",
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3058604625,
+  "load_duration": 2888646500,
+  "prompt_eval_count": 14,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 102058000,
+  "eval_count": 3,
+  "eval_duration": 61311000,
+  "expected_prompt_tokens": 14,
+  "client_wall_seconds": 3.0610115000163205,
+  "token_count_match": true
+}

@@ -1,0 +1,50 @@
+{
+  "paper": "Tail-Aware Adaptive-k: Query-Adaptive Context Selection for Retrieval-Augmented Generation",
+  "url": "https://arxiv.org/html/2606.11907v1",
+  "purpose": "Locate likely cutoff by score geometry; test a local window to reduce computation.",
+  "paper_setup": {
+    "datasets": [
+      "WebQuestions",
+      "2WikiMultiHopQA",
+      "MuSiQue"
+    ],
+    "labels": "exact answer-string match in candidate documents",
+    "embedding": "bailian-text-embedding-v4, 64 dimensions",
+    "hardware": "NVIDIA A800",
+    "retrieval_f1": [
+      65.86,
+      65.81,
+      66.34
+    ],
+    "oracle_f1": [
+      68.75,
+      67.79,
+      68.38
+    ],
+    "answer_accuracy": [
+      79.66,
+      58.56,
+      46.67
+    ],
+    "paper_ablation_ms": {
+      "global": 40.59,
+      "localized": 4.03
+    }
+  },
+  "our_differences": [
+    "MultiHop-RAG, MiniLM, frozen Top40 chunk candidates",
+    "strict source-specific gold facts",
+    "CPU and different Python/library versions",
+    "No answer generation",
+    "executable code prioritized where printed formulas differ"
+  ],
+  "code_audit": [
+    "knee helper unchanged",
+    "radius uses log10, floor: 8 for N40",
+    "GPD loc=0 is initial, not fixed",
+    "CvM statistic, not p value",
+    "minimum tail size 5",
+    "k retains first k documents; tail begins at zero-based k"
+  ],
+  "local_paper_sha256": "4db0513c67d1d3375b93e68d9ef3a6c236d332cb019f259626292880e16e7bcc"
+}

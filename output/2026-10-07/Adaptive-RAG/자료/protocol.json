@@ -1,0 +1,52 @@
+{
+  "frozen_at": "2026-10-07T08:51:43.074865+00:00",
+  "official_commit": "0c88670af8707667eb5c1163151bb5ce61b14acb",
+  "model": "google-t5/t5-small",
+  "model_revision": "df1b051c49625cf57a3d0d8d3863ed4d13564fe4",
+  "scope": "T5-small route classifier + replay of author released FLAN-T5-XL route outcomes; no new LLM answer generation",
+  "deviations": [
+    "T5-small rather than primary T5-large; Small is paper Table 6 variant",
+    "local training loop port for current transformers; 15 epochs, lr3e-5, batch32, max384, AdamW, linear decay",
+    "20% stratified holdout from official training; official silver/valid contains test outcomes and is not used for model selection",
+    "A/B/C first-token constrained decision rather than unconstrained multi-token decode"
+  ],
+  "training_seed": 20261007,
+  "baseline": "argmax normalized first-token A/B/C probabilities",
+  "hypothesis": "For low-confidence A/B decisions, switching only those queries to C recovers cached answer quality at additional retrieval cost. Same-route-count random controls test whether confidence identifies better questions.",
+  "modification": {
+    "only_change": "A or B with max probability < 0.60 -> C",
+    "threshold": 0.6,
+    "test_tuning": false
+  },
+  "evaluation": [
+    "all 3000 official test queries, 500 per dataset",
+    "saved answer EM, token overlap F1, substring Acc using official scoring where possible",
+    "author recorded retrieval steps; not API call count, not local wall time",
+    "route distribution and confidence, confusion on answerable subset",
+    "paired stratified bootstrap CI 2000, seed20261007",
+    "same route counts random reassignment 1000 permutations",
+    "local router mean/p95 latency CPU1 same32queries 3repeats",
+    "route-only predictions on frozen MultiHop-RAG2189: no optimal-route ground truth or answer results"
+  ],
+  "comparators": [
+    "all A",
+    "all B",
+    "all C",
+    "argmax router",
+    "confidence fallback",
+    "same-route-count random control",
+    "oracle cheapest successful route with B fallback if all fail (diagnostic only)"
+  ],
+  "tokens": "full input prompts absent; no measured dollar/token claim; question tokens measured separately",
+  "next_answer_evaluation": "deferred until six-method review",
+  "source_hashes": {
+    "processed_data.tar.gz": "6482d1c567f7a9f169e96f01c1c5c85328026c8c8c88f2116f48482c2a1c7db9",
+    "predictions.tar.gz": "56f49ead6689ae85020662592bb1ee24aaf73573fa4cb51a8fec56d2b1d987f8",
+    "data.tar.gz": "9c044a3977460040f9cf88128713718f036e551a9571bd4cd7df2861a28c0902"
+  },
+  "audit_clarifications": [
+    "One duplicated normalized question in training stays in a single split; retain original records.",
+    "Uniform SQuAD EM/F1 helpers from official repository used on processed spans. Some original native metrics differ, so no direct paper-score equality claim. Recomputed EM matches all 9000 official correct-route flags.",
+    "Additional random-upgrade control preserves baseline and upgrade counts within A/B; not an exactly step-budget-matched control."
+  ]
+}

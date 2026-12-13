@@ -1,0 +1,13 @@
+{
+  "state": "stopped_by_user",
+  "updated_at": "2026-10-23T01:52:55.087359+00:00",
+  "pid": 6648,
+  "timing_completed": 350,
+  "timing_total": 384,
+  "quality_completed": 96,
+  "quality_total": 8756,
+  "threads": 1,
+  "stopped_at": "2026-10-23T01:53:37.826229+00:00",
+  "stop_reason": "User requested CPU experiment stop",
+  "process_running": false
+}

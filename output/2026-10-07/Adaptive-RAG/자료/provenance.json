@@ -1,0 +1,12 @@
+{
+  "files": {
+    "models/router-best/model.safetensors": "20da0216ce03c7b4da4679009de5774440701f615c31fc3883e7c99fdc3346e2",
+    "train_router.py": "789f4581577cb1b5826767e67d7911f5ae336ff25fc7d50996881372085cb911",
+    "infer_router.py": "62a248eda94041699c55133afc20036ae948a6c6b0316c9c6295867d0997c78d",
+    "prepare_replay.py": "cc18c64a6910e4c39db70d9603a7c29b087e73e323c9c83261ef0abfee06da1c",
+    "analyze.py": "e168188df51c6f8300b744d1c1d5ff73d3eecdf62e316afd2bff675a59602ead",
+    "sources/tree.json": "fe8a48c300d28dc2455eecda8cfa097e020d55f1109fed48c7ed38173bdfcd32"
+  },
+  "official_commit": "0c88670af8707667eb5c1163151bb5ce61b14acb",
+  "model_revision": "df1b051c49625cf57a3d0d8d3863ed4d13564fe4"
+}

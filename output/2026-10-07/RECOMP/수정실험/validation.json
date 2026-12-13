@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "queries": 2189,
+  "validated_selection_rows": 26268,
+  "unchanged_baseline_replay_rows": 13134,
+  "same_source_dedup_cross_source_preserved": true,
+  "evidence_recomputed_for_every_selection": true,
+  "budgets_and_stable_prefix_verified": true,
+  "source_hashes_verified": true
+}

@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="851.04pt" height="451.811pt" viewBox="0 0 851.04 451.811" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-07T19:10:00.504010</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 451.811 
+L 851.04 451.811 
+L 851.04 0 
+L -0 0 
+z
+" style="fill: #172126"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 57.272 378.82 
+L 843.84 378.82 
+L 843.84 26.0304 
+L 57.272 26.0304 
+z
+" style="fill: #172126"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mfa1328453c" d="M 0 0 
+L 0 3.5 
+" style="stroke: #bdc9cf; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mfa1328453c" x="138.028982" y="378.82" style="fill: #bdc9cf; stroke: #bdc9cf; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: middle; fill: #bdc9cf" x="138.028982" y="396.512" transform="rotate(-0 138.028982 396.512)">2군집</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mfa1328453c" x="263.039789" y="378.82" style="fill: #bdc9cf; stroke: #bdc9cf; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: middle; fill: #bdc9cf" x="263.039789" y="396.512" transform="rotate(-0 263.039789 396.512)">3군집</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mfa1328453c" x="388.050596" y="378.82" style="fill: #bdc9cf; stroke: #bdc9cf; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: middle; fill: #bdc9cf" x="388.050596" y="396.512" transform="rotate(-0 388.050596 396.512)">4군집</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mfa1328453c" x="513.061404" y="378.82" style="fill: #bdc9cf; stroke: #bdc9cf; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: middle; fill: #bdc9cf" x="513.061404" y="396.512" transform="rotate(-0 513.061404 396.512)">5군집</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mfa1328453c" x="638.072211" y="378.82" style="fill: #bdc9cf; stroke: #bdc9cf; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: middle; fill: #bdc9cf" x="638.072211" y="396.512" transform="rotate(-0 638.072211 396.512)">6군집</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mfa1328453c" x="763.083018" y="378.82" style="fill: #bdc9cf; stroke: #bdc9cf; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: middle; fill: #bdc9cf" x="763.083018" y="396.512" transform="rotate(-0 763.083018 396.512)">7군집</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: middle; fill: #bdc9cf" x="450.556" y="415.104" transform="rotate(-0 450.556 415.104)">선택된 군집 수 K · 최종 전달 문서 수 C와 다름</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 57.272 378.82 
+L 843.84 378.82 
+" clip-path="url(#p48d2760dab)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <defs>
+       <path id="m91c5cd6b98" d="M 0 0 
+L -3.5 0 
+" style="stroke: #bdc9cf; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m91c5cd6b98" x="57.272" y="378.82" style="fill: #bdc9cf; stroke: #bdc9cf; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: end; fill: #bdc9cf" x="50.272" y="384.166" transform="rotate(-0 50.272 384.166)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <path d="M 57.272 317.994207 
+L 843.84 317.994207 
+" clip-path="url(#p48d2760dab)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m91c5cd6b98" x="57.272" y="317.994207" style="fill: #bdc9cf; stroke: #bdc9cf; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: end; fill: #bdc9cf" x="50.272" y="323.340207" transform="rotate(-0 50.272 323.340207)">20</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <path d="M 57.272 257.168414 
+L 843.84 257.168414 
+" clip-path="url(#p48d2760dab)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m91c5cd6b98" x="57.272" y="257.168414" style="fill: #bdc9cf; stroke: #bdc9cf; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: end; fill: #bdc9cf" x="50.272" y="262.514414" transform="rotate(-0 50.272 262.514414)">40</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13">
+      <path d="M 57.272 196.342621 
+L 843.84 196.342621 
+" clip-path="url(#p48d2760dab)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m91c5cd6b98" x="57.272" y="196.342621" style="fill: #bdc9cf; stroke: #bdc9cf; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: end; fill: #bdc9cf" x="50.272" y="201.688621" transform="rotate(-0 50.272 201.688621)">60</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <path d="M 57.272 135.516828 
+L 843.84 135.516828 
+" clip-path="url(#p48d2760dab)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m91c5cd6b98" x="57.272" y="135.516828" style="fill: #bdc9cf; stroke: #bdc9cf; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: end; fill: #bdc9cf" x="50.272" y="140.862828" transform="rotate(-0 50.272 140.862828)">80</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_17">
+      <path d="M 57.272 74.691034 
+L 843.84 74.691034 
+" clip-path="url(#p48d2760dab)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.15; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m91c5cd6b98" x="57.272" y="74.691034" style="fill: #bdc9cf; stroke: #bdc9cf; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: end; fill: #bdc9cf" x="50.272" y="80.037034" transform="rotate(-0 50.272 80.037034)">100</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: middle; fill: #bdc9cf" x="17.892" y="202.4252" transform="rotate(-90 17.892 202.4252)">전체 2,189질문 중 비율 (%)</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 93.025091 378.82 
+L 138.028982 378.82 
+L 138.028982 74.691034 
+L 93.025091 74.691034 
+z
+" clip-path="url(#p48d2760dab)" style="fill: #65dcc0"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 218.035898 378.82 
+L 263.039789 378.82 
+L 263.039789 378.82 
+L 218.035898 378.82 
+z
+" clip-path="url(#p48d2760dab)" style="fill: #65dcc0"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 343.046706 378.82 
+L 388.050596 378.82 
+L 388.050596 378.82 
+L 343.046706 378.82 
+z
+" clip-path="url(#p48d2760dab)" style="fill: #65dcc0"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 468.057513 378.82 
+L 513.061404 378.82 
+L 513.061404 378.82 
+L 468.057513 378.82 
+z
+" clip-path="url(#p48d2760dab)" style="fill: #65dcc0"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 593.06832 378.82 
+L 638.072211 378.82 
+L 638.072211 378.82 
+L 593.06832 378.82 
+z
+" clip-path="url(#p48d2760dab)" style="fill: #65dcc0"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 718.079128 378.82 
+L 763.083018 378.82 
+L 763.083018 378.82 
+L 718.079128 378.82 
+z
+" clip-path="url(#p48d2760dab)" style="fill: #65dcc0"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 138.028982 378.82 
+L 183.032872 378.82 
+L 183.032872 129.153599 
+L 138.028982 129.153599 
+z
+" clip-path="url(#p48d2760dab)" style="fill: #ffad76"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 263.039789 378.82 
+L 308.04368 378.82 
+L 308.04368 334.221828 
+L 263.039789 334.221828 
+z
+" clip-path="url(#p48d2760dab)" style="fill: #ffad76"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 388.050596 378.82 
+L 433.054487 378.82 
+L 433.054487 372.29005 
+L 388.050596 372.29005 
+z
+" clip-path="url(#p48d2760dab)" style="fill: #ffad76"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 513.061404 378.82 
+L 558.065294 378.82 
+L 558.065294 376.180233 
+L 513.061404 376.180233 
+z
+" clip-path="url(#p48d2760dab)" style="fill: #ffad76"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 638.072211 378.82 
+L 683.076102 378.82 
+L 683.076102 378.403195 
+L 638.072211 378.403195 
+z
+" clip-path="url(#p48d2760dab)" style="fill: #ffad76"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 763.083018 378.82 
+L 808.086909 378.82 
+L 808.086909 378.54213 
+L 763.083018 378.54213 
+z
+" clip-path="url(#p48d2760dab)" style="fill: #ffad76"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 57.272 378.82 
+L 57.272 26.0304 
+" style="fill: none; stroke: #53656f; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 843.84 378.82 
+L 843.84 26.0304 
+" style="fill: none; stroke: #53656f; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 57.272 378.82 
+L 843.84 378.82 
+" style="fill: none; stroke: #53656f; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 57.272 26.0304 
+L 843.84 26.0304 
+" style="fill: none; stroke: #53656f; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(93.510708 53.482229)">2,189개</text>
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(89.429536 66.858229)">100.00%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(138.514599 107.944794)">1,797개</text>
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(138.173427 121.320794)">82.09%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(268.821734 313.013023)">321개</text>
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(263.184234 326.389023)">14.66%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(397.572542 351.081244)">47개</text>
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(391.935042 364.457244)">2.15%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(522.583349 354.971427)">19개</text>
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(516.945849 368.347427)">0.87%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(651.334156 357.194389)">3개</text>
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(641.956656 370.570389)">0.14%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(776.344964 357.333324)">2개</text>
+    <text style="font-size: 11px; font-family: 'AppleGothic'; fill: #f5f7f4" transform="translate(766.967464 370.709324)">0.09%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 14.4px; font-family: 'AppleGothic'; text-anchor: middle; fill: #f5f7f4" x="450.556" y="20.0304" transform="rotate(-0 450.556 20.0304)">군집 수: 기본 구현은 모두 2개, 정규화 후에는 2~7개</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_19">
+     <path d="M 733.2 76.8144 
+L 835.44 76.8144 
+Q 837.84 76.8144 837.84 74.4144 
+L 837.84 34.4304 
+Q 837.84 32.0304 835.44 32.0304 
+L 733.2 32.0304 
+Q 730.8 32.0304 730.8 34.4304 
+L 730.8 74.4144 
+Q 730.8 76.8144 733.2 76.8144 
+z
+" style="fill: #22323a; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_20">
+     <path d="M 735.6 47.5224 
+L 759.6 47.5224 
+L 759.6 39.1224 
+L 735.6 39.1224 
+z
+" style="fill: #65dcc0"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: start; fill: #ffffff" x="769.2" y="47.5224" transform="rotate(-0 769.2 47.5224)">기본 구현</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 735.6 68.1144 
+L 759.6 68.1144 
+L 759.6 59.7144 
+L 735.6 59.7144 
+z
+" style="fill: #ffad76"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 12px; font-family: 'AppleGothic'; text-anchor: start; fill: #ffffff" x="769.2" y="68.1144" transform="rotate(-0 769.2 68.1144)">순위 정규화</text>
+    </g>
+   </g>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 11px; font-family: 'AppleGothic'; text-anchor: start; fill: #91a3ad" x="105.12" y="441.036" transform="rotate(-0 105.12 441.036)">두 방식 모두 K=2~20을 비교. K=8~20은 선택된 질문이 0개여서 생략.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p48d2760dab">
+   <rect x="57.272" y="26.0304" width="786.568" height="352.7896"/>
+  </clipPath>
+ </defs>
+</svg>

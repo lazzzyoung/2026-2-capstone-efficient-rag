@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "rows": 96,
+  "queries": 24,
+  "provenance_verified": true,
+  "native_output_equivalence": [
+    "base50/query0",
+    "reduced50/query0"
+  ],
+  "metric_bounds": true,
+  "fixed_monotonic": true,
+  "evaluation_development_disjoint": true
+}

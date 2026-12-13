@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "width": 1280,
+      "title": "CAR 단독 연구 · 분석에서 가설 검증까지",
+      "overflow": false,
+      "tables": 9,
+      "figures": 4,
+      "sections": 9,
+      "invalidNumbers": false
+    },
+    {
+      "width": 700,
+      "title": "CAR 단독 연구 · 분석에서 가설 검증까지",
+      "overflow": false,
+      "tables": 9,
+      "figures": 4,
+      "sections": 9,
+      "invalidNumbers": false
+    }
+  ],
+  "errors": []
+}

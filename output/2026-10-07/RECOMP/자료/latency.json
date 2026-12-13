@@ -1,0 +1,193 @@
+{
+  "n": 16,
+  "seed": 20261006,
+  "sample_indices": [
+    125,
+    460,
+    486,
+    592,
+    701,
+    829,
+    1197,
+    1203,
+    1290,
+    1589,
+    1764,
+    1803,
+    2048,
+    2064,
+    2166,
+    2182
+  ],
+  "device": "cpu",
+  "torch_threads": 4,
+  "numerical_threads": 1,
+  "batch_size": 32,
+  "model_load_excluded": true,
+  "packing_excluded": true,
+  "official_function_parity_max_abs_difference": 3.814697265625e-06,
+  "rows": [
+    {
+      "query_id": 157,
+      "sentences": 531,
+      "car_ms": 104.53820927068591,
+      "taak_ms": 181.89533334225416,
+      "recomp_cached_ms": 50.116542261093855,
+      "recomp_uncached_ms": 7917.153583373874,
+      "cached_uncached_max_score_difference": 2.47955322265625e-05
+    },
+    {
+      "query_id": 552,
+      "sentences": 430,
+      "car_ms": 94.83066713437438,
+      "taak_ms": 208.64029182121158,
+      "recomp_cached_ms": 53.6594158038497,
+      "recomp_uncached_ms": 7594.811541959643,
+      "cached_uncached_max_score_difference": 3.0517578125e-05
+    },
+    {
+      "query_id": 583,
+      "sentences": 402,
+      "car_ms": 89.35795817524195,
+      "taak_ms": 193.59404081478715,
+      "recomp_cached_ms": 54.313791915774345,
+      "recomp_uncached_ms": 6962.806874886155,
+      "cached_uncached_max_score_difference": 4.57763671875e-05
+    },
+    {
+      "query_id": 710,
+      "sentences": 384,
+      "car_ms": 97.3469172604382,
+      "taak_ms": 222.89870819076896,
+      "recomp_cached_ms": 57.696249801665545,
+      "recomp_uncached_ms": 7308.992790989578,
+      "cached_uncached_max_score_difference": 2.288818359375e-05
+    },
+    {
+      "query_id": 837,
+      "sentences": 420,
+      "car_ms": 98.9854158833623,
+      "taak_ms": 197.81737495213747,
+      "recomp_cached_ms": 52.77374992147088,
+      "recomp_uncached_ms": 7573.588375002146,
+      "cached_uncached_max_score_difference": 1.8596649169921875e-05
+    },
+    {
+      "query_id": 981,
+      "sentences": 386,
+      "car_ms": 100.5088328383863,
+      "taak_ms": 215.77025018632412,
+      "recomp_cached_ms": 52.734707947820425,
+      "recomp_uncached_ms": 9158.836458809674,
+      "cached_uncached_max_score_difference": 1.9073486328125e-05
+    },
+    {
+      "query_id": 1420,
+      "sentences": 391,
+      "car_ms": 113.70054073631763,
+      "taak_ms": 132.43474997580051,
+      "recomp_cached_ms": 139.32862505316734,
+      "recomp_uncached_ms": 6952.678749803454,
+      "cached_uncached_max_score_difference": 2.288818359375e-05
+    },
+    {
+      "query_id": 1426,
+      "sentences": 413,
+      "car_ms": 92.53766667097807,
+      "taak_ms": 188.34304111078382,
+      "recomp_cached_ms": 50.46508274972439,
+      "recomp_uncached_ms": 7240.885790903121,
+      "cached_uncached_max_score_difference": 1.9073486328125e-05
+    },
+    {
+      "query_id": 1530,
+      "sentences": 425,
+      "car_ms": 100.06891703233123,
+      "taak_ms": 44.625291135162115,
+      "recomp_cached_ms": 67.30074994266033,
+      "recomp_uncached_ms": 6968.319959007204,
+      "cached_uncached_max_score_difference": 1.52587890625e-05
+    },
+    {
+      "query_id": 1867,
+      "sentences": 469,
+      "car_ms": 92.90504083037376,
+      "taak_ms": 187.7201246097684,
+      "recomp_cached_ms": 49.437208101153374,
+      "recomp_uncached_ms": 7770.558584015816,
+      "cached_uncached_max_score_difference": 2.09808349609375e-05
+    },
+    {
+      "query_id": 2063,
+      "sentences": 438,
+      "car_ms": 99.75541615858674,
+      "taak_ms": 202.53720879554749,
+      "recomp_cached_ms": 49.889749847352505,
+      "recomp_uncached_ms": 9869.680083356798,
+      "cached_uncached_max_score_difference": 2.09808349609375e-05
+    },
+    {
+      "query_id": 2106,
+      "sentences": 400,
+      "car_ms": 106.72004194930196,
+      "taak_ms": 83.51791696622968,
+      "recomp_cached_ms": 76.40437502413988,
+      "recomp_uncached_ms": 8917.801457922906,
+      "cached_uncached_max_score_difference": 2.6702880859375e-05
+    },
+    {
+      "query_id": 2394,
+      "sentences": 409,
+      "car_ms": 106.23287502676249,
+      "taak_ms": 251.53379188850522,
+      "recomp_cached_ms": 57.401124853640795,
+      "recomp_uncached_ms": 7688.192875124514,
+      "cached_uncached_max_score_difference": 2.6702880859375e-05
+    },
+    {
+      "query_id": 2413,
+      "sentences": 413,
+      "car_ms": 96.9764580950141,
+      "taak_ms": 216.88583306968212,
+      "recomp_cached_ms": 54.33108424767852,
+      "recomp_uncached_ms": 7680.096375290304,
+      "cached_uncached_max_score_difference": 1.9073486328125e-05
+    },
+    {
+      "query_id": 2530,
+      "sentences": 342,
+      "car_ms": 114.13320805877447,
+      "taak_ms": 352.88012493401766,
+      "recomp_cached_ms": 50.9211253374815,
+      "recomp_uncached_ms": 7756.092249881476,
+      "cached_uncached_max_score_difference": 1.9073486328125e-05
+    },
+    {
+      "query_id": 2549,
+      "sentences": 408,
+      "car_ms": 97.15150017291307,
+      "taak_ms": 215.57533275336027,
+      "recomp_cached_ms": 40.81708379089832,
+      "recomp_uncached_ms": 7629.830334335566,
+      "cached_uncached_max_score_difference": 1.52587890625e-05
+    }
+  ],
+  "summary": {
+    "car_ms": {
+      "mean": 100.35935408086516,
+      "p95": 113.80870756693184
+    },
+    "taak_ms": {
+      "mean": 193.5418384091463,
+      "p95": 276.87037514988333
+    },
+    "recomp_cached_ms": {
+      "mean": 59.84941666247323,
+      "p95": 92.13543753139675
+    },
+    "recomp_uncached_ms": {
+      "mean": 7811.895380291389,
+      "p95": 9336.547364946455
+    }
+  }
+}

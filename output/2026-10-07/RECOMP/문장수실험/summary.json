@@ -1,0 +1,250 @@
+{
+  "n": 2189,
+  "methods": {
+    "raw_s2": {
+      "sentences": 2.0,
+      "prompt_tokens": 198.8926450433988,
+      "all_evidence": 0.0022841480127912287,
+      "fact_recall": 0.05698949291914116,
+      "all_evidence_count": 5,
+      "min_sentences": 2,
+      "max_sentences": 2
+    },
+    "raw_s4": {
+      "sentences": 4.0,
+      "prompt_tokens": 305.6135221562357,
+      "all_evidence": 0.00867976244860667,
+      "fact_recall": 0.09022384650525353,
+      "all_evidence_count": 19,
+      "min_sentences": 4,
+      "max_sentences": 4
+    },
+    "raw_s8": {
+      "sentences": 8.0,
+      "prompt_tokens": 521.82320694381,
+      "all_evidence": 0.02147099132023755,
+      "fact_recall": 0.13190954773869346,
+      "all_evidence_count": 47,
+      "min_sentences": 8,
+      "max_sentences": 8
+    },
+    "raw_s16": {
+      "sentences": 16.0,
+      "prompt_tokens": 955.482868889904,
+      "all_evidence": 0.04111466423024212,
+      "fact_recall": 0.18947007766103244,
+      "all_evidence_count": 90,
+      "min_sentences": 16,
+      "max_sentences": 16
+    },
+    "raw_s32": {
+      "sentences": 32.0,
+      "prompt_tokens": 1809.3170397441754,
+      "all_evidence": 0.06761078117862038,
+      "fact_recall": 0.273184102329831,
+      "all_evidence_count": 148,
+      "min_sentences": 32,
+      "max_sentences": 32
+    },
+    "raw_s53": {
+      "sentences": 53.0,
+      "prompt_tokens": 2917.716765646414,
+      "all_evidence": 0.11192325262677022,
+      "fact_recall": 0.356860057865083,
+      "all_evidence_count": 245,
+      "min_sentences": 53,
+      "max_sentences": 53
+    },
+    "raw_s64": {
+      "sentences": 64.0,
+      "prompt_tokens": 3493.2891731384193,
+      "all_evidence": 0.13293741434444953,
+      "fact_recall": 0.39725140855794117,
+      "all_evidence_count": 291,
+      "min_sentences": 64,
+      "max_sentences": 64
+    },
+    "raw_s108": {
+      "sentences": 108.0,
+      "prompt_tokens": 5738.677021470991,
+      "all_evidence": 0.21379625399725902,
+      "fact_recall": 0.5025506319476168,
+      "all_evidence_count": 468,
+      "min_sentences": 108,
+      "max_sentences": 108
+    },
+    "raw_s128": {
+      "sentences": 128.0,
+      "prompt_tokens": 6734.439926907264,
+      "all_evidence": 0.24577432617633624,
+      "fact_recall": 0.5338434597228566,
+      "all_evidence_count": 538,
+      "min_sentences": 128,
+      "max_sentences": 128
+    },
+    "dedup_s2": {
+      "sentences": 2.0,
+      "prompt_tokens": 199.16902695294655,
+      "all_evidence": 0.0031978072179077205,
+      "fact_recall": 0.05790315212425765,
+      "all_evidence_count": 7,
+      "min_sentences": 2,
+      "max_sentences": 2
+    },
+    "dedup_s4": {
+      "sentences": 4.0,
+      "prompt_tokens": 306.8181818181818,
+      "all_evidence": 0.00867976244860667,
+      "fact_recall": 0.09182275011420739,
+      "all_evidence_count": 19,
+      "min_sentences": 4,
+      "max_sentences": 4
+    },
+    "dedup_s8": {
+      "sentences": 8.0,
+      "prompt_tokens": 524.3978985838282,
+      "all_evidence": 0.02147099132023755,
+      "fact_recall": 0.13248058474189128,
+      "all_evidence_count": 47,
+      "min_sentences": 8,
+      "max_sentences": 8
+    },
+    "dedup_s16": {
+      "sentences": 16.0,
+      "prompt_tokens": 959.329830973047,
+      "all_evidence": 0.041571493832800364,
+      "fact_recall": 0.19141160347190497,
+      "all_evidence_count": 91,
+      "min_sentences": 16,
+      "max_sentences": 16
+    },
+    "dedup_s32": {
+      "sentences": 32.0,
+      "prompt_tokens": 1816.6427592507994,
+      "all_evidence": 0.06898126998629511,
+      "fact_recall": 0.2760773564793665,
+      "all_evidence_count": 151,
+      "min_sentences": 32,
+      "max_sentences": 32
+    },
+    "dedup_s53": {
+      "sentences": 53.0,
+      "prompt_tokens": 2929.572864321608,
+      "all_evidence": 0.11557788944723618,
+      "fact_recall": 0.36093345515456066,
+      "all_evidence_count": 253,
+      "min_sentences": 53,
+      "max_sentences": 53
+    },
+    "dedup_s64": {
+      "sentences": 64.0,
+      "prompt_tokens": 3506.956601187757,
+      "all_evidence": 0.13430790315212426,
+      "fact_recall": 0.4007537688442211,
+      "all_evidence_count": 294,
+      "min_sentences": 64,
+      "max_sentences": 64
+    },
+    "dedup_s108": {
+      "sentences": 108.0,
+      "prompt_tokens": 5758.331658291458,
+      "all_evidence": 0.21425308359981726,
+      "fact_recall": 0.5059007156997106,
+      "all_evidence_count": 469,
+      "min_sentences": 108,
+      "max_sentences": 108
+    },
+    "dedup_s128": {
+      "sentences": 128.0,
+      "prompt_tokens": 6755.393787117405,
+      "all_evidence": 0.24760164458656922,
+      "fact_recall": 0.5363940916704735,
+      "all_evidence_count": 542,
+      "min_sentences": 128,
+      "max_sentences": 128
+    }
+  },
+  "comparisons": {
+    "2": {
+      "wins": 2,
+      "losses": 0,
+      "delta_pp": 0.09136592051164916,
+      "ci95_pp": [
+        0.0,
+        0.22841480127912286
+      ]
+    },
+    "4": {
+      "wins": 0,
+      "losses": 0,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "8": {
+      "wins": 0,
+      "losses": 0,
+      "delta_pp": 0.0,
+      "ci95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "16": {
+      "wins": 1,
+      "losses": 0,
+      "delta_pp": 0.04568296025582458,
+      "ci95_pp": [
+        0.0,
+        0.13704888076747374
+      ]
+    },
+    "32": {
+      "wins": 3,
+      "losses": 0,
+      "delta_pp": 0.13704888076747374,
+      "ci95_pp": [
+        0.0,
+        0.31978072179077205
+      ]
+    },
+    "53": {
+      "wins": 8,
+      "losses": 0,
+      "delta_pp": 0.3654636820465966,
+      "ci95_pp": [
+        0.13704888076747374,
+        0.6395614435815441
+      ]
+    },
+    "64": {
+      "wins": 3,
+      "losses": 0,
+      "delta_pp": 0.13704888076747374,
+      "ci95_pp": [
+        0.0,
+        0.31978072179077205
+      ]
+    },
+    "108": {
+      "wins": 1,
+      "losses": 0,
+      "delta_pp": 0.04568296025582458,
+      "ci95_pp": [
+        0.0,
+        0.13704888076747374
+      ]
+    },
+    "128": {
+      "wins": 4,
+      "losses": 0,
+      "delta_pp": 0.1827318410232983,
+      "ci95_pp": [
+        0.04568296025582458,
+        0.3654636820465966
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "full_pool_checked": 24,
+  "max_exact_ranking_input_tokens": 485,
+  "status": "passed",
+  "full_text_matches_retrieval_upper_bound": true,
+  "empty_output_zero": true,
+  "question_words_not_evidence": true,
+  "wrong_source_zero": true
+}

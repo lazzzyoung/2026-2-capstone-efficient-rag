@@ -1,0 +1,13 @@
+{
+  "built_from_saved_results": true,
+  "new_experiments": false,
+  "sources": {
+    "output/2026-10-07/종합비교/자료/selection_summary.json": "189315112d813e13df11b1f0415ca27e11dfb16bcab16424218fb624c0dee385",
+    "output/2026-10-07/종합비교/자료/sentence_summary.json": "ceacf5f53281b54e08384af1b0dbb83106ad83504702fbcf884775fcea1c7e78",
+    "output/2026-10-07/종합비교/자료/sentence_timing.json": "a063c43fd8469701aee8aad5aade04a934a75664533b2f6021f5586bf321f1fa",
+    "output/2026-10-07/종합비교/자료/routing_summary.json": "7db847f6026009fcb6df2cd985915611066f9b94894ad26dbaeb874c6ef5d066",
+    "output/2026-10-15/LongLLMLingua/자료/summary.json": "7d3b20b2d9c16fd793034ebd1a148073fd19bbd430a84608d7c6c56560742eb5",
+    "experiments/longllmlingua_full_20261022/results/timing_summary.json": "0a68e7d622b9992147b1acb9ac132a20102a7ef64de741b11a37670641573d45"
+  },
+  "presentation": "output/2026-10-23/발표/index.html"
+}

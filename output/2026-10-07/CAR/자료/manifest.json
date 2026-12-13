@@ -1,0 +1,16 @@
+{
+  "protocol_sha256": "7187658f41c24a0cb60787e74e50a3ae133ba8c7994d0d086775c9c440bc31e2",
+  "script_sha256": "aee56e1bb1a5cdd7d88d2beaf892f34e1cce2539888eaa834f14090f8031d938",
+  "car_sha256": "eed9b139b4ddc972f35f96a35bcb1a5233dffbfaac4ae5ee9eb4f197e1746306",
+  "n": 2189,
+  "raw_baseline_audit_all_rows": true,
+  "raw_exact_replay_queries": 64,
+  "full_evaluation_seconds": 241.68758049979806,
+  "total_seconds": 272.43107487494126,
+  "platform": "macOS-15.3.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 17.0.0 (clang-1700.6.4.2)]",
+  "numpy": "2.5.3",
+  "sklearn": "1.9.1",
+  "threads": 1,
+  "ended_at": "2026-10-07T05:11:29.321675+00:00"
+}

@@ -1,0 +1,198 @@
+{
+  "gold_source_count_distribution": {
+    "3": 759,
+    "2": 1121,
+    "4": 309
+  },
+  "queries_requiring_more_than_two_sources": 1068,
+  "comparisons": {
+    "recomp_budget2905": {
+      "baseline": "taak_official",
+      "wins": 163,
+      "losses": 174,
+      "ties": 1852,
+      "all_evidence_percentage_point_delta": -0.5025125628140698
+    },
+    "recomp_budget5746": {
+      "baseline": "car_raw",
+      "wins": 145,
+      "losses": 206,
+      "ties": 1838,
+      "all_evidence_percentage_point_delta": -2.786660575605299
+    }
+  },
+  "by_question_type": {
+    "comparison_query": {
+      "top16": {
+        "n": 811,
+        "all_evidence": 0.29469790382244143,
+        "fact_recall": 0.5713111385121249
+      },
+      "top20": {
+        "n": 811,
+        "all_evidence": 0.3526510480887793,
+        "fact_recall": 0.6200164406083025
+      },
+      "top40": {
+        "n": 811,
+        "all_evidence": 0.5376078914919852,
+        "fact_recall": 0.7431154952733251
+      },
+      "car_raw": {
+        "n": 811,
+        "all_evidence": 0.35141800246609123,
+        "fact_recall": 0.6196054254007398
+      },
+      "taak_official": {
+        "n": 811,
+        "all_evidence": 0.16029593094944514,
+        "fact_recall": 0.427455815865187
+      },
+      "recomp_s2": {
+        "n": 811,
+        "all_evidence": 0.004932182490752158,
+        "fact_recall": 0.08281956432387998
+      },
+      "recomp_s4": {
+        "n": 811,
+        "all_evidence": 0.018495684340320593,
+        "fact_recall": 0.1333744348540896
+      },
+      "recomp_s8": {
+        "n": 811,
+        "all_evidence": 0.04315659679408138,
+        "fact_recall": 0.18660090423345663
+      },
+      "recomp_s16": {
+        "n": 811,
+        "all_evidence": 0.0752157829839704,
+        "fact_recall": 0.2527743526510481
+      },
+      "recomp_budget2905": {
+        "n": 811,
+        "all_evidence": 0.17262638717632553,
+        "fact_recall": 0.42293464858199753
+      },
+      "recomp_budget5746": {
+        "n": 811,
+        "all_evidence": 0.3094944512946979,
+        "fact_recall": 0.5678175092478421
+      }
+    },
+    "inference_query": {
+      "top16": {
+        "n": 804,
+        "all_evidence": 0.05970149253731343,
+        "fact_recall": 0.36961028192371476
+      },
+      "top20": {
+        "n": 804,
+        "all_evidence": 0.07835820895522388,
+        "fact_recall": 0.41044776119402987
+      },
+      "top40": {
+        "n": 804,
+        "all_evidence": 0.1890547263681592,
+        "fact_recall": 0.5683043117744611
+      },
+      "car_raw": {
+        "n": 804,
+        "all_evidence": 0.07835820895522388,
+        "fact_recall": 0.41044776119402987
+      },
+      "taak_official": {
+        "n": 804,
+        "all_evidence": 0.048507462686567165,
+        "fact_recall": 0.2620232172470978
+      },
+      "recomp_s2": {
+        "n": 804,
+        "all_evidence": 0.0,
+        "fact_recall": 0.03182006633499171
+      },
+      "recomp_s4": {
+        "n": 804,
+        "all_evidence": 0.0012437810945273632,
+        "fact_recall": 0.04933665008291874
+      },
+      "recomp_s8": {
+        "n": 804,
+        "all_evidence": 0.0037313432835820895,
+        "fact_recall": 0.07783996683250415
+      },
+      "recomp_s16": {
+        "n": 804,
+        "all_evidence": 0.006218905472636816,
+        "fact_recall": 0.12904228855721392
+      },
+      "recomp_budget2905": {
+        "n": 804,
+        "all_evidence": 0.041044776119402986,
+        "fact_recall": 0.27643034825870644
+      },
+      "recomp_budget5746": {
+        "n": 804,
+        "all_evidence": 0.0945273631840796,
+        "fact_recall": 0.4211235489220564
+      }
+    },
+    "temporal_query": {
+      "top16": {
+        "n": 574,
+        "all_evidence": 0.2578397212543554,
+        "fact_recall": 0.5304878048780488
+      },
+      "top20": {
+        "n": 574,
+        "all_evidence": 0.30313588850174217,
+        "fact_recall": 0.5734610917537747
+      },
+      "top40": {
+        "n": 574,
+        "all_evidence": 0.4895470383275261,
+        "fact_recall": 0.7154471544715447
+      },
+      "car_raw": {
+        "n": 574,
+        "all_evidence": 0.3048780487804878,
+        "fact_recall": 0.5743321718931474
+      },
+      "taak_official": {
+        "n": 574,
+        "all_evidence": 0.15331010452961671,
+        "fact_recall": 0.39198606271777003
+      },
+      "recomp_s2": {
+        "n": 574,
+        "all_evidence": 0.0017421602787456446,
+        "fact_recall": 0.05574912891986063
+      },
+      "recomp_s4": {
+        "n": 574,
+        "all_evidence": 0.005226480836236934,
+        "fact_recall": 0.08652729384436701
+      },
+      "recomp_s8": {
+        "n": 574,
+        "all_evidence": 0.0156794425087108,
+        "fact_recall": 0.13037166085946575
+      },
+      "recomp_s16": {
+        "n": 574,
+        "all_evidence": 0.041811846689895474,
+        "fact_recall": 0.18466898954703834
+      },
+      "recomp_budget2905": {
+        "n": 574,
+        "all_evidence": 0.12717770034843207,
+        "fact_recall": 0.38153310104529614
+      },
+      "recomp_budget5746": {
+        "n": 574,
+        "all_evidence": 0.23519163763066203,
+        "fact_recall": 0.5278745644599303
+      }
+    }
+  },
+  "note": "fixed global prompt budgets approximate baseline mean; not per-question token matching or an original RECOMP setting"
+}

@@ -1,0 +1,72 @@
+<div id="car-cluster-lesson">
+  <h3>실제 질문 1개: 문서 10개가 어떻게 묶였을까?</h3>
+  <div class="viz-controls" aria-label="CAR 단계">
+    <button type="button" class="btn" data-step="0" aria-pressed="true">① 점으로 표시</button>
+    <button type="button" class="btn" data-step="1" aria-pressed="false">② 군집 만들기</button>
+    <button type="button" class="btn" data-step="2" aria-pressed="false">③ CAR로 자르기</button>
+    <button type="button" class="btn" data-step="3" aria-pressed="false">④ 정답 근거 확인</button>
+  </div>
+  <div data-plot></div>
+  <div class="viz-row" data-legend></div>
+  <div aria-live="polite" data-detail></div>
+  <div class="text-small">실측 · HotpotQA · 원 순위 CAR · 질문 ID 5a78d06355429974737f78b4</div>
+</div>
+<style>
+#car-cluster-lesson [data-plot] {width:100%; margin:12px 0;}
+#car-cluster-lesson svg {display:block; width:100%;}
+#car-cluster-lesson svg text {fill:var(--foreground); font-size:12px;}
+#car-cluster-lesson [data-detail] {margin:12px 0;}
+</style>
+<script>
+(() => {
+ const root = document.getElementById('car-cluster-lesson');
+ const plot = root.querySelector('[data-plot]');
+ const distances = [0.5025757551,0.5527080297,0.5616552234,0.5689529777,0.6018847227,0.6028999686,0.6134725213,0.6438114047,0.6465150118,0.6653069258];
+ const min = Math.min(...distances), max = Math.max(...distances);
+ const norm = distances.map(d => (d-min)/(max-min));
+ let step = 0;
+ const ns = 'http://www.w3.org/2000/svg';
+ function el(tag,attrs,text) {const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;return e;}
+ function draw() {
+  const w = Math.max(280,plot.getBoundingClientRect().width), h=310;
+  const left=68,right=w-22,top=34,bottom=250;
+  const x=r=>left+12+(r-1)/9*(right-left-24);
+  const y=d=>bottom-12-d*(bottom-top-24);
+  const svg=el('svg',{viewBox:`0 0 ${w} ${h}`,height:h,role:'img','aria-label':'가로축 검색 순위, 세로축 정규화 거리. 군집 A는 1~4위, 군집 B는 5~10위. CAR는 4위까지 보존하지만 정답 근거는 1위와 5위다.'});
+  svg.append(el('rect',{x:left,y:top,width:right-left,height:bottom-top,fill:'none',stroke:'var(--border)','data-chart-frame':''}));
+  [0,.5,1].forEach(v=>{svg.append(el('text',{x:left-10,y:y(v)+4,'text-anchor':'end'},v.toFixed(1)));});
+  const ticks=w<400?[1,4,7,10]:[1,2,3,4,5,6,7,8,9,10];
+  ticks.forEach(v=>svg.append(el('text',{x:x(v),y:bottom+22,'text-anchor':'middle'},v)));
+  svg.append(el('text',{x:(left+right)/2,y:bottom+48,'text-anchor':'middle',class:'axis-title','data-axis':'x'},'검색 순위 (위) →'));
+  svg.append(el('text',{x:left,y:18,class:'axis-title','data-axis':'y'},'정규화 거리 (0~1)'));
+  if(step>=2) {
+   svg.append(el('line',{x1:x(4.5),x2:x(4.5),y1:top,y2:bottom,stroke:'var(--foreground)','stroke-dasharray':'5 4'}));
+  }
+  norm.forEach((v,i)=>{
+   const r=i+1, color=step===0?'var(--viz-series-1)':(r<=4?'var(--viz-series-1)':'var(--viz-series-2)');
+   const group=el('g',{opacity:step>=2&&r>4?.35:1});
+   group.append(el('circle',{cx:x(r),cy:y(v),r:6,fill:color}));
+   if(w>=440)group.append(el('text',{x:x(r),y:y(v)-12,'text-anchor':'middle'},String(r)));
+   svg.append(group);
+   if(step===3&&(r===1||r===5)) {
+    svg.append(el('rect',{x:x(r)-10,y:y(v)-10,width:20,height:20,fill:'none',stroke:'var(--foreground)','stroke-width':2}));
+   }
+  });
+  plot.replaceChildren(svg);
+  root.querySelector('[data-legend]').textContent = step===0?'● 점 하나 = 후보 문단 하나':step===1?'군집 A: 1~4위  ·  군집 B: 5~10위':step===2?'진한 점: 보존  ·  흐린 점: 제외  ·  점선: 절단 위치':'□ 정답 근거  ·  진한 점: 보존  ·  흐린 점: 제외';
+  root.querySelector('[data-detail]').textContent = [
+   '같은 질문에 대한 후보 10개 · 순위와 거리로 표현',
+   'KMeans가 고른 군집 수: 2개 · silhouette: 0.532',
+   '경계는 5위 시작점 · CAR는 4개 보존 / 6개 제외',
+   '1위 ArsenalFanTV: 보존 · 5위 Olivier Giroud: 제외'
+  ][step];
+ }
+ root.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>{
+  step=Number(b.dataset.step);
+  root.querySelectorAll('[data-step]').forEach(x=>x.setAttribute('aria-pressed',String(Number(x.dataset.step)===step)));
+  draw();
+ }));
+ new ResizeObserver(draw).observe(plot);
+ draw();
+})();
+</script>

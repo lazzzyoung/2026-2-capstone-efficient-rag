@@ -1,0 +1,31 @@
+{
+  "date": "2026-10-07",
+  "kind": "readable reports with validated experiment results",
+  "comparison": "종합비교/index.html",
+  "entry": "index.html",
+  "papers": [
+    "CAR",
+    "TAA-k",
+    "RECOMP",
+    "DPS",
+    "LongLLMLingua",
+    "Adaptive-RAG"
+  ],
+  "source_results": {
+    "experiments/car_study/results/summary.json": "44c9e85c8c8f232e75ead191b620924e47d85f4cbbc92575753e0ed2467efdc8",
+    "experiments/taak/results/full/summary.json": "5392e6e06bfde793413b6f9cd5f5c3e302173b5720124f580a466efba8eb3f4d",
+    "experiments/recomp/results/summary.json": "521dc7cb799493db02301cb3a5eeb4f29702cb4516309e8be11a9eaae1c06104",
+    "experiments/adaptive_rag/results/summary.json": "7db847f6026009fcb6df2cd985915611066f9b94894ad26dbaeb874c6ef5d066",
+    "experiments/taak_study/results/summary.json": "c7f644e7c7effbf5b0ce4faeb26e98ab55877e80a615860ed15ca4e97ed651d5",
+    "experiments/tradeoff/results/summary.json": "189315112d813e13df11b1f0415ca27e11dfb16bcab16424218fb624c0dee385",
+    "experiments/recomp_study/results/summary.json": "933bb21688b607cb166f42b680067efca66d7b108de9edc0e88e4b751b793c7a",
+    "experiments/recomp_count_study/results/summary.json": "ceacf5f53281b54e08384af1b0dbb83106ad83504702fbcf884775fcea1c7e78"
+  },
+  "completed_modification_cycles": [
+    "CAR",
+    "TAA-k",
+    "RECOMP",
+    "Adaptive-RAG"
+  ],
+  "Adaptive-RAG_scope": "T5-small route classifier and cached-answer replay; not full original reproduction or new MultiHop-RAG answers"
+}

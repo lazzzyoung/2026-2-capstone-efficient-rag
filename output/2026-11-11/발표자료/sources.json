@@ -1,0 +1,11 @@
+{
+  "slides": 30,
+  "sources": {
+    "output/2026-11-10/질문확대분석/analysis.json": "21341af9fdc1e3c6e69dc216dd51ff44982bf4a8a349850176def366b0c5831d",
+    "experiments/answer_eval200_20261110/results/summary.json": "01e1073553a5881bea1c33486821619a02f39390552a9dabb9a26291e241ac71",
+    "experiments/recomp_order_20261110/results/summary.json": "920bda6b7b80f132dca1f5efa11b83f005d75eceeb820527dab8647ef1a51514",
+    "output/2026-11-10/RECOMP문장배치실험/OpenAI사례/proof.json": "a507340a5162e9279b7d2950a9efe031df099d509536e234e838e2c3bedc3171",
+    "experiments/answer_eval200_20261110/results/fixed_trend.json": "fc0e717712c337c30b1d6e0149ecd499b642a617a5990189b2315a6c47ce431a",
+    "experiments/result_interpretation_20261111/paired200.json": "36bbb57b888c22248ce5d9b870a4a97befc65ac3ef8a96b91c3f24d5181013e5"
+  }
+}
