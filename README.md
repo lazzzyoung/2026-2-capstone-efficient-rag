@@ -1,4 +1,6 @@
-# RAG 컨텍스트 선택과 답변 생성 방식 비교
+# Efficient RAG — 2026 Fall Capstone Project
+
+**Context Optimization and Evidence-Guided Answer Generation**
 
 2026년 2학기 졸업프로젝트 연구 저장소입니다. 질문별 입력량을 조절하는 접근에서 출발해 문서 선택, 문장 선택, 압축, 조건부 문서 확대와 답변 생성 방식을 비교했습니다.
 
@@ -42,8 +44,8 @@ A, B, C는 질문이 서로 겹치지 않습니다. 표본이 다르므로 서�
 ## 빠른 확인
 
 ```sh
-git clone https://github.com/lazzzyoung/rag-context-study.git
-cd rag-context-study
+git clone https://github.com/lazzzyoung/2026-2-capstone-efficient-rag.git
+cd 2026-2-capstone-efficient-rag
 python3 scripts/verify_repository.py
 # 원본 경로로 대용량 기록 복원 (기존의 다른 내용은 덮어쓰지 않음)
 python3 scripts/restore_artifacts.py
