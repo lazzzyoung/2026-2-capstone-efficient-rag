@@ -1,0 +1,808 @@
+{
+  "questions": 100,
+  "logical_inputs": 200,
+  "unique_inputs": 200,
+  "checks": [
+    {
+      "query_id": 57,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 86,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 93,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 107,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 136,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 182,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 190,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 209,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 232,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 268,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 271,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 282,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 301,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 303,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 328,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 363,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 404,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 417,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 418,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 439,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 468,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 495,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 549,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 550,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 557,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 572,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 573,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 582,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 590,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 600,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 606,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 633,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 670,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 672,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 674,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 703,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 735,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 742,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 773,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 808,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 829,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 836,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 841,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 861,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 952,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 978,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1007,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1009,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1027,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1041,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1052,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1056,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1087,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1093,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1145,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1178,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1247,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1266,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1343,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1357,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1461,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1481,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1508,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1512,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1516,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1522,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1587,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1598,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1611,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1620,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1628,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1646,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1651,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1670,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1675,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1722,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1735,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1740,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1741,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1756,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1882,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1901,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 1961,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2013,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2014,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2020,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2071,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2205,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2212,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2270,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2290,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2347,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2382,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2411,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2434,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2441,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2451,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2482,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2488,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    },
+    {
+      "query_id": 2537,
+      "same_sentence_multiset": true,
+      "same_title_multiset": true,
+      "same_evidence": true,
+      "token_delta": 0,
+      "same_order": false
+    }
+  ],
+  "original_article_positions_verified": true
+}

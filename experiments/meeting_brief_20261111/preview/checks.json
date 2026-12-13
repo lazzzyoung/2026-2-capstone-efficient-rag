@@ -1,0 +1,222 @@
+{
+  "errors": [],
+  "checks": [
+    {
+      "title": "질문 확대와 문장 배치 실험",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "상승이 반복되는지, 새 질문에서 확인",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "100개에서의 상승이 그대로 이어지지는 않음",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "처음 추가한 76개에서 상승폭이 특히 컸음",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "첫 상승폭이 큰 방법도 신규 질문에서는 낮아짐",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "추가 질문의 검색 근거가 더 풍부했는가?",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "“쉬워서 올랐다”는 가능성은 있지만 미검증",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "방법마다 잘 맞히는 질문 유형이 다름",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "근거가 들어 있어도 답으로 연결하지 못한 사례",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "근거를 전달한 것과 활용한 것은 다름",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "답변 형식과 반복 주제도 함께 살펴볼 필요",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "상승폭은 표본 구성에 따라 달라졌음",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "기사의 문장 흐름을 복원하면 도움이 될까?",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "같은 정보를 줬지만 정답은 42개 → 39개",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "OpenAI를 묻는 질문에서 Microsoft로 바뀜",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "변경 전 · 관련성 점수순",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "변경 후 · 기사별 원문 순서",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "왜 하필 31번째였는가?",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "문맥 연결과 핵심 단서 노출 사이의 절충",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "기사 묶음과 내부 정렬을 따로 비교하는 이유",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "추가 검색 전에 근거가 빠진 위치를 확인",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "연결 대상을 유지한 2차 검색어 구성",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "더 검색한 효과와 조건 판단의 효과를 분리",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "근접한 고정 개수 기준까지 함께 비교",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "전처리와 답변 생성 비용을 함께 비교",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "입력을 줄인 효과와 선택의 이점을 구분",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "공통 조건과 해석의 한계",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "Top-1~40의 입력량·근거 보존 관계",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "평균과 p95는 서로 다른 기다림을 나타냄",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    },
+    {
+      "title": "멀티홉 질문을 평가했지만 질문 분해는 하지 않음",
+      "bodyHeight": 452,
+      "bodyClient": 452,
+      "overlap": false,
+      "rightOverflow": false
+    }
+  ],
+  "controls": {
+    "next": true,
+    "prev": true,
+    "overview": true,
+    "details": true,
+    "mobile": true
+  }
+}

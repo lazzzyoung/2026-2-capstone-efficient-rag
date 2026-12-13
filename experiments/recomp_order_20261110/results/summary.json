@@ -1,0 +1,95 @@
+{
+  "methods": {
+    "recomp_dedup5746": {
+      "n": 100,
+      "em_correct": 42,
+      "f1": 0.425,
+      "input_tokens": 5772.19,
+      "all_gold": 25,
+      "fact_recall": 0.5158333333333333,
+      "truncated_outputs": 0,
+      "timing_n": 100,
+      "time": {
+        "preprocess_seconds": {
+          "mean": 0.05120963168214075,
+          "p95": 0.062351466948166484
+        },
+        "selector_seconds": {
+          "mean": 0.010357900809030979,
+          "p95": 0.011206418427173048
+        },
+        "client_generation_seconds": {
+          "mean": 21.63748721831711,
+          "p95": 22.773390112177005
+        },
+        "measured_sum_seconds": {
+          "mean": 21.68869684999925,
+          "p95": 22.832523485622367
+        }
+      }
+    },
+    "recomp_article_order": {
+      "n": 100,
+      "em_correct": 39,
+      "f1": 0.395,
+      "input_tokens": 5772.19,
+      "all_gold": 25,
+      "fact_recall": 0.5158333333333333,
+      "truncated_outputs": 0,
+      "timing_n": 100,
+      "time": {
+        "preprocess_seconds": {
+          "mean": 0.05158145379042253,
+          "p95": 0.061105526046594597
+        },
+        "selector_seconds": {
+          "mean": 0.010495567625621333,
+          "p95": 0.0113711450365372
+        },
+        "client_generation_seconds": {
+          "mean": 21.83194761948078,
+          "p95": 23.24158755237004
+        },
+        "measured_sum_seconds": {
+          "mean": 21.883529073271202,
+          "p95": 23.285114342340968
+        }
+      }
+    }
+  },
+  "differences": {
+    "em": {
+      "mean": -0.03,
+      "ci95": [
+        -0.08,
+        0.02
+      ]
+    },
+    "f1": {
+      "mean": -0.03,
+      "ci95": [
+        -0.08,
+        0.02
+      ]
+    }
+  },
+  "wins": [
+    439,
+    1178
+  ],
+  "losses": [
+    328,
+    404,
+    773,
+    836,
+    1722
+  ],
+  "excluded_timing_ids": [],
+  "fresh_baseline_vs_historical_prediction_changed": [],
+  "fresh_baseline_vs_historical_em_changed": [],
+  "same_sentence_multiset_all": true,
+  "same_tokens_all": true,
+  "same_evidence_all": true,
+  "generation_repeats": 1,
+  "scope": "exploratory original100, fresh baseline and variant"
+}
